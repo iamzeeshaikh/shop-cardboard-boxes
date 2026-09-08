@@ -58,7 +58,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/contact-us/': {
     title: 'Contact Shop Cardboard Boxes | Quotes & Packaging Advice',
-    description: 'Talk to a packaging specialist about custom cardboard boxes. Send dimensions and a quantity for pricing, or call +1 (503) 358-0443.',
+    description: 'Talk to a packaging specialist about custom cardboard boxes. Send dimensions and a quantity for pricing, or call +1 (503) 461-4788.',
   },
   '/category/information/': {
     title: 'Cardboard Packaging Articles | Shop Cardboard Boxes',
