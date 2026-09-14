@@ -8,6 +8,14 @@ const json = (body: unknown, status = 200) => new Response(JSON.stringify(body),
   headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
 });
 
+// Google Merchant Center's Storebot places test COD orders to check that checkout works
+// (johnsmith009@storebotmail.joonix.net, phone 6502530000 — Google's HQ number). Blocking it
+// can get listings flagged for a broken checkout, so answer exactly as for a real order but
+// skip the email; 20+ of these a day were flooding the order inbox.
+const isStorebotOrder = (request: Request, customer: Record<string, string>) =>
+  /storebot-google/i.test(request.headers.get('user-agent') || '')
+  || /@(?:[\w-]+\.)*joonix\.net$/i.test(String(customer.email || '').trim());
+
 export const POST: APIRoute = async ({ request, url }) => {
   const input = await request.json().catch(() => null) as null | {
     customer?: Record<string, string>;
@@ -42,6 +50,10 @@ export const POST: APIRoute = async ({ request, url }) => {
   const endpoint = import.meta.env.ORDER_DELIVERY_ENDPOINT;
   const deliveryHost = url.hostname === 'shopcardboardboxes.com' || url.hostname === 'www.shopcardboardboxes.com' || url.hostname.endsWith('.vercel.app');
   if (!deliveryHost) return json({ ok: true, mock: true, orderId: `LOCAL-${Date.now()}`, order });
+  if (isStorebotOrder(request, input.customer)) {
+    console.log('Storebot test order accepted without email', JSON.stringify({ orderId: order.orderId, email: input.customer.email }));
+    return json({ ok: true, mock: false, orderId: order.orderId });
+  }
   if (smtpConfigured()) {
     try {
       await sendOrderSubmission(order);
