@@ -19,6 +19,13 @@ const needsConfigurator = snapshot.contentHtml.includes('scb-cfg-grid');
 // WooCommerce's gallery relies on jQuery and FlexSlider, neither of which runs here.
 const needsGallery = snapshot.contentHtml.includes('woocommerce-product-gallery__wrapper');
 const previewRobots = productionHost ? snapshot.robots : 'noindex, nofollow';
+// GA4 runs on the production hostname and nowhere else, so previews, branch
+// deployments and localhost never pollute the property. The measurement ID is
+// G-TQY5FTRRCG (GA4 property 542214350).
+const analyticsEnabled = productionHost;
+// The Tag Manager container is a separate, older integration and stays opt-in
+// behind PUBLIC_ENABLE_PRODUCTION_TRACKING so enabling GA4 cannot silently
+// start firing whatever tags that container holds.
 const trackingEnabled = productionHost && import.meta.env.PUBLIC_ENABLE_PRODUCTION_TRACKING === 'true';
 const productPrice = products.find((product) => product.path === snapshot.path)?.price;
 const jsonLdGraphs = snapshot.jsonLd.map((graph) => {
@@ -76,17 +83,19 @@ Astro.response.headers.set('Permissions-Policy', 'camera=(), microphone=(), geol
     <link rel="icon" type="image/png" href="/wp-content/uploads/2024/09/cropped-Cardboard-Boxes-4-32x32.png" sizes="32x32" />
     <link rel="icon" type="image/png" href="/wp-content/uploads/2024/09/cropped-Cardboard-Boxes-4-192x192.png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/wp-content/uploads/2024/09/cropped-Cardboard-Boxes-4-180x180.png" />
-    <meta name="scb-tracking-mode" content={trackingEnabled ? 'production' : 'local-debug'} />
-    {trackingEnabled && <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-TQY5FTRRCG"></script>}
-    {trackingEnabled && <script is:inline>
+    <meta name="scb-tracking-mode" content={analyticsEnabled ? 'production' : 'local-debug'} />
+    {analyticsEnabled && <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-TQY5FTRRCG"></script>}
+    {analyticsEnabled && <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments)}
       gtag('js', new Date());
       gtag('config', 'G-TQY5FTRRCG');
+    </script>}
+    {trackingEnabled && <script is:inline>
       (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-PHZL97TG');
     </script>}
   </head>
-  <body class={snapshot.bodyClass || ''} data-scb-path={snapshot.path} data-tracking-enabled={trackingEnabled ? 'true' : 'false'}>
+  <body class={snapshot.bodyClass || ''} data-scb-path={snapshot.path} data-tracking-enabled={analyticsEnabled ? 'true' : 'false'}>
     <a class="skip-link screen-reader-text" href="#primary">Skip to content</a>
     <div id="main-container" class="site">
       <Header />

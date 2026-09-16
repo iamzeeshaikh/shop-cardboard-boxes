@@ -23,6 +23,6 @@ The build copies recovered public response snapshots into `dist/server-data`, so
 
 ## Configuration
 
-Copy `.env.example` only when configuring a later approved environment. Production analytics require both the production hostname and `PUBLIC_ENABLE_PRODUCTION_TRACKING=true`. Form delivery and Cash-on-Delivery order adapters are implemented; localhost uses their non-persistent mock mode, while a later approved production environment must provide the delivery endpoints and secrets.
+Copy `.env.example` only when configuring a later approved environment. GA4 (`G-TQY5FTRRCG`) loads on the production hostname only; the Tag Manager container additionally requires `PUBLIC_ENABLE_PRODUCTION_TRACKING=true`. Form delivery and Cash-on-Delivery order adapters are implemented; localhost uses their non-persistent mock mode, while a later approved production environment must provide the delivery endpoints and secrets.
 
 See `../reports/README.md` for audit results, known release blockers and the post-approval checklist.
