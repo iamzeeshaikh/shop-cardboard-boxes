@@ -1,6 +1,7 @@
 import routeIndex from '../data/route-index.json';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { refreshOffers } from './offer';
 
 export interface Snapshot {
   path: string;
@@ -34,6 +35,9 @@ export function getSnapshot(pathname: string): Snapshot | undefined {
   const cached = cache.get(file);
   if (cached) return cached;
   const snapshot = JSON.parse(readFileSync(resolve(snapshotDirectory(), file), 'utf8')) as Snapshot;
+  // The captured JSON-LD carries a frozen priceValidUntil; refresh it here, at
+  // the one point every route loads a snapshot through, so no route can miss it.
+  snapshot.jsonLd = refreshOffers(snapshot.jsonLd ?? [], pathname);
   cache.set(file, snapshot);
   return snapshot;
 }
