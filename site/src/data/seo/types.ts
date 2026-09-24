@@ -26,7 +26,7 @@ export interface CategoryContent {
     lede: string;
     facts: { label: string; value: string }[];
     productIds: number[];
-    /** Extra products pulled in from elsewhere in the catalog. */
+    /** Extra products pulled in from elsewhere in the catalogue. */
     extraProductPaths?: string[];
   };
 }

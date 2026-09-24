@@ -4,10 +4,10 @@ import { specTable } from '../../../lib/seo/blocks';
 export const newYorkCity: LocationPage = {
   slug: 'new-york-city', kind: 'city', name: 'New York City', stateName: 'New York', stateSlug: 'new-york', region: 'Northeast',
   title: 'Cardboard Boxes in New York City | Food Service & Delivery',
-  description: 'Cardboard packaging for New York City businesses — restaurant and delivery boxes built for multi-stop routes, jewelry packaging, and small-batch runs.',
+  description: 'Cardboard packaging for New York City businesses — restaurant and delivery boxes built for multi-stop routes, jewellery packaging, and small-batch runs.',
   h1: 'Cardboard Packaging for New York City',
   eyebrow: 'City',
-  summary: 'Packaging for the densest delivery environment in the country, plus jewelry boxes and short-run work for small studios.',
+  summary: 'Packaging for the densest delivery environment in the country, plus jewellery boxes and short-run work for small studios.',
   lede: `<p>A takeaway box in Manhattan gets handled more times per mile than almost anywhere else on earth. It goes into a bag, onto a bike, up a stairwell, and it is the ninth stop on a route. That is a harder test than a long-haul freight journey, and it is not the test most food packaging is designed for.</p>`,
   layout: 'form-in-hero',
   facts: [
@@ -30,10 +30,10 @@ export const newYorkCity: LocationPage = {
 <p>Which barrier belongs on which product depends on fat content and dwell time, and <a href="/resources/food-packaging-box-guide/">the food packaging guide</a> compares them directly.</p>`,
     },
     {
-      h2: 'Jewelry and small high-value goods',
+      h2: 'Jewellery and small high-value goods',
       html: `<p>The other end of the scale is a genuinely different problem: very small boxes where the presentation is most of the value. These are usually rigid rather than folded, with a foam or card insert that holds the piece without pressing on it.</p>
-<p>Rings are the tightest case, where a millimeter of movement reads as cheapness, so <a href="/product/cardboard-ring-boxes/">ring boxes with a slotted pad</a> grip the band rather than surrounding it.</p>
-<p>For chains and larger pieces the insert has to stop tangling instead. <a href="/product/cardboard-boxes-for-jewellery/">Jewelry boxes with fitted inserts</a> are built around the piece they carry.</p>
+<p>Rings are the tightest case, where a millimetre of movement reads as cheapness, so <a href="/product/cardboard-ring-boxes/">ring boxes with a slotted pad</a> grip the band rather than surrounding it.</p>
+<p>For chains and larger pieces the insert has to stop tangling instead. <a href="/product/cardboard-boxes-for-jewellery/">Jewellery boxes with fitted inserts</a> are built around the piece they carry.</p>
 <p>Below roughly 1 × 1 × 3 inches the constraint stops being design and becomes the folding and gluing equipment, which is why very small formats are often rigid or sleeve constructions instead.</p>`,
     },
     {
@@ -48,17 +48,17 @@ export const newYorkCity: LocationPage = {
     { q: 'What makes a good delivery box for a multi-stop route?', a: 'Vents high on the side walls so steam escapes without heat dumping out of the top, a grease-resistant coating, and enough rigidity to take the weight of two boxes stacked above it in a delivery bag.' },
     { q: 'Do you deliver to Manhattan addresses with restricted access?', a: 'We ship nationwide, but buildings with dock booking, freight elevator scheduling or hand-ball requirements need arranging with the carrier in advance. Tell us at quote stage rather than on the day.' },
     { q: 'Is there a New York City pickup point?', a: 'No. We produce to order and ship to you; there is no local warehouse, showroom or collection point anywhere in the city.' },
-    { q: 'How small can a jewelry box be?', a: 'Small enough for a single ring. Below about 1 × 1 × 3 inches, folding and gluing equipment becomes the limit, so very small formats are usually rigid or sleeve constructions instead.' },
+    { q: 'How small can a jewellery box be?', a: 'Small enough for a single ring. Below about 1 × 1 × 3 inches, folding and gluing equipment becomes the limit, so very small formats are usually rigid or sleeve constructions instead.' },
     { q: 'Can a single restaurant order at a sensible price?', a: 'Yes. Minimum order is 100 boxes and digital printing carries no plate cost, so a single-location run is economic and the artwork can change next time.' },
     { q: 'Why do delivery boxes fail more in Manhattan than elsewhere?', a: 'Because of handling count rather than distance. A box on a nine-stop bike route is lifted, stacked, tilted and re-stacked far more times than one that travels three hundred miles on a pallet. The specification follows the number of handling events, not the mileage.' },
     { q: 'How should a box be specified for an insulated delivery bag?', a: 'For side compression rather than top load. Boxes in a bag are carried at an angle and press against each other sideways, which is not the direction a carton is strongest in. A slightly heavier board and a lid that locks rather than folds handles it.' },
-    { q: 'Can a small studio order without a loading dock?', a: 'Yes. Tell us at quote stage that the delivery is curbside and to a walk-up, because the freight is booked differently and a pallet that cannot be received costs a redelivery. Splitting the run into smaller cartons is usually cheaper than a failed delivery.' },
+    { q: 'Can a small studio order without a loading dock?', a: 'Yes. Tell us at quote stage that the delivery is kerbside and to a walk-up, because the freight is booked differently and a pallet that cannot be received costs a redelivery. Splitting the run into smaller cartons is usually cheaper than a failed delivery.' },
     { q: 'What is the practical limit on box size for a walk-up delivery?', a: 'Whatever two people can carry up a stairwell, which in practice means keeping cartons under about 15 kg and narrow enough to turn a landing. That constraint often decides the case count before anything about the product does.' },
     { q: 'Does a smaller box always cost less to ship in the city?', a: 'Not for a bike or van route, where the charge is per stop rather than per volume. Smaller boxes pay off in a parcel network. Within the city, packing density inside the bag matters more than the box size on any rate card.' },
   ],
   shop: [
     { path: '/product/cardboard-takeout-box/', label: 'Takeout boxes' },
-    { path: '/product/cardboard-ring-boxes/', label: 'Ring and jewelry boxes' },
+    { path: '/product/cardboard-ring-boxes/', label: 'Ring and jewellery boxes' },
     { path: '/product-category/food-related-cardboard-boxes/', label: 'All food packaging' },
   ],
   guides: [
@@ -95,7 +95,7 @@ export const losAngeles: LocationPage = {
       h2: 'Food service across a spread-out city',
       html: `<p>Los Angeles delivery routes are long rather than dense, which changes the packaging problem from handling to time. Food spends longer in the box, so steam management and grease resistance matter more than crush strength.</p>
 <p>Vents high on the side walls and a water-based dispersion coating cover most of it. <a href="/product/cardboard-catering-trays/">Catering trays with reinforced bases</a> carry the weight of a full service without flexing in the middle.</p>
-<p>Meal prep is the same food on a different schedule, sitting refrigerated for days rather than traveling hot for minutes. <a href="/product/cardboard-meal-prep-boxes/">Meal prep boxes</a> are specified for that dwell time instead.</p>`,
+<p>Meal prep is the same food on a different schedule, sitting refrigerated for days rather than travelling hot for minutes. <a href="/product/cardboard-meal-prep-boxes/">Meal prep boxes</a> are specified for that dwell time instead.</p>`,
     },
   ],
   faqHeading: 'Los Angeles packaging questions',
@@ -143,7 +143,7 @@ ${specTable('Delivery box against shipping box', ['', 'Local delivery', 'Overnig
   ['<strong>Ventilation</strong>', 'Essential — steam escapes', 'Counterproductive — heat escapes'],
 ])}
 <p>The vent line is the one people get wrong. A vented takeaway box is exactly the wrong thing for a shipped frozen product, because the airflow that keeps hot food crisp is the airflow that lets a frozen load warm.</p>
-<p>For anything traveling with coolant, <a href="/product/cardboard-insulated-cold-boxes/">insulated cold boxes</a> hold temperature rather than releasing it.</p>
+<p>For anything travelling with coolant, <a href="/product/cardboard-insulated-cold-boxes/">insulated cold boxes</a> hold temperature rather than releasing it.</p>
 <p>For retail freezer cases the demand is different again — a board that survives condensation cycle after cycle, which <a href="/product/cardboard-frozen-food-boxes/">frozen food boxes</a> are graded for.</p>
 <p>The barrier choice underneath all of it is compared in <a href="/resources/food-packaging-box-guide/">the food packaging guide</a>.</p>`,
     },
@@ -162,12 +162,12 @@ ${specTable('Delivery box against shipping box', ['', 'Local delivery', 'Overnig
     { q: 'What packaging suits shipping food overnight?', a: 'An insulated box with a moisture barrier and coolant sized to the journey — and crucially no vents, which are right for hot delivery and wrong for shipped chilled or frozen product.' },
     { q: 'Can a box work for both delivery and shipping?', a: 'Rarely well. The ventilation requirement is opposite, and so is the temperature goal. Most operations that do both end up with two specifications rather than one compromise.' },
     { q: 'What packaging works for trade shows?', a: 'A box with a separate lift-off lid, so it reopens and recloses without tape after the show. Display material is best shipped flat and assembled on site to avoid freighting empty volume.' },
-    { q: 'Litho lamination or flexo for a retail carton?', a: 'Litho lamination if the artwork is photographic or the brand color must be exact. Flexo if the design is bold flat color and simple type — it looks nearly as good for noticeably less.' },
+    { q: 'Litho lamination or flexo for a retail carton?', a: 'Litho lamination if the artwork is photographic or the brand colour must be exact. Flexo if the design is bold flat colour and simple type — it looks nearly as good for noticeably less.' },
     { q: 'How long does a Chicago order take?', a: 'Production runs 8–10 business days from artwork approval, with delivery included. If you have a fixed event date, tell us at quote stage and we will confirm it before you commit.' },
     { q: 'What separates a box that ships food from one that delivers it?', a: 'Time and temperature swing. A delivery box lives for thirty minutes in a warm bag; a shipped food box spends two days in a parcel network that may freeze one night and warm the next. The barrier, the coolant and the board grade all change with that.' },
     { q: 'Do trade show cases need to be reusable?', a: 'It depends how many shows the stand does. For a single event, a one-way corrugated case is cheaper and lighter. For a circuit, a heavier case with reinforced corners survives repeated packing, and the cost per show falls quickly after the third one.' },
-    { q: 'How is a display case protected in transit to a convention center?', a: 'By assuming it will be handled by a freight carrier rather than by your team. That means corner protection, a closure that survives strapping, and marking that identifies which way is up without anyone reading the label. Convention freight is stacked by people who do not know what is inside.' },
-    { q: 'When is litho lamination worth the extra cost on a retail carton?', a: 'When the print quality is doing sales work — photographic imagery, a fine gradient, or a brand color that must match across a range. For a case that carries a product to a shelf and is then discarded, flexo does the job for less.' },
+    { q: 'How is a display case protected in transit to a convention centre?', a: 'By assuming it will be handled by a freight carrier rather than by your team. That means corner protection, a closure that survives strapping, and marking that identifies which way is up without anyone reading the label. Convention freight is stacked by people who do not know what is inside.' },
+    { q: 'When is litho lamination worth the extra cost on a retail carton?', a: 'When the print quality is doing sales work — photographic imagery, a fine gradient, or a brand colour that must match across a range. For a case that carries a product to a shelf and is then discarded, flexo does the job for less.' },
     { q: 'Does an unheated Chicago warehouse change the box specification?', a: 'Only where the box cycles between warm and cold. Steady cold is harmless. A dock door opening onto winter air beside a heated space creates exactly the cycle that costs strength, and that is where a coated board earns its cost.' },
   ],
   shop: [
@@ -189,7 +189,7 @@ export const houston: LocationPage = {
   h1: 'Cardboard Boxes for Houston',
   eyebrow: 'City',
   summary: 'Medical and laboratory shipping, energy sector crates, and packaging for food importers and distributors.',
-  lede: `<p>Houston's packaging demand comes from three places that rarely appear on the same quote: the medical center, the energy sector, and a food import and distribution trade serving one of the most diverse food scenes in the country.</p>`,
+  lede: `<p>Houston's packaging demand comes from three places that rarely appear on the same quote: the medical centre, the energy sector, and a food import and distribution trade serving one of the most diverse food scenes in the country.</p>`,
   layout: 'form-in-hero',
   sections: [
     {
@@ -253,7 +253,7 @@ export const phoenix: LocationPage = {
       html: `<p>Three heat-specific issues, in the order they cause trouble:</p>
 <ol>
   <li><strong>Adhesive softening.</strong> Crash-lock bases and glued joints rely on adhesive that softens at sustained high temperature. A base that holds indoors can release in a vehicle. Specify a heat-tolerant adhesive if boxes will see it.</li>
-  <li><strong>Tape failure.</strong> Pressure-sensitive tape loses adhesion in heat long before board loses strength. On heavier boxes, an H-pattern rather than a single center strip is worth the extra second.</li>
+  <li><strong>Tape failure.</strong> Pressure-sensitive tape loses adhesion in heat long before board loses strength. On heavier boxes, an H-pattern rather than a single centre strip is worth the extra second.</li>
   <li><strong>Cold chain in reverse.</strong> An insulated box designed to hold cold against a mild ambient will not hold it against 110°F. Coolant here has to be sized to the actual ambient, not to a national average.</li>
 </ol>
 <p>Heat is the variable that changes everything here. A box that sits in a vehicle at forty degrees needs its coolant sized for the ambient temperature rather than the journey length, which is how <a href="/product/cardboard-insulated-cold-boxes/">insulated cold boxes</a> are specified for this climate.</p>
@@ -266,7 +266,7 @@ export const phoenix: LocationPage = {
     },
     {
       h2: 'Last-mile distribution',
-      html: `<p>Phoenix's role as a western distribution point means a lot of packaging is specified here for delivery somewhere else. Where stock sits palletized before it moves, Edge Crush Test is the number that matters, and stacking lower is often a cheaper answer than upgrading the board.</p>`,
+      html: `<p>Phoenix's role as a western distribution point means a lot of packaging is specified here for delivery somewhere else. Where stock sits palletised before it moves, Edge Crush Test is the number that matters, and stacking lower is often a cheaper answer than upgrading the board.</p>`,
     },
   ],
   faqHeading: 'Phoenix packaging questions',
@@ -275,12 +275,12 @@ export const phoenix: LocationPage = {
     { q: 'Which structures are most at risk in the heat?', a: 'Anything held together by glue rather than by folding — crash-lock bases and glued manufacturer\'s joints. Tell us the boxes will see sustained high temperatures and we specify an adhesive rated for it.' },
     { q: 'How is coolant sized for Phoenix summer conditions?', a: 'To the actual ambient temperature and journey length, not to a national average. A box that holds chill through a mild day will not hold it through a Phoenix afternoon on the same coolant.' },
     { q: 'How do I avoid small-order prices in a slow season?', a: 'Commit to an annual quantity for the volume price and take delivery on a call-off schedule — heavy before the season, light after it. The stock stays with us until you need it.' },
-    { q: 'Can stock go straight to a distribution center?', a: 'Yes. Most receiving sites have their own dock booking, pallet height limit and labeling format — send those with the enquiry and the shipment is built to them rather than corrected afterwards.' },
+    { q: 'Can stock go straight to a distribution centre?', a: 'Yes. Most receiving sites have their own dock booking, pallet height limit and labelling format — send those with the enquiry and the shipment is built to them rather than corrected afterwards.' },
     { q: 'What fails first when a box sits in extreme heat?', a: 'The adhesive, not the board. Tape creeps and flaps lift while the corrugated itself is still within its rating. A hot-melt rated for the temperature, or strapping instead of tape, addresses the actual failure rather than the assumed one.' },
     { q: 'How much coolant does a summer delivery route need here?', a: 'More than the same route elsewhere, sized to the vehicle interior rather than the outside temperature. A closed van in Phoenix runs far above ambient, and coolant calculated against the weather forecast rather than the cab reality runs out early.' },
-    { q: 'Does a reflective or light-colored box help in this climate?', a: 'Marginally, and only in direct sun. Inside a vehicle or a container the air temperature does the work and the box color makes little difference. Keeping stock out of direct light through a roller door matters more than what is printed on it.' },
+    { q: 'Does a reflective or light-coloured box help in this climate?', a: 'Marginally, and only in direct sun. Inside a vehicle or a container the air temperature does the work and the box colour makes little difference. Keeping stock out of direct light through a roller door matters more than what is printed on it.' },
     { q: 'How do you avoid small-order pricing during a slow season?', a: 'Order the year at once and take delivery across it. The unit price follows the total quantity rather than each delivery, so a call-off schedule gives you volume pricing without a warehouse full of boxes through the quiet months.' },
-    { q: 'Can stock be delivered straight into a distribution center?', a: 'Yes. Tell us the receiving window, the pallet height limit and any booking reference at quote stage. Freight to an appointment is priced differently from freight to a dock that receives all day.' },
+    { q: 'Can stock be delivered straight into a distribution centre?', a: 'Yes. Tell us the receiving window, the pallet height limit and any booking reference at quote stage. Freight to an appointment is priced differently from freight to a dock that receives all day.' },
   ],
   shop: [
     { path: '/product/cardboard-insulated-cold-boxes/', label: 'Insulated cold boxes' },

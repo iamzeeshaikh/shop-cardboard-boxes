@@ -56,7 +56,7 @@
     } },
     { name: 'printing', label: 'Printing' },
     { name: 'finish', label: 'Finish' },
-    { name: 'colour_note', label: 'Colors' },
+    { name: 'colour_note', label: 'Colours' },
     { name: 'artwork_status', label: 'Artwork' },
   ];
 

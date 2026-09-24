@@ -55,7 +55,7 @@ const hasStatePage = location.kind === 'city' && location.stateSlug && LOCATIONS
  * Each location page reached the rest of the set only through the hub, which left
  * forty pages holding a single inbound link each. Link the cluster instead: a city
  * to the others in its state and then its region, a state to the cities we cover in
- * it and then its neighbors. Navigation only — none of it claims a local presence.
+ * it and then its neighbours. Navigation only — none of it claims a local presence.
  */
 /** What kind of page a link leads to, so the card can say so. */
 const kindOf = (path: string): string =>

@@ -32,13 +32,10 @@ export interface MetaOverride {
  */
 export const META_OVERRIDES: Record<string, MetaOverride> = {
   // ---- Homepage. 27,568 impressions, 0.2% CTR at position 10.2. The old title led
-  // with the brand; "cardboard boxes" is the query that has to be first.
-  // 2026-09-24: the "Custom & Wholesale" title still ran at 0.08% CTR (13,567 impressions,
-  // Sept 1-21). The terms it shows for are buyer terms — "boxes for sale", "cheap
-  // shipping boxes" — so the title now leads with those and the price. ----
+  // with the brand; "cardboard boxes" is the query that has to be first. ----
   '/': {
-    title: 'Cardboard Boxes for Sale From $0.20 | Cheap Shipping Boxes',
-    description: 'Buy cardboard and corrugated shipping boxes from $0.20 a box. 100-box minimum, any size, plain or printed, with free design and free US shipping.',
+    title: 'Cardboard Boxes — Custom & Wholesale | Shop Cardboard Boxes',
+    description: 'Custom cardboard boxes made to your size, from 100 units. Shipping, food, gift and retail packaging with free design, wholesale pricing and US-wide delivery.',
     extraJsonLd: () => [JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'WebSite',
@@ -98,8 +95,8 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Open trays that stack on a pallet without crushing the layer beneath. Board grade chosen for your gross weight and sized to your pallet footprint.',
   },
   '/product/cardboard-biscuit-packaging-boxes/': {
-    title: 'Biscuit Boxes | Cardboard Biscuit Packaging Wholesale',
-    description: 'Biscuit boxes sized to your count per pack, with window and lid options and corner protection for stacking. Printed from 100 units.',
+    title: 'Cardboard Biscuit Packaging Boxes | Custom Printed, Wholesale',
+    description: 'Biscuit boxes sized to your count per pack, with window and lid options and corner protection for stacking. Printed with your branding from 100 units.',
   },
   '/product/round-cardboard-boxes/': {
     title: 'Round Cardboard Boxes With Lids | Custom Sizes, Wholesale',
@@ -114,8 +111,8 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Corrugated boxes in 32 to 90+ ECT board — single, double and triple wall. Any size, plain or printed, bought in bulk with free US shipping.',
   },
   '/product/cardboard-corrugated-pallet-boxes/': {
-    title: 'Corrugated Pallet Boxes | Cardboard Pallet Boxes, Bulk',
-    description: 'Corrugated pallet boxes in double and triple wall board on standard pallet footprints, for bulk, industrial and export freight. Custom sizes.',
+    title: 'Corrugated Pallet Boxes | Heavy Duty Bulk Containers',
+    description: 'Double and triple wall corrugated pallet boxes on standard pallet footprints. Built for bulk, industrial and export freight. Custom sizes available.',
   },
   '/product/cardboard-insulated-cold-boxes/': {
     title: 'Insulated Shipping Boxes | Cold Chain Cardboard Packaging',
@@ -126,16 +123,16 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Buy cardboard boxes as singles rather than by the pallet. Individual shipping boxes in small, medium and large, with custom sizes on request.',
   },
   '/product/cardboard-box-inserts/': {
-    title: 'Box Inserts for Packaging | Custom Cardboard Inserts',
-    description: 'Cardboard box inserts and corrugated inserts die-cut to your product so nothing shifts in transit. From $0.20 each with a 100-unit minimum.',
+    title: 'Cardboard Box Inserts & Dividers | Made to Your Product',
+    description: 'Die-cut cardboard inserts, dividers and partitions cut to your product dimensions. Stops movement in transit without extra void fill.',
   },
   '/product/decorative-cardboard-boxes/': {
     title: 'Decorative Cardboard Boxes | Printed Storage & Gift Boxes',
     description: 'Decorative cardboard boxes for storage, display and gifting, printed inside and out. Lidded, patterned and custom sizes from 100 units.',
   },
   '/product/cardboard-divider-packaging/': {
-    title: 'Cardboard Bottle Dividers | Box Partitions, Custom Cells',
-    description: 'Cardboard bottle dividers and partitions that turn one box into protected cells for bottles, glassware and multipacks. Cut to your product.',
+    title: 'Cardboard Dividers & Divider Packaging | Custom Cell Sizes',
+    description: 'Interlocking cardboard dividers that turn one box into protected cells for bottles, glassware and multipacks. Cell sizes cut to your product.',
   },
   '/product/pink-cardboard-boxes/': {
     title: 'Pink Cardboard Boxes | Pink Shipping & Packaging Boxes',
@@ -146,12 +143,12 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Large and extra large cardboard boxes for moving, storage and bulk shipping. Double wall board for heavy loads, in stock sizes or made to measure.',
   },
   '/product/colored-cardboard-boxes/': {
-    title: 'Colored Cardboard Boxes | Colored Shipping & Gift Boxes',
-    description: 'Colored cardboard boxes in pink, black, white, brown and full-color print. Mailer, shipping and lidded formats, custom sized from 100 units.',
+    title: 'Colored Cardboard Boxes | Coloured Shipping & Gift Boxes',
+    description: 'Coloured cardboard boxes in pink, black, white, brown and full-colour print. Mailer, shipping and lidded formats, custom sized from 100 units.',
   },
   '/product/rectangle-cardboard-boxes/': {
-    title: 'Rectangular Shipping Boxes | Rectangle Cardboard Boxes',
-    description: 'Rectangular shipping boxes cut to your exact length, width and height, the most space-efficient carton for parcels and shelves. From $0.20 each.',
+    title: 'Rectangle Cardboard Boxes | Rectangular Boxes, Any Size',
+    description: 'Rectangular cardboard boxes cut to your exact length, width and height. The most space-efficient shape for mixed loads and shelf stacking.',
   },
   '/product/4x4-cardboard-boxes/': {
     title: '4x4 Cardboard Boxes | 4x4x4 Small Square Shipping Boxes',
@@ -167,7 +164,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/blank-cardboard-boxes/': {
     title: 'Blank Cardboard Boxes | Unprinted Plain Boxes in Bulk',
-    description: 'Plain unprinted cardboard boxes for resellers and fulfillment. Kraft or white board in every size, ready for your own labels. Bulk pricing.',
+    description: 'Plain unprinted cardboard boxes for resellers and fulfilment. Kraft or white board in every size, ready for your own labels. Bulk pricing.',
   },
   '/product/cardboard-vegetable-packaging-boxes/': {
     title: 'Vegetable & Produce Boxes | Vented Cardboard Packaging',
@@ -187,15 +184,15 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/double-wall-cardboard-boxes/': {
     title: 'Double Wall Cardboard Boxes | 48 ECT, 30–65 lb Loads',
-    description: 'Double wall corrugated boxes in 48 ECT BC-flute board for palletized freight and heavy goods. Any size, bought in bulk with free US shipping.',
+    description: 'Double wall corrugated boxes in 48 ECT BC-flute board for palletised freight and heavy goods. Any size, bought in bulk with free US shipping.',
   },
   '/product/triple-wall-corrugated-cardboard-boxes/': {
     title: 'Triple Wall Boxes | Heavy Duty Corrugated, 90+ ECT',
     description: 'Triple wall corrugated boxes for machinery, industrial parts and export freight. Carries 65–300 lb, lighter and cheaper than a timber crate.',
   },
   '/product/cardboard-sleeve-packaging/': {
-    title: 'Cardboard Sleeves | Carton Sleeve Packaging, Any Size',
-    description: 'Printed cardboard sleeves that slide over a plain tray or box, the cheapest way to run seasonal or multi-SKU artwork. From $0.20 each.',
+    title: 'Cardboard Sleeves | Printed Sleeve Packaging, Any Size',
+    description: 'Printed cardboard sleeves that slide over a plain inner tray — the cheapest way to run seasonal or multi-SKU artwork without retooling.',
   },
   '/product/cardboard-boxes-with-holes/': {
     title: 'Cardboard Boxes With Holes | Vented & Hand Hole Boxes',
@@ -206,16 +203,16 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Hexagon cardboard boxes with lift-off lids — distinctive on a shelf and, unlike round boxes, they still stack efficiently on a pallet.',
   },
   '/product/cardboard-ring-boxes/': {
-    title: 'Cardboard Ring Boxes | Small Jewelry Boxes, Wholesale',
-    description: 'Small cardboard ring and jewelry boxes with foam or card inserts. Rigid and folding styles, printed or plain, from 100 units.',
+    title: 'Cardboard Ring Boxes | Small Jewellery Boxes, Wholesale',
+    description: 'Small cardboard ring and jewellery boxes with foam or card inserts. Rigid and folding styles, printed or plain, from 100 units.',
   },
   '/product/cardboard-liquor-gift-boxes/': {
     title: 'Liquor Gift Boxes | Cardboard Bottle Presentation Boxes',
     description: 'Rigid and folding liquor gift boxes sized to spirit and wine bottles, with fitted inserts and premium print finishes. Wholesale pricing.',
   },
   '/product/tiny-cardboard-boxes/': {
-    title: 'Tiny Cardboard Boxes | Mini Boxes for Samples & Jewelry',
-    description: 'Tiny cardboard boxes under 4 x 4 x 2 inches for samples, jewelry, USB drives and single cosmetics. Custom sizes from $0.20 and 100 units.',
+    title: 'Tiny Cardboard Boxes | Mini Boxes for Samples & Jewellery',
+    description: 'Tiny cardboard boxes under 4 x 4 x 2 inches for samples, jewellery, USB drives and single cosmetics. Custom sizes from 100 units.',
   },
   '/product/cardboard-counter-display-units/': {
     title: 'Counter Display Units | Cardboard CDUs for Retail Tills',
@@ -230,8 +227,8 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Ventilated fruit packaging boxes and trays that stack on a pallet without crushing. Die-cut airflow and hand holes, wholesale quantities.',
   },
   '/product/cardboard-cylindrical-boxes/': {
-    title: 'Cylinder Boxes | Cylindrical Cardboard Packaging',
-    description: 'Cylinder boxes and cardboard tubes with fitted end caps for candles, cosmetics, food and rolled goods. Any diameter, from 100 units.',
+    title: 'Cylindrical Cardboard Boxes | Circular Tube Packaging',
+    description: 'Cylindrical cardboard boxes and circular tubes with fitted end caps, for candles, cosmetics, confectionery and rolled goods. Any diameter.',
   },
   '/product/cardboard-gift-boxes/': {
     title: 'Cardboard Gift Boxes | Printed & Rigid Gift Packaging',
@@ -242,20 +239,20 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Cardboard soap boxes and sleeves in kraft, white and printed board. Sized to your bar, with window options. Wholesale from 100 units.',
   },
   '/product/foldable-cardboard-boxes/': {
-    title: 'Fold Up Cardboard Boxes | Foldable Flat-Pack Boxes',
-    description: 'Fold up cardboard boxes that ship flat and assemble without tape. Heavy duty and printed options, from $0.20 a box with a 100-box minimum.',
+    title: 'Foldable Cardboard Boxes | Collapsible Flat-Pack Boxes',
+    description: 'Foldable cardboard boxes that collapse flat for storage and reassemble without tape. Useful where storage space costs more than the box.',
   },
   '/product/small-cardboard-boxes/': {
-    title: 'Small Cardboard Boxes for Sale | Small Shipping Boxes',
-    description: 'Small cardboard shipping boxes from 4 x 4 x 4 to 8 x 6 x 4 inches, plain or printed. From $0.20 a box, 100-box minimum, free US shipping.',
+    title: 'Small Cardboard Boxes | 4x4 to 8x6, Plain or Printed',
+    description: 'Small cardboard boxes from 4 x 4 x 4 to 8 x 6 x 4 inches for single-item ecommerce, samples and small goods. Bulk pricing, custom sizes.',
   },
   '/product/black-cardboard-boxes/': {
     title: 'Black Cardboard Boxes | Matte Black Gift & Mailer Boxes',
     description: 'Black cardboard boxes in matte and gloss finishes, from rigid gift boxes to printed mailers. Foil and spot UV work particularly well on black.',
   },
   '/product/lunch-cardboard-boxes/': {
-    title: 'Cardboard Lunch Boxes From $0.20 | Catering, Wholesale',
-    description: 'Food-grade cardboard lunch boxes for catering, events and packed lunches. Vented, compartmented and printed options, bought in bulk.',
+    title: 'Cardboard Lunch Boxes | Catering & Packed Lunch Boxes',
+    description: 'Food-grade cardboard lunch boxes for catering, events and meal deals. Vented, compartmented and printed options, bought in bulk.',
   },
   '/product/cardboard-boxes-with-window/': {
     title: 'Cardboard Boxes With Windows | Clear PET or Open Cut-Out',
@@ -270,8 +267,8 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Ornament boxes with fitted cardboard compartments that protect fragile decorations year after year. Custom cell sizes and lidded formats.',
   },
   '/product/cardboard-meat-packaging-boxes/': {
-    title: 'Meat Packaging Boxes Wholesale | Cardboard Meat Boxes',
-    description: 'Food-grade meat packaging boxes for butchers and processors, built for chilled and frozen meat. Liner options, from $0.20 a box and 100 units.',
+    title: 'Meat Packaging Boxes | Leak-Resistant Cardboard, Cold Chain',
+    description: 'Food-grade meat packaging boxes with moisture barriers and insulated liner options for chilled and frozen distribution. Wholesale quantities.',
   },
   '/product/luxury-cardboard-boxes/': {
     title: 'Luxury Cardboard Boxes | Rigid, Magnetic & Foil Finished',
@@ -291,19 +288,19 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/cardboard-rigid-drawer-boxes/': {
     title: 'Rigid Drawer Boxes | Sliding Cardboard Presentation Boxes',
-    description: 'Rigid drawer boxes with a wrapped chipboard frame and a sliding inner tray, for premium retail, jewelry and technology packaging.',
+    description: 'Rigid drawer boxes with a wrapped chipboard frame and a sliding inner tray, for premium retail, jewellery and technology packaging.',
   },
   '/product/cardboard-cosmetic-packaging/': {
     title: 'Cosmetic Packaging Boxes | Custom Printed Cardboard Cartons',
-    description: 'Cardboard cosmetic packaging for serums, creams and color ranges. Small-format cartons with soft-touch, foil and spot UV finishes.',
+    description: 'Cardboard cosmetic packaging for serums, creams and colour ranges. Small-format cartons with soft-touch, foil and spot UV finishes.',
   },
   '/product/cardboard-food-packaging/': {
     title: 'Cardboard Food Packaging | Food-Grade Boxes & Coatings',
     description: 'Food-grade cardboard packaging with grease-resistant coatings, vented lids and cold-chain liners. Printed with food-safe inks, in bulk.',
   },
   '/product/cardboard-magazine-storage-boxes/': {
-    title: 'Cardboard Magazine Holders | Magazine Storage Boxes',
-    description: 'Cardboard magazine holders and storage boxes for offices, libraries and shelves. Open and lidded styles, plain or printed, from 100 units.',
+    title: 'Magazine Storage Boxes | Cardboard Magazine Files',
+    description: 'Cardboard magazine files and storage boxes that hold their shape on a shelf. Open-front and lidded formats, plain or printed.',
   },
   '/product/cardboard-muffin-boxes/': {
     title: 'Muffin Boxes | Cardboard Boxes With Muffin Inserts',
@@ -366,73 +363,5 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/cardboard-multi-compartment-boxes/': {
     description: 'Multi-compartment cardboard boxes with interlocking dividers that turn one box into protected cells. Cell sizes cut to your product dimensions.',
-  },
-
-  // ---- 2026-09-24 GSC pass: pages in the top 15 with CTR under 1%, and product pages
-  // still carrying the recovered WordPress title. Titles lead with the query each page
-  // is actually shown for; descriptions repeat the price and minimum the page states. ----
-  '/product/cardboard-thermal-food-boxes/': {
-    title: 'Thermal Food Boxes | Insulated Cardboard Food Packaging',
-    description: 'Insulated cardboard food boxes that keep meals hot or cold in transit, for delivery, catering and meal kits. From $0.20 each, 100-unit minimum.',
-  },
-  '/product/christmas-cardboard-gift-boxes/': {
-    title: 'Christmas Gift Boxes | Printed Cardboard Holiday Gift Boxes',
-    description: 'Christmas gift boxes in printed cardboard for retail and corporate gifting. Custom sizes, holiday artwork and finishes, from $0.20 a box.',
-  },
-  '/product/christmas-cardboard-boxes/': {
-    title: 'Christmas Boxes | Cardboard Holiday Packaging & Storage',
-    description: 'Christmas boxes for shipping seasonal products and storing decorations. Sturdy cardboard, custom sizes and festive printing from 100 units.',
-  },
-  '/product/cardboard-hanging-display-packaging/': {
-    title: 'Hanging Display Packaging | Hook & Peg Cardboard Boxes',
-    description: 'Hanging display packaging for retail hooks and pegboards. Printed cardboard in custom sizes, from $0.20 a box with a 100-box minimum.',
-  },
-  '/product/cardboard-boxes-with-handle/': {
-    title: 'Cardboard Boxes With Handles | Carry Boxes From $0.20',
-    description: 'Cardboard boxes with handles built in, for takeaway, gifts, moving and retail. Custom sizes and printing, from $0.20 a box, 100-box minimum.',
-  },
-  '/product/cardboard-rigid-flip-top-boxes/': {
-    title: 'Flip Top Boxes | Rigid Cardboard Flip Top Gift Boxes',
-    description: 'Rigid flip top boxes with a hinged lid for gifts, cosmetics and premium retail. Custom sizes, wraps and inserts, from $0.20 and 100 units.',
-  },
-  '/product/cardboard-eco-friendly-compostable-boxes/': {
-    title: 'Compostable Shipping Boxes | Biodegradable Cardboard',
-    description: 'Compostable shipping boxes in biodegradable, recyclable cardboard with water-based inks. Custom sizes and printing from $0.20 a box.',
-  },
-  '/product/brown-cardboard-boxes/': {
-    title: 'Brown Cardboard Boxes for Sale | Plain Kraft, From $0.20',
-    description: 'Plain brown cardboard boxes for shipping, moving and storage in any size. From $0.20 a box with a 100-box minimum and free US shipping.',
-  },
-  '/product/cardboard-donut-boxes/': {
-    title: 'Donut Boxes | Cardboard Doughnut Boxes, Wholesale',
-    description: 'Cardboard donut boxes with grease-resistant board and optional windows, sized for half-dozen and dozen packs. From $0.20 a box, 100-box minimum.',
-  },
-  '/product/cardboard-egg-trays/': {
-    title: 'Cardboard Egg Trays | Egg Trays Wholesale & in Bulk',
-    description: 'Cardboard egg trays for farms, stores and packing stations, sized to your egg count. Bought in bulk, from $0.20 each with a 100-unit minimum.',
-  },
-  '/product/cardboard-gable-boxes/': {
-    title: 'Gable Boxes | Cardboard Gable Boxes With Carry Handles',
-    description: 'Cardboard gable boxes with a built-in carry handle for food, favors and retail gifts. Custom sizes and printing, from $0.20 and 100 units.',
-  },
-  '/product/cardboard-shadow-boxes/': {
-    title: 'Cardboard Shadow Boxes | Shadow Box Packaging',
-    description: 'Cardboard shadow boxes with a deep frame and inserts for crafts, displays and keepsake products. Custom sizes and printing from 100 units.',
-  },
-  '/product/cardboard-soap-packaging/': {
-    title: 'Soap Bar Packaging | Custom Cardboard Soap Packaging',
-    description: 'Soap bar packaging in printed cardboard for handmade and retail soaps, with recyclable board and secure folds. From $0.20 each, 100 units.',
-  },
-  '/product/cardboard-sushi-boxes/': {
-    title: 'Sushi Boxes | Cardboard Sushi Boxes Wholesale',
-    description: 'Cardboard sushi boxes for restaurants and takeout, with food-safe coatings and window options. From $0.20 a box with a 100-box minimum.',
-  },
-  '/product/cardboard-wifi-device-boxes/': {
-    title: 'WiFi Device Boxes | Cardboard Router Packaging',
-    description: 'Cardboard boxes for routers, WiFi devices and small electronics, with inserts that hold the device and cables in place. From 100 units.',
-  },
-  '/product/custom-cardboard-boxes-with-logo/': {
-    title: 'Custom Cardboard Boxes With Logo | Printed From 100 Units',
-    description: 'Custom cardboard boxes printed with your logo for shipping, retail and gifting. Any size, free design help, from $0.20 a box and 100 units.',
   },
 };

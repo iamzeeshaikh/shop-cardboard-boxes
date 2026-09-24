@@ -46,7 +46,7 @@ ${specTable('What an inch costs', ['Box', 'Volume', 'Billable at a 139 divisor']
     { q: 'Can you meet a fixed release or tour date?', a: 'Production runs 8–10 business days from artwork approval. Tell us the date at quote stage and we will confirm it before you commit rather than after.' },
     { q: 'Printed mailer or printed shipper for merchandise?', a: 'Mailer, in almost every case. It is what the customer opens and photographs. A printed outer shipper is seen briefly and recycled.' },
     { q: 'How do I run several merchandise designs cheaply?', a: 'Keep one box structure and vary a printed sleeve or a label. One dieline, one structural approval, and only the artwork changes per design.' },
-    { q: 'How much does dropping one air freight band actually save?', a: 'Enough that it usually pays for the tooling in a single shipment. Bands step at fixed dimensional thresholds, so a box a centimeter over one pays the next band\'s rate on every unit for the life of the design. Send a week of shipment dimensions and we will show where your current sizes sit against the bands.' },
+    { q: 'How much does dropping one air freight band actually save?', a: 'Enough that it usually pays for the tooling in a single shipment. Bands step at fixed dimensional thresholds, so a box a centimetre over one pays the next band\'s rate on every unit for the life of the design. Send a week of shipment dimensions and we will show where your current sizes sit against the bands.' },
     { q: 'Can a merchandise box be reused as the mailer to the customer?', a: 'Where the print survives the trade journey, yes, and it saves a repack. The usual obstacle is that the case is scuffed by the time it reaches the merch table. A plain outer holding printed inners keeps the retail piece clean until it is sold.' },
     { q: 'What lead time does a fixed release or tour date need?', a: 'Production is normally 8–10 business days from artwork approval, plus transit. For a date that cannot move, build a week of contingency in and send dimensions before the artwork is signed off — the dieline can be cut while the print is still being argued about.' },
     { q: 'Does healthcare distribution need a different outer from retail?', a: 'Usually a plainer one. Where a carton carries regulated content, the outer\'s job is to protect it and to identify the contents unambiguously, not to sell. That means a legible case code and a board grade set for the warehouse stack rather than for the shelf.' },
@@ -96,7 +96,7 @@ export const indiana: LocationPage = {
   ],
   faqHeading: 'Indiana packaging questions',
   faqs: [
-    { q: 'Why is offset printing preferred for pharmaceutical cartons?', a: 'Consistency. A mixed spot ink reproduces identically across runs and small regulated type stays sharp. Digital printing simulates color in CMYK, which drifts slightly between batches.' },
+    { q: 'Why is offset printing preferred for pharmaceutical cartons?', a: 'Consistency. A mixed spot ink reproduces identically across runs and small regulated type stays sharp. Digital printing simulates colour in CMYK, which drifts slightly between batches.' },
     { q: 'How do you package an awkwardly shaped component?', a: 'Build the box to the bounding box — the largest dimension in each axis — then use a die-cut insert to fill the space the shape leaves and to protect any protruding fittings, which is where punctures actually happen.' },
     { q: 'Why do long boxes fail more often than cubes?', a: 'A long panel buckles at a much lower load than a short one, so a tall or long box loses stacking strength faster than a cube of the same board. Panel support and proportion matter as much as board grade.' },
     { q: 'Can you supply to a production line schedule?', a: 'Yes, through scheduled call-off. Commit to an annual quantity for the volume price and take delivery on a schedule that matches your line rather than your storage.' },
@@ -104,7 +104,7 @@ export const indiana: LocationPage = {
     { q: 'Why does a long box fail more often than a cube of the same volume?', a: 'Because the span is unsupported in the middle and the load path is longer. A cube transfers weight through four corner posts over a short distance; a long carton flexes between them. Either the board grade goes up or an internal partition breaks the span into two.' },
     { q: 'How is an awkwardly shaped component packaged without wasting board?', a: 'By building the insert to the shape and the outer to a rectangle. A carton cut to an irregular outline costs more, nests badly on a pallet and gains nothing. The insert absorbs the shape; the box stays square.' },
     { q: 'Can you produce against a line-side delivery schedule?', a: 'Yes. The annual quantity sets the price and the deliveries follow your build schedule. Tell us the call-off pattern at quote stage, since it affects the freight rather than the unit cost.' },
-    { q: 'What changes when a pharmaceutical carton is produced a second time?', a: 'Nothing should, and that is the point. The approved dieline and color standard stay on file and the second run is produced against them rather than re-specified. Where anything must change, it is re-approved before production rather than adjusted on press.' },
+    { q: 'What changes when a pharmaceutical carton is produced a second time?', a: 'Nothing should, and that is the point. The approved dieline and colour standard stay on file and the second run is produced against them rather than re-specified. Where anything must change, it is re-approved before production rather than adjusted on press.' },
     { q: 'Does a heavier component always need a heavier board?', a: 'Not always. If the weight is spread across the base, board grade is the lever. If it is concentrated on a point or an edge, the board never solves it and an insert that spreads the load into the corners does. Send the weight and the contact area rather than the weight alone.' },
   ],
   shop: [
@@ -188,7 +188,7 @@ export const maryland: LocationPage = {
       html: `<p>Chesapeake seafood ships live or chilled, and in both cases the difficulty is water rather than temperature. Live product carries moisture with it; chilled product generates condensation every time the box crosses a temperature boundary. Untreated board absorbs both and loses strength quickly.</p>
 <p>The specification is a moisture barrier plus an insulating liner, with the coolant sized to the journey rather than to the box. Vents are a judgement call: live product needs airflow, chilled product needs the temperature held, and those pull in opposite directions.</p>
 <p>For live and freshly landed catch, <a href="/product/cardboard-seafood-packaging-boxes/">seafood packaging with drainage vents</a> takes the airflow side of that trade.</p>
-<p>For chilled product traveling further, <a href="/product/cardboard-insulated-cold-boxes/">insulated cold boxes</a> take the other side and hold the temperature instead.</p>`,
+<p>For chilled product travelling further, <a href="/product/cardboard-insulated-cold-boxes/">insulated cold boxes</a> take the other side and hold the temperature instead.</p>`,
     },
     {
       h2: 'Biotech and laboratory shipping',
@@ -238,7 +238,7 @@ export const colorado: LocationPage = {
     {
       h2: 'Craft beverage packaging',
       html: `<p>Beverage packaging is a fit problem, not a strength problem. Glass and cans survive compression well and impact badly, and the impact that damages them is nearly always container against container.</p>
-<p>Corrugated dividers that hold each unit separately solve it, and the divider grid matters more than the board grade. The arithmetic is worth getting right: cell size is the container diameter plus two or three millimeters, and the divider walls themselves take up length inside the box — a common omission that makes the grid not fit.</p>
+<p>Corrugated dividers that hold each unit separately solve it, and the divider grid matters more than the board grade. The arithmetic is worth getting right: cell size is the container diameter plus two or three millimetres, and the divider walls themselves take up length inside the box — a common omission that makes the grid not fit.</p>
 ${specTable('Common beverage configurations', ['Config', 'Gross weight', 'Board'], [
   ['4-pack cans', 'Around 4 lb', 'Single wall with dividers'],
   ['6 bottles', 'Around 20 lb', 'Single or double wall'],
@@ -246,7 +246,7 @@ ${specTable('Common beverage configurations', ['Config', 'Gross weight', 'Board'
   ['24 cans', 'Around 25 lb', 'Double wall, handled'],
 ])}
 <p>Bottles fail in transit where they touch, so the divider does more work than the outer board. <a href="/product/cardboard-boxes-for-bottles/">Bottle packaging with corrugated dividers</a> keeps each neck and base separated through the journey.</p>
-<p>Taprooms and juice producers selling over the counter need the load carried rather than shipped, which <a href="/product/cardboard-juice-bottle-carriers/">bottle carriers with a center handle</a> are built for.</p>
+<p>Taprooms and juice producers selling over the counter need the load carried rather than shipped, which <a href="/product/cardboard-juice-bottle-carriers/">bottle carriers with a centre handle</a> are built for.</p>
 <p>Cell sizing is where a divider grid goes wrong, and <a href="/resources/cardboard-box-inserts-guide/">the divider sizing guide</a> works through the arithmetic.</p>`,
     },
     {
@@ -258,19 +258,19 @@ ${specTable('Common beverage configurations', ['Config', 'Gross weight', 'Board'
     },
     {
       h2: 'Does altitude matter?',
-      html: `<p>For the box itself, not really — corrugated is not a sealed system and it equalizes freely. Where altitude does show up is in anything sealed inside the box: pouches, bags and containers that expand as external pressure drops, particularly on air freight.</p>
+      html: `<p>For the box itself, not really — corrugated is not a sealed system and it equalises freely. Where altitude does show up is in anything sealed inside the box: pouches, bags and containers that expand as external pressure drops, particularly on air freight.</p>
 <p>That is a filling and sealing question rather than a board question, but it changes the box in one respect: an expanding inner pack needs headroom, or it presses against a lid that was sized flat. If you ship sealed pouches by air, allow for it in the internal height.</p>`,
     },
   ],
   faqHeading: 'Colorado packaging questions',
   faqs: [
-    { q: 'How do I size a divider grid for cans or bottles?', a: 'Cell size is the container diameter plus two to three millimeters. Then add the divider walls — on a four-wide grid that is three internal walls, each around 3 mm, which has to exist inside the box length.' },
+    { q: 'How do I size a divider grid for cans or bottles?', a: 'Cell size is the container diameter plus two to three millimetres. Then add the divider walls — on a four-wide grid that is three internal walls, each around 3 mm, which has to exist inside the box length.' },
     { q: 'What board suits a 12-bottle case?', a: 'Double wall. Twelve full bottles is around 40 lb, and the load concentrates on the base. The dividers do the protecting; the board handles the stack.' },
-    { q: 'Does altitude affect cardboard boxes?', a: 'Not the box itself — corrugated equalizes freely. It affects sealed pouches and containers inside the box, which expand as external pressure drops. Allow headroom in the internal height if you ship sealed packs by air.' },
+    { q: 'Does altitude affect cardboard boxes?', a: 'Not the box itself — corrugated equalises freely. It affects sealed pouches and containers inside the box, which expand as external pressure drops. Allow headroom in the internal height if you ship sealed packs by air.' },
     { q: 'What packaging suits a brand selling on sustainability?', a: 'A tight box with a die-cut corrugated insert, uncoated or with a water-based coating. It recycles in one piece, and right-sizing reduces measured impact more than most material substitutions do.' },
     { q: 'Can carriers be printed with brand artwork?', a: 'Yes. Beverage carriers are usually flexo-printed for bold flat artwork, or litho-laminated where photographic quality is needed. Both are quoted per unit at your volume.' },
-    { q: 'Does thin air at altitude affect a sealed carton?', a: 'Not the board, but it can affect what is inside it. A sealed bag filled near sea level swells at altitude and presses on the carton walls. Where a bag is part of the pack, allowing a few millimeters of clearance costs nothing and prevents a bulging carton on the shelf.' },
-    { q: 'How is a divider grid sized for cans rather than bottles?', a: 'Cans are uniform along their height, so the cell is diameter plus two to three millimeters and nothing else. Bottles taper, so the cell has to hold the base and the neck separately. Mixing the two in one grid means designing for the bottle and letting the can sit loose.' },
+    { q: 'Does thin air at altitude affect a sealed carton?', a: 'Not the board, but it can affect what is inside it. A sealed bag filled near sea level swells at altitude and presses on the carton walls. Where a bag is part of the pack, allowing a few millimetres of clearance costs nothing and prevents a bulging carton on the shelf.' },
+    { q: 'How is a divider grid sized for cans rather than bottles?', a: 'Cans are uniform along their height, so the cell is diameter plus two to three millimetres and nothing else. Bottles taper, so the cell has to hold the base and the neck separately. Mixing the two in one grid means designing for the bottle and letting the can sit loose.' },
     { q: 'What board suits a case that will sit in a cold store?', a: 'One graded for its damp strength rather than its dry rating, because a cold store condenses onto anything brought in warm. The grade is chosen for the state the box will actually be in when it carries the load, not the state it arrives in.' },
     { q: 'Can carriers be printed on both the outside and the handle panel?', a: 'Yes. The handle panel is the face a customer looks at while carrying it, and it is the one most often left blank. It prints in the same pass as the rest, so it costs nothing beyond the artwork.' },
     { q: 'What undermines a recyclability claim on a printed box?', a: 'Laminates, foil and heavy varnish, in that order. Water-based inks and dispersion coatings stay in the paper stream. If the claim is going on the box, the finish has to be chosen before the artwork rather than after it.' },

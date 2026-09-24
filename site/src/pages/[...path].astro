@@ -20,7 +20,7 @@ const snapshot: Snapshot = found ? enhance(found) : toSnapshot({
   description: '',
   robots: 'noindex, follow',
   bodyClass: 'error404',
-  contentHtml: '<div class="site-content"><div class="scb-not-found"><h1>Page not found</h1><p>The page you requested could not be found. Try the <a href="/products/">full box catalog</a>, our <a href="/resources/">packaging guides</a>, or <a href="/contact-us/">talk to us</a>.</p><a class="scb-btn scb-btn-solid" href="/">Return to homepage</a></div></div>',
+  contentHtml: '<div class="site-content"><div class="scb-not-found"><h1>Page not found</h1><p>The page you requested could not be found. Try the <a href="/products/">full box catalogue</a>, our <a href="/resources/">packaging guides</a>, or <a href="/contact-us/">talk to us</a>.</p><a class="scb-btn scb-btn-solid" href="/">Return to homepage</a></div></div>',
 });
 
 const productPrice = products.find((product) => product.path === snapshot.path)?.price;

@@ -35,7 +35,7 @@ export const jacksonville: LocationPage = {
   faqs: [
     { q: 'Do corrugated crates need ISPM 15 treatment?', a: 'No. Heat treatment and marking apply to solid wood packaging. Corrugated is exempt, which removes a cost, a lead time and a compliance step from an export shipment.' },
     { q: 'How much does port humidity cost in stacking strength?', a: 'Enough to plan around. Days held in humid conditions remove a substantial fraction of a box\'s stacking capacity, so export freight is normally specified a grade above the equivalent domestic shipment.' },
-    { q: 'Can you deliver into a forwarder rather than to us?', a: 'Yes, and for export work it saves a leg of domestic freight. Forwarders usually specify a delivery window and a labeling format; send both with the enquiry.' },
+    { q: 'Can you deliver into a forwarder rather than to us?', a: 'Yes, and for export work it saves a leg of domestic freight. Forwarders usually specify a delivery window and a labelling format; send both with the enquiry.' },
     { q: 'What is the practical weight ceiling for a corrugated crate?', a: 'Several hundred pounds evenly distributed and strapped to a pallet. Concentrated loads need an insert that spreads the weight across the base rather than a heavier crate.' },
     { q: 'How many box sizes should a distributor hold?', a: 'Usually three or four, each covering roughly a quarter of shipments. Beyond that, fragmented purchasing costs more than the closer fit saves.' },
     { q: 'What does removing the timber paperwork actually save on a shipment?', a: 'A treatment step, a stamp and a certificate, plus the delay of arranging them. On a schedule where a container has a booked sailing, that process time is often worth more than the difference in material cost.' },
@@ -118,12 +118,12 @@ export const fortWorth: LocationPage = {
 
 export const columbus: LocationPage = {
   slug: 'columbus', kind: 'city', name: 'Columbus', stateName: 'Ohio', stateSlug: 'ohio', region: 'Midwest',
-  title: 'Cardboard Boxes in Columbus | Apparel Fulfillment & Returns',
-  description: 'Cardboard packaging for Columbus businesses — apparel fulfillment boxes, resealable mailers built for returns, and high-volume distribution ordering.',
+  title: 'Cardboard Boxes in Columbus | Apparel Fulfilment & Returns',
+  description: 'Cardboard packaging for Columbus businesses — apparel fulfilment boxes, resealable mailers built for returns, and high-volume distribution ordering.',
   h1: 'Cardboard Boxes for Columbus',
   eyebrow: 'City',
-  summary: 'Apparel fulfillment, resealable mailers built around returns, and distribution ordering at real volume.',
-  lede: `<p>Columbus does an unusual amount of apparel fulfillment, and apparel has the highest return rate of any ecommerce category. That single fact should shape the packaging more than it usually does.</p>`,
+  summary: 'Apparel fulfilment, resealable mailers built around returns, and distribution ordering at real volume.',
+  lede: `<p>Columbus does an unusual amount of apparel fulfilment, and apparel has the highest return rate of any ecommerce category. That single fact should shape the packaging more than it usually does.</p>`,
   layout: 'form-in-hero',
   facts: [
     { label: 'Minimum', value: '100 boxes' },
@@ -138,25 +138,25 @@ export const columbus: LocationPage = {
 <p>Two details matter. The second strip has to be far enough from the first that the flap still closes cleanly, and the return address panel should be printed rather than relying on a label the customer has to find.</p>`,
     },
     {
-      h2: 'Fulfillment box ladders',
-      html: `<p>At fulfillment volume the box ladder matters more than any individual box. Every additional size is a decision the packer makes, a SKU that misses a volume break, and shelf space in the pick area.</p>
+      h2: 'Fulfilment box ladders',
+      html: `<p>At fulfilment volume the box ladder matters more than any individual box. Every additional size is a decision the packer makes, a SKU that misses a volume break, and shelf space in the pick area.</p>
 <p>Three or four sizes covering roughly a quarter of orders each is where most apparel operations land. Because carriers bill on dimensional weight, a shallow rectangle beats a cube for folded garments on both fit and freight. <a href="/resources/cardboard-box-sizes-guide/">The sizes guide</a> covers drawing the cut lines from real order data.</p>`,
     },
     {
       h2: 'Buying at distribution scale',
-      html: `<p>Above roughly 10,000 units, board is bought at mill rates and scheduled call-off delivery becomes available — commit to the annual quantity, take it monthly. That matters in fulfillment, where pick-area space is genuinely scarce. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale ordering</a> covers the terms.</p>`,
+      html: `<p>Above roughly 10,000 units, board is bought at mill rates and scheduled call-off delivery becomes available — commit to the annual quantity, take it monthly. That matters in fulfilment, where pick-area space is genuinely scarce. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale ordering</a> covers the terms.</p>`,
     },
   ],
-  faqHeading: 'Columbus fulfillment questions',
+  faqHeading: 'Columbus fulfilment questions',
   faqs: [
     { q: 'What makes a box resealable for returns?', a: 'A second adhesive strip on the closing flap, positioned far enough from the first that the flap still closes cleanly. The customer peels the liner and reseals the same box.' },
     { q: 'Is a resealable mailer worth the extra cost?', a: 'In apparel, almost always. Return rates are high enough that the saving in support time and damaged return parcels outweighs the unit premium quickly.' },
     { q: 'Why does apparel end up in shallow boxes?', a: 'Because a folded garment is flat and a cube is not. Matching the box to the shape removes empty volume, and since carriers bill on volume the saving repeats on every order rather than appearing once.' },
-    { q: 'How many box sizes should a fulfillment operation carry?', a: 'Three or four, each covering roughly a quarter of orders. Every extra size is a packer decision, a missed volume break and shelf space in the pick area.' },
+    { q: 'How many box sizes should a fulfilment operation carry?', a: 'Three or four, each covering roughly a quarter of orders. Every extra size is a packer decision, a missed volume break and shelf space in the pick area.' },
     { q: 'Can you deliver on a monthly schedule?', a: 'Yes, through scheduled call-off. Commit to an annual quantity for the volume price and take delivery monthly, which keeps pick-area space free.' },
     { q: 'What makes a mailer genuinely resealable rather than merely reusable?', a: 'A second adhesive strip and a tear line placed so the box still closes after the first opening. Without the second strip a customer is taping it shut, which is the point at which most returns get packed badly.' },
-    { q: 'Does a returns-friendly box cost more overall?', a: 'Usually less. The strip and tear line add a few cents; a returns process that needs a second box adds a whole box plus the labor to pack it. The maths favors the strip in almost any operation with a real return rate.' },
-    { q: 'How many sizes should a fulfillment box ladder hold?', a: 'Enough that most shipments fill their box and few enough that no size runs in small quantities. A week of shipment dimensions shows both ends of that — the sizes shipping half empty, and the sizes barely used.' },
+    { q: 'Does a returns-friendly box cost more overall?', a: 'Usually less. The strip and tear line add a few cents; a returns process that needs a second box adds a whole box plus the labour to pack it. The maths favours the strip in almost any operation with a real return rate.' },
+    { q: 'How many sizes should a fulfilment box ladder hold?', a: 'Enough that most shipments fill their box and few enough that no size runs in small quantities. A week of shipment dimensions shows both ends of that — the sizes shipping half empty, and the sizes barely used.' },
     { q: 'Why does apparel end up in shallow boxes rather than cubes?', a: 'Because folded clothing is wide and flat, and a cube lets the stack shift and crease. A shallow box sized to the folded footprint also bands lower on dimensional weight, so it costs less to ship as well as arriving better.' },
     { q: 'Can deliveries follow a monthly schedule rather than arriving at once?', a: 'Yes. Agree the annual quantity for the price and take delivery monthly. Tell us the pattern at quote stage, because the schedule is priced into the freight rather than the unit cost.' },
   ],
@@ -188,7 +188,7 @@ export const charlotte: LocationPage = {
 <p>The insert does nearly all of that work. A die-cut corrugated insert with a cavity per item keeps the arrangement intact and is far cheaper than the foam alternative — and it recycles with the box, which corporate buyers increasingly ask about.</p>
 <p>For onboarding and employee kits, <a href="/product/cardboard-welcome-kit-boxes/">welcome kit boxes with fitted inserts</a> make every box open the same way.</p>
 <p>Client gifting asks the same structure to look more considered than it costs, which is what <a href="/product/cardboard-corporate-gift-packaging/">corporate gift packaging</a> is finished for.</p>
-<p>For quantities in the low hundreds, digital printing is the right process: no plate cost, and the artwork can be personalized or versioned without penalty.</p>`,
+<p>For quantities in the low hundreds, digital printing is the right process: no plate cost, and the artwork can be personalised or versioned without penalty.</p>`,
     },
     {
       h2: 'Textiles and apparel',
@@ -203,15 +203,15 @@ export const charlotte: LocationPage = {
   faqHeading: 'Charlotte packaging questions',
   faqs: [
     { q: 'What holds a multi-item gift kit in place?', a: 'A die-cut corrugated insert with a cavity per item. It keeps the arrangement intact through shipping, costs far less than foam, and recycles with the box.' },
-    { q: 'Can gift boxes be personalized per recipient?', a: 'With digital printing, yes — there is no plate, so each box in a run can differ. It is one of the few genuine advantages digital has over offset.' },
+    { q: 'Can gift boxes be personalised per recipient?', a: 'With digital printing, yes — there is no plate, so each box in a run can differ. It is one of the few genuine advantages digital has over offset.' },
     { q: 'What quantity suits a corporate gifting run?', a: 'Anything from 100 upwards. Digital printing makes low hundreds economic, which is where most corporate kit projects sit.' },
     { q: 'How should bulk apparel ship to a retailer?', a: 'Specified against stacking rather than puncture — Edge Crush Test is the number — and in shelf-ready format if the retailer requires it. Send their spec sheet and we build to it.' },
     { q: 'What is the lead time on a corporate kit?', a: 'Eight to ten business days from artwork approval, plus delivery. If the kit has to land on a specific day, tell us at quote stage and we will confirm the date before you commit rather than after.' },
     { q: 'What holds a multi-item kit in place without foam?', a: 'A die-cut corrugated insert with a cavity per item. It costs less than foam, recycles with the box, and holds a fixed arrangement so every kit opens the same way — which matters more for a gift than the cushioning does.' },
-    { q: 'Can individual kits be personalized for each recipient?', a: 'The printed box cannot economically change per recipient, but the contents and an inserted card can. Where names must appear on the box, digital printing makes short variable runs possible at a cost that rises quickly with the number of variants.' },
+    { q: 'Can individual kits be personalised for each recipient?', a: 'The printed box cannot economically change per recipient, but the contents and an inserted card can. Where names must appear on the box, digital printing makes short variable runs possible at a cost that rises quickly with the number of variants.' },
     { q: 'What quantity makes a corporate gifting run worthwhile?', a: 'From 100 upward. Below a few hundred the unit price is dominated by setup, so the practical question is usually whether one design across all recipients beats several smaller runs — and it usually does.' },
     { q: 'What case information does a retail buyer expect on the outer?', a: 'A case count, a gross weight and a scannable code, positioned where that chain expects to find them. The content is near-universal and the placement is not, so send the receiving guide with your artwork rather than after the first delivery.' },
-    { q: 'Can a kit insert be changed without re-tooling the outer box?', a: 'Yes, and it is the cheaper way to vary a gifting program. The outer stays on one dieline while the insert is re-cut for each contents list, so a seasonal change costs an insert rather than a box.' },
+    { q: 'Can a kit insert be changed without re-tooling the outer box?', a: 'Yes, and it is the cheaper way to vary a gifting programme. The outer stays on one dieline while the insert is re-cut for each contents list, so a seasonal change costs an insert rather than a box.' },
   ],
   shop: [
     { path: '/product/cardboard-welcome-kit-boxes/', label: 'Welcome kit boxes' },
@@ -259,11 +259,11 @@ export const indianapolis: LocationPage = {
   faqs: [
     { q: 'Is it worth redesigning a box just to change its dimensions?', a: 'On air freight, almost always. The saving lands on every parcel for as long as you ship that product, and a new dieline costs nothing — we build it as part of the order rather than charging for tooling.' },
     { q: 'How much does an inch actually cost?', a: 'Trimming one inch from each axis of a 12 × 10 × 8 in box removes roughly a quarter of its volume. On a light product billed on dimensional weight, that is close to a quarter off the freight line for that parcel.' },
-    { q: 'Why offset rather than digital for regulated cartons?', a: 'Consistency between batches. A mixed spot ink reproduces exactly and small type stays sharp; digital simulates color in CMYK and drifts slightly run to run.' },
+    { q: 'Why offset rather than digital for regulated cartons?', a: 'Consistency between batches. A mixed spot ink reproduces exactly and small type stays sharp; digital simulates colour in CMYK and drifts slightly run to run.' },
     { q: 'How late can artwork arrive for an event run?', a: 'Later than most people assume, because digital printing has no plate stage. The 8–10 business day production window starts at artwork approval, so work backwards from your date and tell us the deadline at quote stage.' },
     { q: 'How do I run several merchandise designs affordably?', a: 'Keep one box structure and vary a printed sleeve or a label. One dieline, one structural approval, artwork changing per design.' },
     { q: 'Is redesigning a box worth it just to change dimensions?', a: 'If the change moves the shipment into a lower carrier band, almost always. The tooling is a one-off and the saving repeats on every unit shipped. If it does not cross a band, the redesign saves board area and little else.' },
-    { q: 'How is a box ladder tested before committing to it?', a: 'Against real shipment data rather than a catalog. A week of actual dimensions run against the carrier\'s band table shows which sizes pay for themselves. Guessing at the ladder is how operations end up with sizes nobody uses.' },
+    { q: 'How is a box ladder tested before committing to it?', a: 'Against real shipment data rather than a catalogue. A week of actual dimensions run against the carrier\'s band table shows which sizes pay for themselves. Guessing at the ladder is how operations end up with sizes nobody uses.' },
     { q: 'Why does regulated print stay on offset rather than digital?', a: 'Because a batch code and a regulated symbol must read identically on every carton, and offset with a spot ink reproduces exactly where a digital simulation drifts slightly between runs.' },
     { q: 'How late can artwork arrive for an event merchandise run?', a: 'Later than most people assume, provided the dieline is already cut. Structure is what takes the time; artwork can arrive close to the production slot. Send dimensions early even if the design is unresolved.' },
     { q: 'What is the cheapest way to run several merchandise designs?', a: 'One dieline, several print runs — or a plain box with printed sleeves where the designs ship together. Both avoid paying tooling more than once, which is where multi-design runs usually overspend.' },
