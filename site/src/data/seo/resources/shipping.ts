@@ -18,8 +18,8 @@ export const wallComparison: Resource = {
 
 <h2>Single wall</h2>
 <p><strong>What it is:</strong> one fluted layer between two liners. Typically 32 ECT.</p>
-<p><strong>Where it wins:</strong> anything under about 20 lb travelling on a parcel network. It is light, it folds cleanly, it costs the least per unit and it costs the least to ship inbound. Nearly everything you receive as an online shopper is single wall, and that is the correct decision rather than a cost-cutting one.</p>
-<p><strong>Where it fails:</strong> stacked storage, palletised freight, and dense products with hard corners that punch through a single liner.</p>
+<p><strong>Where it wins:</strong> anything under about 20 lb traveling on a parcel network. It is light, it folds cleanly, it costs the least per unit and it costs the least to ship inbound. Nearly everything you receive as an online shopper is single wall, and that is the correct decision rather than a cost-cutting one.</p>
+<p><strong>Where it fails:</strong> stacked storage, palletized freight, and dense products with hard corners that punch through a single liner.</p>
 <p>See <a href="/product/single-wall-cardboard-boxes/">single wall cardboard boxes</a>.</p>
 
 <h2>Double wall</h2>
@@ -54,7 +54,7 @@ ${specTable('The three constructions compared', ['', 'Single wall', 'Double wall
 <p><a href="/resources/corrugated-box-strength-guide/">The strength guide</a> covers how to read those failures and what to specify instead.</p>`,
   faqs: [
     { q: 'Is double wall twice as strong as single wall?', a: 'Roughly, for stacking — 48 ECT against 32 ECT. It is not twice as strong against puncture, and it does not double the weight the box can carry when the failure is the box bursting rather than crushing.' },
-    { q: 'Can I print photographic artwork on double wall?', a: 'Directly, not well — the fluting shows through solid colour. Either use an E-flute outer or litho-laminate a printed sheet onto the board, which gives retail-quality print over a heavy structure.' },
+    { q: 'Can I print photographic artwork on double wall?', a: 'Directly, not well — the fluting shows through solid color. Either use an E-flute outer or litho-laminate a printed sheet onto the board, which gives retail-quality print over a heavy structure.' },
     { q: 'Does triple wall replace a wooden crate?', a: 'For a great many shipments, yes. It is lighter, cheaper, easier to dispose of, and it avoids the heat-treatment requirements that apply to timber in international freight.' },
     { q: 'Which wall count for a heavy but small product?', a: 'Double wall in a tightly fitted box. Small and dense concentrates the load, and keeping the internal dimensions close to the product matters more than adding a third layer.' },
     { q: 'Is heavier board always safer?', a: 'No. It adds inbound freight weight and cost, and it does nothing about the most common cause of transit damage, which is a product moving inside an oversized box.' },
@@ -112,7 +112,7 @@ ${specTable('Where the money actually goes on a typical parcel', ['Cost element'
   ['The box itself', 'Small', 'Moderate — board grade and volume'],
   ['Void fill and tape', 'Small but recurring', 'High — a fitted box removes most of it'],
   ['Damage and replacement', 'Variable, often underestimated', 'High — fit matters more than board grade'],
-  ['Packing labour', 'Meaningful at volume', 'High — closure style changes seconds per parcel'],
+  ['Packing labor', 'Meaningful at volume', 'High — closure style changes seconds per parcel'],
 ])}
 
 <h2>Then choose the structure</h2>
@@ -123,7 +123,7 @@ ${specTable('Where the money actually goes on a typical parcel', ['Cost element'
     { q: 'Should shipping boxes be printed?', a: 'Usually not. A printed transit box costs more and is recycled minutes after arrival. Branded tape or a printed label gives most of the effect for a fraction of the cost.' },
     { q: 'Is a heavier box always safer?', a: 'No. The most common cause of transit damage is a product moving inside a box that is too big. Fixing the fit costs less than a board upgrade and works better.' },
     { q: 'How do I size a box to a carrier rate band?', a: 'Get the band table from your carrier, then work back from the external dimensions — internal size plus roughly twice the board thickness on each axis, plus any tape overlap. We can build the dieline to a target external size on request.' },
-    { q: 'Do you make boxes for third-party fulfilment centres?', a: 'Yes, including delivery direct to the receiving site with whatever pallet or carton labelling that site requires. Give us the address and the booking requirements at quote stage.' },
+    { q: 'Do you make boxes for third-party fulfillment centers?', a: 'Yes, including delivery direct to the receiving site with whatever pallet or carton labeling that site requires. Give us the address and the booking requirements at quote stage.' },
   ],
   faqHeading: 'Shipping box questions',
   shop: [
@@ -159,12 +159,12 @@ export const heavyProducts: Resource = {
 <h3>Wall puncture</h3>
 <p>A hard corner of the product pushes through a side. This is an impact and fit failure. A higher Mullen rating helps; a fitted insert or corner protection helps more, because it stops the product reaching the wall at all.</p>
 <h3>Handle tear-out</h3>
-<p>The die-cut handle rips. The board around a handle carries the whole load through two small apertures. It needs reinforcement, and the handle needs positioning so the box hangs level — an off-centre handle tears at a fraction of the rated load.</p>
+<p>The die-cut handle rips. The board around a handle carries the whole load through two small apertures. It needs reinforcement, and the handle needs positioning so the box hangs level — an off-center handle tears at a fraction of the rated load.</p>
 
 <h2>What to specify by weight</h2>
 ${specTable('Heavy load specification', ['Gross weight', 'Board', 'Closure', 'Also specify'], [
   ['30–65 lb', 'Double wall, 48 ECT', 'H-taped RSC', 'Fitted insert if the product is dense'],
-  ['65–120 lb', 'Triple wall, 90+ ECT', 'Full overlap base', 'Corner posts, palletised handling'],
+  ['65–120 lb', 'Triple wall, 90+ ECT', 'Full overlap base', 'Corner posts, palletized handling'],
   ['120–200 lb', 'Triple wall, reinforced', 'Full overlap, strapped', 'Pallet base, edge protectors'],
   ['200–300 lb', 'Corrugated crate', 'Strapped to a pallet', 'Forklift access, no manual handling'],
 ])}
@@ -180,8 +180,8 @@ ${specTable('Heavy load specification', ['Gross weight', 'Board', 'Closure', 'Al
     { q: 'What is the heaviest load a cardboard box can carry?', a: 'Corrugated crates and pallet boxes handle several hundred pounds when the load is evenly distributed and the box is strapped to a pallet. Beyond that the constraint is usually handling and stability rather than the board.' },
     { q: 'Why did my box fail below its rated weight?', a: 'Most often because the load was concentrated rather than evenly distributed, or because the box was stored under load for weeks. Ratings assume even distribution and short-term loading.' },
     { q: 'Do I need a wooden crate for international freight?', a: 'Frequently not. Corrugated crates avoid the heat-treatment and marking requirements that apply to solid wood packaging, and they are lighter and cheaper to freight for the same protection at most weights.' },
-    { q: 'How should a heavy box be taped?', a: 'An H-pattern — one strip along the centre seam and one across each end seam, top and bottom. A single centre strip is the most common cause of base blow-out on heavy loads.' },
-    { q: 'Can heavy boxes have carry handles?', a: 'Up to a point. A reinforced die-cut handle carries around 20 lb reliably; a rope or plastic handle carries more. Above roughly 50 lb the box should be handled with equipment rather than by hand, and handles encourage the wrong behaviour.' },
+    { q: 'How should a heavy box be taped?', a: 'An H-pattern — one strip along the center seam and one across each end seam, top and bottom. A single center strip is the most common cause of base blow-out on heavy loads.' },
+    { q: 'Can heavy boxes have carry handles?', a: 'Up to a point. A reinforced die-cut handle carries around 20 lb reliably; a rope or plastic handle carries more. Above roughly 50 lb the box should be handled with equipment rather than by hand, and handles encourage the wrong behavior.' },
   ],
   faqHeading: 'Heavy load questions',
   shop: [
@@ -201,7 +201,7 @@ export const fragileProducts: Resource = {
   slug: 'packaging-fragile-products',
   title: 'Packaging Fragile Products | Cushioning, Inserts & Drops',
   h1: 'Packaging Fragile Products',
-  description: 'How fragile items actually break in transit, the two-box principle, and how to choose between corrugated inserts, moulded pulp and foam cushioning.',
+  description: 'How fragile items actually break in transit, the two-box principle, and how to choose between corrugated inserts, molded pulp and foam cushioning.',
   summary: 'Why fragile items break in transit, the two-box principle, and how to choose between corrugated, pulp and foam cushioning.',
   topic: 'Shipping',
   updated: '2026-08-27',
@@ -220,7 +220,7 @@ export const fragileProducts: Resource = {
 <h2>Choosing cushioning</h2>
 ${specTable('Cushioning options compared', ['Material', 'Protection', 'Cost', 'Recyclability', 'Best for'], [
   ['<strong>Die-cut corrugated insert</strong>', 'Good — holds position well', 'Low–medium', 'Excellent, same stream as the box', 'Most products; the default'],
-  ['<strong>Moulded pulp</strong>', 'Very good on curves', 'Medium', 'Excellent', 'Bottles, jars, curved electronics'],
+  ['<strong>Molded pulp</strong>', 'Very good on curves', 'Medium', 'Excellent', 'Bottles, jars, curved electronics'],
   ['<strong>Foam</strong>', 'Best shock absorption', 'High', 'Poor', 'Instruments, optics, lab equipment'],
   ['<strong>Loose fill</strong>', 'Poor — items migrate', 'Low', 'Varies', 'Filling voids, not protecting'],
   ['<strong>Air pillows</strong>', 'Moderate', 'Low', 'Poor to moderate', 'Light goods, void filling'],
@@ -231,7 +231,7 @@ ${specTable('Cushioning options compared', ['Material', 'Protection', 'Cost', 'R
 <p>Most fragile-goods failures trace to a corner drop. Corner protection is cheap and disproportionately effective: die-cut corner pads, a corrugated insert that stands the product off all six faces, or an inner box positioned so no face touches the outer wall. If you can only afford one intervention, make it the corners.</p>
 
 <h2>Testing before you commit</h2>
-<p>Formal drop testing to ISTA protocols is worth it at volume. Below that, an informal version catches most problems: pack the item as you would ship it, then drop the box from about a metre onto each face and each corner, onto a hard floor. If it survives six drops it will survive most of what a parcel network does. If it fails, note <em>which</em> drop broke it — that tells you where the protection is missing.</p>
+<p>Formal drop testing to ISTA protocols is worth it at volume. Below that, an informal version catches most problems: pack the item as you would ship it, then drop the box from about a meter onto each face and each corner, onto a hard floor. If it survives six drops it will survive most of what a parcel network does. If it fails, note <em>which</em> drop broke it — that tells you where the protection is missing.</p>
 
 <h2>What to order</h2>
 <p>For most fragile goods the answer is a tight box plus a <a href="/product/cardboard-box-inserts/">die-cut insert</a>, or a <a href="/product/cardboard-partitioned-insert-boxes/">partitioned box</a> where several items travel together. For bottles specifically, <a href="/product/cardboard-boxes-for-bottles/">fitted bottle packaging</a> with neck and base dividers outperforms any amount of loose fill.</p>`,
@@ -284,7 +284,7 @@ export const reduceCosts: Resource = {
 <p><strong>The trade-off:</strong> you are committed. If artwork or box size might change, order shorter batches — a pallet of superseded boxes wipes out the saving.</p>
 
 <h2>5. Change the closure, not the box</h2>
-<p><strong>Typical saving: labour, which compounds.</strong> A self-seal mailer packs in one motion. A taped carton needs a tape gun, a strip and a check. A few seconds per parcel is significant at volume, and it removes the tape cost entirely.</p>
+<p><strong>Typical saving: labor, which compounds.</strong> A self-seal mailer packs in one motion. A taped carton needs a tape gun, a strip and a check. A few seconds per parcel is significant at volume, and it removes the tape cost entirely.</p>
 <p><strong>The trade-off:</strong> mailers cost a little more per unit and are less board-efficient than a regular slotted carton.</p>
 
 <h2>6. Fix the damage rate before fixing the board</h2>
@@ -301,7 +301,7 @@ ${specTable('The levers, ranked', ['Lever', 'Where the saving comes from', 'Risk
   ['Fewer box sizes', 'Volume pricing and simpler packing', 'Low — model the fit trade-off'],
   ['Unprinted transit boxes', 'Print and setup cost', 'Brand impact if unboxing matters'],
   ['Annual volume, staged delivery', 'Volume price breaks', 'Commitment if specs may change'],
-  ['Self-seal closures', 'Packing labour and tape', 'Slightly higher unit price'],
+  ['Self-seal closures', 'Packing labor and tape', 'Slightly higher unit price'],
   ['Reduce damage rate', 'Replacements and support cost', 'None — but measure first'],
   ['Lower board grade', 'Board and inbound freight', 'High — damage costs more'],
 ])}

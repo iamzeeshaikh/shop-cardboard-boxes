@@ -131,12 +131,12 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtra> = {
     ],
   },
   '/product/pink-cardboard-boxes/': {
-    note: 'Colour is achieved either with dyed board or with full-coverage print. Which one suits you depends on whether the inside of the box needs to match.',
+    note: 'Color is achieved either with dyed board or with full-coverage print. Which one suits you depends on whether the inside of the box needs to match.',
     related: [
-      { path: '/product/colored-cardboard-boxes/', label: 'All coloured cardboard boxes' },
+      { path: '/product/colored-cardboard-boxes/', label: 'All colored cardboard boxes' },
       { path: '/product/black-cardboard-boxes/', label: 'Black boxes' },
       { path: '/product/white-cardboard-boxes/', label: 'White boxes' },
-      { path: '/product/cardboard-mailing-boxes/', label: 'Coloured mailers' },
+      { path: '/product/cardboard-mailing-boxes/', label: 'Colored mailers' },
     ],
   },
   '/product/large-cardboard-boxes/': {

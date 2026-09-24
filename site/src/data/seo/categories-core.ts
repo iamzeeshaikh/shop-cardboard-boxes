@@ -18,7 +18,7 @@ export const functionality: CategoryContent = {
   description: 'Fifty cardboard box styles grouped by the job they do — electronics, health, stationery, decor and printed retail packaging. Custom sizes, wholesale pricing.',
   crumbs: [HOME, SHOP, { name: 'Boxes by functionality', path: '/product-category/cardboard-boxes-by-functionality/' }],
   intro: `<p class="scb-lede">This is the widest collection on the site: fifty box styles grouped by <strong>what the box has to do</strong> rather than what it is made from. If you already know the product going inside — a router, a bottle of serum, a rolled poster, a stack of business cards — start here and work outwards.</p>
-<p>Every style below is made to order. Board grade, size, colour and print are chosen per job, so the same base structure can arrive as an unprinted white mailer or as a fully branded retail box. Pricing starts at $0.30 per piece and falls with volume.</p>`,
+<p>Every style below is made to order. Board grade, size, color and print are chosen per job, so the same base structure can arrive as an unprinted white mailer or as a fully branded retail box. Pricing starts at $0.30 per piece and falls with volume.</p>`,
   quote: {
     heading: 'Not sure which style fits?',
     note: 'Describe the product and we will suggest two or three structures from this collection, with pricing for each.',
@@ -33,21 +33,21 @@ export const functionality: CategoryContent = {
     { path: '/product/cardboard-phone-accessory-boxes/', title: 'Electronics and devices', blurb: 'Phone accessories, earbuds, speakers, power banks, routers, smartwatches, camera lenses and VR headsets — mostly small rigid or tuck-end boxes with a foam or board insert.' },
     { path: '/product/cardboard-supplement-boxes/', title: 'Health and pharma', blurb: 'Supplements, vitamins, pill packs, syrup cartons, first aid kits, PPE and medical devices, where a printed panel has to carry dosage and batch information.' },
     { path: '/product/cardboard-notebook-boxes/', title: 'Stationery and print', blurb: 'Notebooks, pens, certificates, book sleeves, magazine files, document mailers and poster tubes — flat, rigid formats that protect edges and corners.' },
-    { path: '/product/cardboard-home-decor-packaging/', title: 'Home, craft and decor', blurb: 'Decor pieces, craft kits, organiser boxes and photo frame packaging, where the box is often part of the display as well as the transit protection.' },
-    { path: '/product/colored-cardboard-boxes/', title: 'Colour and finish led', blurb: 'Pink, white, black, brown and full-colour boxes chosen for how they look on a shelf or in an unboxing video rather than for a specific product.' },
+    { path: '/product/cardboard-home-decor-packaging/', title: 'Home, craft and decor', blurb: 'Decor pieces, craft kits, organizer boxes and photo frame packaging, where the box is often part of the display as well as the transit protection.' },
+    { path: '/product/colored-cardboard-boxes/', title: 'Color and finish led', blurb: 'Pink, white, black, brown and full-color boxes chosen for how they look on a shelf or in an unboxing video rather than for a specific product.' },
     { path: '/product/branded-cardboard-boxes/', title: 'Branded and blank', blurb: 'Branded boxes printed with your artwork, and deliberately blank stock for resellers who apply their own labels after receipt.' },
   ])}
 </section>
 
 <section class="scb-section scb-tinted">
   <h2>Printed or plain — the decision that changes the price most</h2>
-  <p>Across this collection the single biggest cost lever is not the board or the size. It is whether the box is printed, and how. A plain kraft or white box at 1,000 units and the same box with a two-colour logo are close in price; the same box in full-bleed CMYK with a spot gloss finish is a different quote entirely.</p>
+  <p>Across this collection the single biggest cost lever is not the board or the size. It is whether the box is printed, and how. A plain kraft or white box at 1,000 units and the same box with a two-color logo are close in price; the same box in full-bleed CMYK with a spot gloss finish is a different quote entirely.</p>
   <p>If the box is going straight into a retail environment, printing usually pays for itself. If it is a transit outer that a customer opens and recycles, a <a href="/product/blank-cardboard-boxes/">plain unprinted box</a> with a printed label is nearly always the better economics.</p>
   ${specTable('What each print method suits', ['Method', 'Best for', 'Practical minimum', 'Look'], [
     ['<strong>Unprinted</strong>', 'Transit outers, resellers applying their own labels', '100', 'Natural kraft or plain white board'],
-    ['<strong>Flexo, 1–2 colours</strong>', 'Logo and address on corrugated shipping boxes', '500', 'Solid line work, no photographic detail'],
-    ['<strong>Offset litho, CMYK</strong>', 'Retail and gift boxes with photography', '500', 'Full colour, fine gradients, sharp type'],
-    ['<strong>Digital</strong>', 'Short runs, seasonal artwork, versioned packs', '100', 'Full colour, no plate cost, slightly higher unit price'],
+    ['<strong>Flexo, 1–2 colors</strong>', 'Logo and address on corrugated shipping boxes', '500', 'Solid line work, no photographic detail'],
+    ['<strong>Offset litho, CMYK</strong>', 'Retail and gift boxes with photography', '500', 'Full color, fine gradients, sharp type'],
+    ['<strong>Digital</strong>', 'Short runs, seasonal artwork, versioned packs', '100', 'Full color, no plate cost, slightly higher unit price'],
     ['<strong>Foil or spot UV</strong>', 'Premium finishes on rigid and gift boxes', '500', 'Metallic or gloss detail over a matte base'],
   ])}
   <p>Our design team sets artwork up free of charge against the dieline for whichever structure you choose, so switching print method later does not mean starting the artwork again. The <a href="/design-your-box/">box configurator walks through these options</a> step by step if you would rather specify it yourself.</p>
@@ -55,7 +55,7 @@ export const functionality: CategoryContent = {
 
 <section class="scb-section">
   <h2>Where this collection overlaps with the rest of the site</h2>
-  <p>Function is only one way to slice a catalogue. If you are working from a dimension, a board grade or a shipping requirement instead, these collections will get you there faster.</p>
+  <p>Function is only one way to slice a catalog. If you are working from a dimension, a board grade or a shipping requirement instead, these collections will get you there faster.</p>
   ${linkRow([
     { path: '/product-category/cardboard-boxes-by-size-and-shape/', label: 'Boxes by size and shape' },
     { path: '/product-category/cardboard-boxes-by-material-strength/', label: 'Boxes by material strength' },
@@ -78,10 +78,10 @@ export const functionality: CategoryContent = {
     { q: 'Can I mix several box styles from this collection in one order?', a: 'Yes. Mixed orders are common — a brand might order printed retail boxes, plain transit outers and a small run of PR boxes together. Each style is quoted on its own quantity, and they ship together.' },
     { q: 'What is the minimum order for a printed box here?', a: 'Digitally printed boxes start at 100 units. Offset and flexo printing carry a plate setup, so the practical minimum is around 500 units before the per-piece price becomes competitive.' },
     { q: 'Do you supply the box unassembled?', a: 'Almost always. Corrugated and folding cartons ship flat and are assembled by hand or by a case erector. Rigid boxes ship assembled because their construction cannot be folded flat.' },
-    { q: 'Can you match a box we already buy elsewhere?', a: 'Send the existing box or its dimensions and board grade and we will quote a like-for-like replacement. If you can post a sample, we can also match the board calliper and print colours more precisely than a photograph allows.' },
+    { q: 'Can you match a box we already buy elsewhere?', a: 'Send the existing box or its dimensions and board grade and we will quote a like-for-like replacement. If you can post a sample, we can also match the board calliper and print colors more precisely than a photograph allows.' },
     { q: 'Is there a charge for the dieline and artwork setup?', a: 'No. Dieline preparation and artwork setup are included, including a print-ready proof before production starts. You only pay for the boxes.' },
     { q: 'How do these boxes arrive — how many to a carton?', a: 'Flat-packed boxes are bundled and shipped on pallets or in outer cartons depending on volume. We confirm the pack quantity and pallet count on the quote so you can plan receiving space.' },
-    { q: 'Can I get a sample before committing to a full run?', a: 'Yes. A plain structural sample shows the fit and the board feel. A printed sample is also possible on digital presses, which is worth it if colour accuracy matters to the launch.' },
+    { q: 'Can I get a sample before committing to a full run?', a: 'Yes. A plain structural sample shows the fit and the board feel. A printed sample is also possible on digital presses, which is worth it if color accuracy matters to the launch.' },
     { q: 'Do any of these boxes work for food contact?', a: 'Some do, but food contact needs a food-grade board and coating specified explicitly. The dedicated <a href="/product-category/food-related-cardboard-boxes/">food-related cardboard boxes</a> collection is the right starting point for anything edible.' },
     { q: 'What lead time should I plan for?', a: 'Standard production and delivery runs 8–10 business days from artwork approval. Rigid boxes and specialist finishes such as foil add a few days. Tell us your launch date and we will confirm before you commit.' },
   ],
@@ -93,7 +93,7 @@ export const materialStrength: CategoryContent = {
   description: 'Choose board strength by weight and journey: single wall for light goods, double wall for heavy or stacked loads, triple wall for industrial freight. Wholesale pricing.',
   crumbs: [HOME, SHOP, { name: 'Boxes by material strength', path: '/product-category/cardboard-boxes-by-material-strength/' }],
   intro: `<p class="scb-lede">Board strength is a load question, not a taste question. Pick it from three things: the weight going in the box, how high the boxes will be stacked, and how far they travel.</p>
-<p>The quick version — under about 15 lb and travelling on a parcel network, single wall is enough. Between roughly 15 and 60 lb, or anything palletised, use double wall. Above that, or for machinery and export freight, triple wall. Everything below is available in those grades, with the corrugation profile chosen to match.</p>`,
+<p>The quick version — under about 15 lb and traveling on a parcel network, single wall is enough. Between roughly 15 and 60 lb, or anything palletized, use double wall. Above that, or for machinery and export freight, triple wall. Everything below is available in those grades, with the corrugation profile chosen to match.</p>`,
   quote: {
     heading: 'Tell us the weight, we will spec the board',
     note: 'Give us the product weight, the box size and whether they stack. We will come back with a board grade and a price rather than a list of options.',
@@ -103,11 +103,11 @@ export const materialStrength: CategoryContent = {
   sections: `
 <section class="scb-section scb-tinted">
   <h2>Matching board grade to the load</h2>
-  <p>Edge Crush Test (ECT) measures how much stacking force the board takes before the walls buckle. It is the number that matters for palletised freight, and it is what we quote against. The figures below are the grades we run most often.</p>
+  <p>Edge Crush Test (ECT) measures how much stacking force the board takes before the walls buckle. It is the number that matters for palletized freight, and it is what we quote against. The figures below are the grades we run most often.</p>
   ${specTable('Board grades we stock and what they carry', ['Board', 'Typical ECT', 'Comfortable gross weight', 'Where it belongs'], [
     ['Single wall, B flute', '32 ECT', 'Up to 20 lb', 'Ecommerce parcels, retail cartons, light consumer goods'],
     ['Single wall, C flute', '32–40 ECT', 'Up to 30 lb', 'Bulkier but light items where cushioning matters more than crush'],
-    ['Double wall, BC flute', '48 ECT', '30–65 lb', 'Palletised freight, stacked storage, heavier ecommerce'],
+    ['Double wall, BC flute', '48 ECT', '30–65 lb', 'Palletized freight, stacked storage, heavier ecommerce'],
     ['Double wall, EB flute', '48 ECT', '20–50 lb', 'Heavy goods that still need a printable smooth outer surface'],
     ['Triple wall', '90+ ECT', '65–300 lb', 'Machinery, industrial parts, export crates, pallet boxes'],
   ])}
@@ -119,7 +119,7 @@ export const materialStrength: CategoryContent = {
   <h3>Single wall</h3>
   <p>One fluted layer between two liners. It is the default for parcels because it is light, cheap to ship and folds cleanly. Most of what you receive as an online shopper is 32 ECT single wall. Choose <a href="/product/single-wall-cardboard-boxes/">single wall cardboard boxes</a> when the contents are under about 20 lb and the box will not be stacked more than a few high.</p>
   <h3>Double wall</h3>
-  <p>Two fluted layers and three liners. Roughly double the stacking strength for about 40% more board cost, which is why it dominates palletised distribution. It is also the right answer for anything with a hard corner that could punch through a single wall in transit — <a href="/product/double-wall-cardboard-boxes/">double wall cardboard boxes</a> handle that far better.</p>
+  <p>Two fluted layers and three liners. Roughly double the stacking strength for about 40% more board cost, which is why it dominates palletized distribution. It is also the right answer for anything with a hard corner that could punch through a single wall in transit — <a href="/product/double-wall-cardboard-boxes/">double wall cardboard boxes</a> handle that far better.</p>
   <h3>Triple wall</h3>
   <p>Three fluted layers. At this point the board behaves more like a lightweight crate than a carton, and it is priced accordingly. It earns its place on machinery, engine parts and export shipments where a damaged pallet costs far more than the packaging. See <a href="/product/triple-wall-cardboard-boxes/">triple wall cardboard boxes</a> for the range.</p>
   <div class="scb-callout"><p><strong>A common mistake:</strong> upgrading the board when the real problem is the fit. A product rattling inside an oversized box fails in transit regardless of wall count. Fixing the internal dimensions or adding a <a href="/product/cardboard-partitioned-insert-boxes/">partitioned insert</a> is usually cheaper than a board upgrade.</p></div>
@@ -150,11 +150,11 @@ export const materialStrength: CategoryContent = {
   ctaBody: 'Give us the product weight, the box size and whether they stack. We will specify the board and price it.',
   faqs: [
     { q: 'What does 32 ECT actually mean?', a: 'Edge Crush Test measures the force a one-inch strip of board withstands on its edge before it buckles, in pounds per inch. A 32 ECT board takes 32 lb per inch of edge. It predicts stacking performance, which is why carriers and pallet operations quote it.' },
-    { q: 'Is ECT or Mullen the right rating to ask for?', a: 'ECT predicts stacking strength and is the modern default for palletised distribution. Mullen measures burst resistance and matters more for rough handling and puncture risk. If you are shipping on pallets, ask for ECT; if boxes are handled individually and thrown around, Mullen is the more useful number.' },
+    { q: 'Is ECT or Mullen the right rating to ask for?', a: 'ECT predicts stacking strength and is the modern default for palletized distribution. Mullen measures burst resistance and matters more for rough handling and puncture risk. If you are shipping on pallets, ask for ECT; if boxes are handled individually and thrown around, Mullen is the more useful number.' },
     { q: 'How much weight can a double wall box actually hold?', a: 'A 48 ECT double wall box comfortably carries 30–65 lb gross. The ceiling depends on box dimensions as much as board: a tall narrow box loses stacking strength faster than a cube of the same board.' },
     { q: 'Does humidity change how much a box can carry?', a: 'Considerably. Corrugated board loses a meaningful share of its stacking strength in sustained high humidity, so cold-chain and tropical export shipments are usually specified a grade up, or with a moisture-resistant coating.' },
     { q: 'Which flute should I ask for?', a: 'B flute is thin and good for printing and retail. C flute is thicker and cushions better. E and F flutes are thin enough for small retail cartons. BC combines B and C in a double wall. Our <a href="/resources/cardboard-flute-types/">flute types guide</a> shows the profiles side by side.' },
-    { q: 'Can you print full colour on double and triple wall?', a: 'Yes, though the fluting shows through more on heavier board. For photographic artwork on double wall we usually recommend an E-flute outer or a litho-laminated liner, which gives a smooth printable surface over the heavier structure.' },
+    { q: 'Can you print full color on double and triple wall?', a: 'Yes, though the fluting shows through more on heavier board. For photographic artwork on double wall we usually recommend an E-flute outer or a litho-laminated liner, which gives a smooth printable surface over the heavier structure.' },
     { q: 'Do heavier boards cost proportionally more to ship?', a: 'Flat-packed board weight roughly scales with wall count, so a double wall order weighs more inbound. It is usually offset by lower damage rates and the ability to stack higher on a pallet, which reduces outbound freight.' },
     { q: 'What if my product is heavy but small?', a: 'Small and dense is the classic case for double wall in a tight-fitting box. Keeping the internal dimensions close to the product stops the load shifting, which matters more than adding another layer of board.' },
     { q: 'Are recycled boards weaker?', a: 'Modern recycled liners reach the same ECT grades as virgin board. What changes is surface brightness and print sharpness, not load capacity. If both matter, a recycled inner with a virgin outer liner is the usual compromise.' },
@@ -165,22 +165,22 @@ export const materialStrength: CategoryContent = {
 export const sizeAndShape: CategoryContent = {
   path: '/product-category/cardboard-boxes-by-size-and-shape/',
   title: 'Cardboard Boxes by Size & Shape | Small to Extra Large',
-  description: 'Cardboard boxes organised by dimension and geometry — small, medium, large, cube, round, hexagon, rectangle and rigid formats. Custom sizes made to your measurements.',
+  description: 'Cardboard boxes organized by dimension and geometry — small, medium, large, cube, round, hexagon, rectangle and rigid formats. Custom sizes made to your measurements.',
   crumbs: [HOME, SHOP, { name: 'Boxes by size and shape', path: '/product-category/cardboard-boxes-by-size-and-shape/' }],
   intro: `<p class="scb-lede">Two different questions live in this collection. One is <em>how big</em> — the small-to-extra-large ladder that most shipping decisions run on. The other is <em>what shape</em> — round, hexagonal, cube, pyramid and the rigid formats that exist because a square box would not sell the product.</p>
 <p>If you know your dimensions, skip straight to a custom size: every box here is made to order, so a stock size is a starting point rather than a constraint.</p>`,
   quote: {
     heading: 'Have your dimensions already?',
-    note: 'Send length, width and height in inches or millimetres and we will price it as a custom size — there is no premium for a non-standard measurement.',
+    note: 'Send length, width and height in inches or millimeters and we will price it as a custom size — there is no premium for a non-standard measurement.',
     boxType: 'Cardboard boxes by size and shape',
     buttonLabel: 'Price my dimensions',
   },
   sections: `
 <section class="scb-section">
   <h2>The size ladder, and what actually fits</h2>
-  <p>Box sizing is where most packaging money is quietly wasted. An oversized box costs more in board, more in void fill and — because carriers bill on dimensional weight — considerably more in freight. These are the bands the catalogue is built around.</p>
+  <p>Box sizing is where most packaging money is quietly wasted. An oversized box costs more in board, more in void fill and — because carriers bill on dimensional weight — considerably more in freight. These are the bands the catalog is built around.</p>
   ${specTable('Typical internal dimensions by size band', ['Band', 'Typical range', 'What it holds', 'Product page'], [
-    ['<strong>Tiny</strong>', 'Under 4 × 4 × 2 in', 'Jewellery, rings, USB drives, samples, single cosmetics', '<a href="/product/tiny-cardboard-boxes/">Tiny cardboard boxes</a>'],
+    ['<strong>Tiny</strong>', 'Under 4 × 4 × 2 in', 'Jewelry, rings, USB drives, samples, single cosmetics', '<a href="/product/tiny-cardboard-boxes/">Tiny cardboard boxes</a>'],
     ['<strong>Small</strong>', '4 × 4 × 4 to 8 × 6 × 4 in', 'Mugs, candles, small electronics, single-unit ecommerce', '<a href="/product/small-cardboard-boxes/">Small cardboard boxes</a>'],
     ['<strong>Medium</strong>', '10 × 8 × 6 to 14 × 12 × 10 in', 'Apparel, multi-item orders, shoes, kitchen goods', '<a href="/product/medium-cardboard-boxes/">Medium cardboard boxes</a>'],
     ['<strong>Large</strong>', '16 × 12 × 12 to 24 × 18 × 18 in', 'Bulk orders, home goods, moving and storage', '<a href="/product/large-cardboard-boxes/">Large cardboard boxes</a>'],

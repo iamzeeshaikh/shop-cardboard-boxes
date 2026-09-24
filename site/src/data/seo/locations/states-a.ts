@@ -8,7 +8,7 @@ export const california: LocationPage = {
   h1: 'Cardboard Boxes for California Businesses',
   eyebrow: 'West',
   summary: 'Produce packing in the Central Valley, beauty brands in Los Angeles, and ecommerce shipping in every direction.',
-  lede: `<p>California asks more different things of a cardboard box than any other state we ship to. A grower in Fresno needs a vented tray that stacks eight high in a cold room. A skincare brand in Culver City needs a carton that photographs well. A fulfilment operation in the Inland Empire needs three sizes and a price that holds all year.</p>
+  lede: `<p>California asks more different things of a cardboard box than any other state we ship to. A grower in Fresno needs a vented tray that stacks eight high in a cold room. A skincare brand in Culver City needs a carton that photographs well. A fulfillment operation in the Inland Empire needs three sizes and a price that holds all year.</p>
 <p>We ship to all of it from a single production run, with free delivery across the United States. What follows is what tends to matter to each of those customers.</p>`,
   layout: 'form-in-hero',
   facts: [
@@ -32,13 +32,13 @@ export const california: LocationPage = {
 <p>Where each process stops being economic is a question of run length rather than taste, and <a href="/resources/custom-box-printing-methods/">our guide to box printing methods</a> works through the crossover points.</p>`,
     },
     {
-      h2: 'Fulfilment and the Inland Empire',
+      h2: 'Fulfillment and the Inland Empire',
       html: `<p>The warehouse corridor around Ontario and Riverside runs on a different clock. Volume is high, margins are thin, and the packaging decision that matters is the size ladder rather than any individual box.</p>
 <p>Three or four sizes covering roughly a quarter of orders each beats seven sizes that each miss the volume break. Because carriers bill on dimensional weight, the freight saving from a tighter fit compounds on every parcel. <a href="/resources/reduce-packaging-and-shipping-costs/">The cost reduction guide</a> ranks the levers by what they usually save.</p>`,
     },
     {
       h2: 'Shipping into and out of California',
-      html: `<p>Two things shape packaging specification here that do not apply everywhere. Distance is one: a shipment from Sacramento to San Diego is a longer journey than most interstate freight elsewhere, and it is often palletised, which makes Edge Crush Test the number that matters.</p>
+      html: `<p>Two things shape packaging specification here that do not apply everywhere. Distance is one: a shipment from Sacramento to San Diego is a longer journey than most interstate freight elsewhere, and it is often palletized, which makes Edge Crush Test the number that matters.</p>
 <p>The second is that a large share of California freight moves through the ports at Los Angeles, Long Beach and Oakland. Export shipments sit in humid conditions for weeks, and a corrugated crate avoids the heat-treatment requirements that apply to solid wood packaging — worth knowing before specifying timber. See <a href="/product/cardboard-heavy-duty-shipping-crates/">heavy-duty shipping crates</a>.</p>`,
     },
   ],
@@ -46,11 +46,11 @@ export const california: LocationPage = {
   faqs: [
     { q: 'How long does delivery to California take?', a: 'Production runs 8–10 business days from artwork approval, and delivery is included anywhere in the United States. Delivery time on top of production depends on the destination within the state; we confirm it on the quote.' },
     { q: 'Do you have a warehouse in California?', a: 'No. We produce to order and ship nationwide, so there is no California stockholding and no local pickup. If a fixed delivery date matters, tell us at quote stage and we will confirm it before you commit.' },
-    { q: 'Can boxes be delivered to a third-party fulfilment centre in the Inland Empire?', a: 'Yes. Give us the receiving address, any booking reference and the pallet or carton labelling that site requires, and the shipment goes directly there.' },
+    { q: 'Can boxes be delivered to a third-party fulfillment center in the Inland Empire?', a: 'Yes. Give us the receiving address, any booking reference and the pallet or carton labeling that site requires, and the shipment goes directly there.' },
     { q: 'What board grade suits produce shipping in the Central Valley?', a: 'Ventilated single wall handles most field-pack work, but the die cuts remove load-bearing board and cold-room humidity removes more. For anything stacking high or sitting in refrigeration for days, double wall is the safer specification.' },
     { q: 'Are food-grade boxes available for California food businesses?', a: 'Yes. Food-contact orders are produced on food-grade board with food-safe inks, and the specification is stated on the quote so it is documented rather than assumed.' },
     { q: 'Do you supply small California brands as well as large operations?', a: 'Minimum order is 100 boxes, and digital printing makes that viable at a sensible price. A great many first orders from California brands are exactly that size.' },
-    { q: 'Are your boxes recyclable in California kerbside collection?', a: 'Plain corrugated and boxes finished with a water-based dispersion coating stay in the paper stream and are accepted as cardboard. Wax and polyethylene laminates are not — they have to be separated first, and most households will not do it. If the recycling claim matters to your brand, say so at quote stage and we will keep the specification to a single material.' },
+    { q: 'Are your boxes recyclable in California curbside collection?', a: 'Plain corrugated and boxes finished with a water-based dispersion coating stay in the paper stream and are accepted as cardboard. Wax and polyethylene laminates are not — they have to be separated first, and most households will not do it. If the recycling claim matters to your brand, say so at quote stage and we will keep the specification to a single material.' },
     { q: 'Can a Central Valley grower order for one harvest window rather than a full year?', a: 'Yes. Produce buying is seasonal and there is little advantage in holding boxes through the off-season, where humidity cycles cost strength anyway. Order the season\'s requirement in one production run for the unit price, and we can schedule delivery across two or three drops so the shed is not full in week one.' },
     { q: 'What changes when a beauty box ships monthly instead of once?', a: 'The failure mode moves from transit damage to inconsistency. A subscription customer sees twelve boxes a year and notices when the twelfth is a slightly different white from the first. That points at a coated board and a spot ink rather than a digital simulation, and at keeping the same approved dieline on file between runs.' },
     { q: 'Can you print barcodes or carton labels directly onto the box?', a: 'Yes, as part of the print rather than as an applied label. Send the symbology and the quiet-zone requirement with your artwork. Scanning reliability depends more on contrast and on flute direction beneath the code than on the printing method, so tell us which face gets scanned and we will orient the board around it.' },
@@ -99,7 +99,7 @@ ${specTable('Specification by component weight', ['Gross weight', 'Board', 'Clos
     },
     {
       h2: 'Distance, and why it changes the board',
-      html: `<p>An intra-Texas shipment is frequently palletised rather than parcelled, simply because of the distances involved. That shifts the specification question from puncture resistance to stacking strength — Edge Crush Test rather than Mullen burst.</p>
+      html: `<p>An intra-Texas shipment is frequently palletized rather than parcelled, simply because of the distances involved. That shifts the specification question from puncture resistance to stacking strength — Edge Crush Test rather than Mullen burst.</p>
 <p>Summer heat compounds it. Sustained warmth in a trailer softens adhesives and, combined with humidity on the Gulf side, reduces stacking strength over a multi-day journey. For loads that sit before they are unpacked, specifying a grade up is cheap insurance.</p>`,
     },
   ],
@@ -108,7 +108,7 @@ ${specTable('Specification by component weight', ['Gross weight', 'Board', 'Clos
     { q: 'Do you ship to Texas addresses?', a: 'Yes, and delivery is included anywhere in the United States. We produce to order rather than holding local stock, so lead time is production time plus transit — normally 8–10 business days plus delivery.' },
     { q: 'Can corrugated crates replace wooden crates for export from Houston?', a: 'For a great many shipments, yes. Corrugated crates are lighter, cheaper to freight, recyclable at the destination and exempt from the heat-treatment and marking requirements that apply to solid wood packaging.' },
     { q: 'What packaging suits a barbecue or takeaway operation?', a: 'Grease-resistant board with a water-based dispersion coating, and vents high on the side walls so steam escapes without condensing back onto the food. Catering trays for volume service, clamshells for individual portions.' },
-    { q: 'Does Texas heat affect cardboard in transit?', a: 'Sustained heat softens adhesives, and combined with Gulf humidity it reduces stacking strength over a multi-day journey. For palletised loads that sit before unpacking, a grade up is worth the small extra cost.' },
+    { q: 'Does Texas heat affect cardboard in transit?', a: 'Sustained heat softens adhesives, and combined with Gulf humidity it reduces stacking strength over a multi-day journey. For palletized loads that sit before unpacking, a grade up is worth the small extra cost.' },
     { q: 'Can you deliver to multiple Texas sites on one order?', a: 'Yes. Give us the addresses at quote stage so the freight is priced correctly rather than adjusted afterwards.' },
     { q: 'Which board grade suits a load crossing Texas in July?', a: 'One grade above what the same load would need in November, if it sits on a pallet before it is unpacked. Sustained cab-level heat softens adhesive and Gulf humidity does the rest, and stacking strength falls with both. The extra grade costs a few cents a box against a load that arrives leaning.' },
     { q: 'Do corrugated crates need ISPM 15 marking for export from Texas ports?', a: 'No marking is needed. ISPM 15 applies to solid wood packaging, and corrugated crates fall outside it entirely — that exemption is one of the main reasons exporters move to them. There is no heat treatment, no stamp and no certificate to chase before a container closes.' },
@@ -141,7 +141,7 @@ export const florida: LocationPage = {
   sections: [
     {
       h2: 'What humidity does to a box, and what to do about it',
-      html: `<p>Fibre absorbs water, the bond between liner and flute softens, and the board's ability to resist crush drops. It is not a small effect and it is not linear — the loss accelerates as humidity rises and as time under load extends.</p>
+      html: `<p>Fiber absorbs water, the bond between liner and flute softens, and the board's ability to resist crush drops. It is not a small effect and it is not linear — the loss accelerates as humidity rises and as time under load extends.</p>
 <p>Three practical responses:</p>
 <ol>
   <li><strong>Specify a grade up</strong> for anything stored more than a few days in a non-climate-controlled space. The cost of double wall over single wall is small against a collapsed stack.</li>
@@ -170,7 +170,7 @@ export const florida: LocationPage = {
     { q: 'Do you deliver to Florida during hurricane season?', a: 'We ship nationwide year-round, but severe weather can delay carriers. If you have a fixed date, tell us at quote stage and build contingency into the order rather than into the delivery.' },
     { q: 'Is ventilated packaging available for citrus and produce?', a: 'Yes. Die-cut vents and hand holes are standard on produce formats. Because those cuts remove load-bearing board, ventilated boxes are usually specified a grade above a plain box of the same size.' },
     { q: 'How long can a box sit in Florida humidity before strength becomes a problem?', a: 'Corrugated reaches moisture equilibrium with the air around it within a day or two, and at that point holds roughly two-thirds of its dry stacking strength. The loss is not progressive after that, so a box stored six weeks is not weaker than one stored six days. It is the first exposure that costs the strength, not the duration.' },
-    { q: 'Does a moisture-resistant coating stop the box being recycled?', a: 'A water-based dispersion coating does not — it repulps with the fibre and the box goes in as cardboard. A wax or polyethylene laminate does, because it has to be separated first. For most Florida applications the dispersion coating is enough, and it is what we specify unless the load is genuinely saturated.' },
+    { q: 'Does a moisture-resistant coating stop the box being recycled?', a: 'A water-based dispersion coating does not — it repulps with the fiber and the box goes in as cardboard. A wax or polyethylene laminate does, because it has to be separated first. For most Florida applications the dispersion coating is enough, and it is what we specify unless the load is genuinely saturated.' },
     { q: 'What ventilation pattern suits citrus shipped in warm weather?', a: 'Vents on the side walls rather than the ends, placed high, and aligned between layers so airflow continues up the stack rather than stopping at the first box. Field heat has to leave through the stack, and a vent pattern that does not line up between layers moves almost no air at all.' },
     { q: 'Can you deliver to the Keys or a barrier-island address?', a: 'Yes, though those routes add transit days and are the first to pause under a storm advisory. Give us the delivery address at quote stage rather than at order stage — freight to these addresses is priced differently, and we would rather show it upfront than adjust an invoice later.' },
     { q: 'Do you make packaging for a Florida resort or beach retail range?', a: 'Yes. The constraint here is usually humidity in an open-fronted store rather than transit: a printed carton left in that air softens and curls at the edges within a season. A heavier board with a coating on the printed face holds its shape long enough to sell through.' },
@@ -211,8 +211,8 @@ export const newYork: LocationPage = {
       h2: 'Apparel and accessories',
       html: `<p>Fashion packaging is mostly a flat-goods problem. A shallow box beats a cube for garments, both because it fits the product and because carriers bill on volume. Around 12 × 9 × 4 inches covers a large share of single-garment orders.</p>
 <p>The other recurring requirement is returns. Apparel has the highest return rate of any ecommerce category, and a taped carton that the customer has to cut open cannot be resealed. A <a href="/product/cardboard-mailing-boxes/">mailer with a second adhesive strip</a> turns a support problem into a non-event, and the unit cost difference is small.</p>
-<p>For accessories and jewellery the presentation does the selling, and the box is part of the product rather than its wrapper. <a href="/product/cardboard-boxes-for-jewellery/">Jewellery boxes with fitted inserts</a> hold the piece at the angle it should be seen from.</p>
-<p>Rings are the tightest case of all, where a millimetre of movement reads as cheapness. <a href="/product/cardboard-ring-boxes/">Small rigid ring boxes</a> use a slotted pad rather than an open cavity for exactly that reason.</p>`,
+<p>For accessories and jewelry the presentation does the selling, and the box is part of the product rather than its wrapper. <a href="/product/cardboard-boxes-for-jewellery/">Jewelry boxes with fitted inserts</a> hold the piece at the angle it should be seen from.</p>
+<p>Rings are the tightest case of all, where a millimeter of movement reads as cheapness. <a href="/product/cardboard-ring-boxes/">Small rigid ring boxes</a> use a slotted pad rather than an open cavity for exactly that reason.</p>`,
     },
     {
       h2: 'Specialty food and delivery density',
@@ -234,7 +234,7 @@ export const newYork: LocationPage = {
     { q: 'Do you make resealable boxes for returns?', a: 'Yes. A mailer with a second adhesive strip lets the customer reseal the same box. In apparel, where return rates are high, it usually pays for itself in support time alone.' },
     { q: 'Can you deliver to a building with restricted access?', a: 'Tell us at quote stage. Delivery to buildings with loading dock booking, freight elevator scheduling or hand-ball requirements needs to be arranged with the carrier rather than discovered on the day.' },
     { q: 'What is the smallest order you will take?', a: '100 boxes. Digital printing makes that quantity viable at a sensible price, which suits a first production run or a seasonal one-off.' },
-    { q: 'How small a box can you produce for a jewellery or accessory line?', a: 'Down to a few centimetres on each side. Below roughly 40 mm the constraint stops being the box and becomes the insert — a pad or platform has to hold the piece without pressing on it, and at that scale the tolerance on the cavity is tighter than the tolerance on the box.' },
+    { q: 'How small a box can you produce for a jewelry or accessory line?', a: 'Down to a few centimeters on each side. Below roughly 40 mm the constraint stops being the box and becomes the insert — a pad or platform has to hold the piece without pressing on it, and at that scale the tolerance on the cavity is tighter than the tolerance on the box.' },
     { q: 'Does a resealable mailer cost much more than a plain one?', a: 'The second adhesive strip and the tear line add a few cents per unit at typical quantities. Against that, a returns process that does not need a second box is usually cheaper overall — you pay once for packaging that makes two journeys rather than twice for packaging that makes one each.' },
     { q: 'Can you produce for a New York brand shipping from a New Jersey warehouse?', a: 'Yes, and it is the common arrangement. Boxes go to whichever address receives them, which is often not the address on the invoice. Tell us the delivery point at quote stage so the freight is priced to where the pallet actually lands.' },
     { q: 'What lead time should a New York retail launch allow?', a: 'Work back from the on-shelf date through production, transit and a week of contingency. Production is normally 8–10 business days from artwork approval, and it is artwork approval rather than production where most launches lose time. Send dimensions before the artwork is finished and we can start the dieline in parallel.' },
@@ -242,7 +242,7 @@ export const newYork: LocationPage = {
   ],
   shop: [
     { path: '/product/cardboard-mailing-boxes/', label: 'Resealable mailers' },
-    { path: '/product/cardboard-boxes-for-jewellery/', label: 'Jewellery boxes' },
+    { path: '/product/cardboard-boxes-for-jewellery/', label: 'Jewelry boxes' },
     { path: '/product-category/wholesale-cardboard-boxes/', label: 'Wholesale and staged delivery' },
   ],
   guides: [
@@ -254,18 +254,18 @@ export const newYork: LocationPage = {
 
 export const pennsylvania: LocationPage = {
   slug: 'pennsylvania', kind: 'state', name: 'Pennsylvania', region: 'Northeast',
-  title: 'Cardboard Boxes in Pennsylvania | Fulfilment & Distribution',
-  description: 'Cardboard boxes for Pennsylvania distribution centres and manufacturers — palletised freight specification, pharmaceutical cartons and bulk ordering.',
+  title: 'Cardboard Boxes in Pennsylvania | Fulfillment & Distribution',
+  description: 'Cardboard boxes for Pennsylvania distribution centers and manufacturers — palletized freight specification, pharmaceutical cartons and bulk ordering.',
   h1: 'Cardboard Boxes for Pennsylvania Distribution',
   eyebrow: 'Northeast',
-  summary: 'Written for the distribution corridor: palletised freight, stacking strength and buying at fulfilment-centre volumes.',
+  summary: 'Written for the distribution corridor: palletized freight, stacking strength and buying at fulfillment-center volumes.',
   lede: `<p>Pennsylvania's packaging demand is shaped by geography. The interstate corridors crossing the state put a very large share of the Northeast's population within a day's drive, which is why so much of the state's warehouse space exists at all.</p>
 <p>Packaging for that environment is a stacking problem more than a handling one, and the specification questions follow from that.</p>`,
   layout: 'form-after-first-section',
   sections: [
     {
       h2: 'Specifying for pallets rather than parcels',
-      html: `<p>In a distribution centre, boxes are stacked, racked and stored — sometimes for weeks. The failure mode is corner crush under sustained load, not puncture from a drop. That makes Edge Crush Test the number to quote against, and Mullen burst largely irrelevant.</p>
+      html: `<p>In a distribution center, boxes are stacked, racked and stored — sometimes for weeks. The failure mode is corner crush under sustained load, not puncture from a drop. That makes Edge Crush Test the number to quote against, and Mullen burst largely irrelevant.</p>
 <p>Two things are worth knowing. First, board creeps: a stack that holds for a day can fail after three weeks at the same load. Second, box proportions matter as much as board grade — a tall narrow box loses stacking strength far faster than a cube of the same board.</p>
 <p>Most of this work lands on two structures. <a href="/product/cardboard-corrugated-pallet-boxes/">Corrugated pallet boxes</a> take the full footprint and carry the stack from the base upward.</p>
 <p>Where the load is heavy but does not fill a pallet, <a href="/product/double-wall-cardboard-boxes/">double wall boxes</a> give the panel strength without the handling cost of a pallet-sized container.</p>`,
@@ -273,26 +273,26 @@ export const pennsylvania: LocationPage = {
     {
       h2: 'Pharmaceutical and medical cartons',
       html: `<p>The pharmaceutical and medical device manufacturing around Philadelphia has a different requirement again: the carton has to carry regulated information legibly and consistently, batch after batch.</p>
-<p>That points at offset lithography rather than digital, because spot colour and small type reproduce identically across runs. It also points at a board with a reliable white surface — <a href="/resources/cardboard-packaging-materials/">SBS or coated recycled board</a> rather than kraft.</p>
+<p>That points at offset lithography rather than digital, because spot color and small type reproduce identically across runs. It also points at a board with a reliable white surface — <a href="/resources/cardboard-packaging-materials/">SBS or coated recycled board</a> rather than kraft.</p>
 <p>Regulated print carries its own tolerance for variation, which is none. <a href="/product/cardboard-pill-packaging-boxes/">Pill packaging boxes</a> are produced against an approved dieline that stays on file, so a reorder matches the artwork that was signed off.</p>`,
     },
     {
       h2: 'Buying at distribution volume',
-      html: `<p>At fulfilment-centre quantities the price breaks that matter are at 10,000 and above, where board is bought at mill rates and scheduled call-off becomes available. The larger saving, though, is usually structural rather than commercial: consolidating seven box sizes down to four so each one earns a real volume price.</p>
+      html: `<p>At fulfillment-center quantities the price breaks that matter are at 10,000 and above, where board is bought at mill rates and scheduled call-off becomes available. The larger saving, though, is usually structural rather than commercial: consolidating seven box sizes down to four so each one earns a real volume price.</p>
 <p>Both levers move the same number from opposite ends, and <a href="/resources/reduce-packaging-and-shipping-costs/">our guide to reducing packaging costs</a> works through them in the order that usually saves most.</p>
 <p>Where the quantity breaks actually fall is a separate question, set out on the <a href="/product-category/wholesale-cardboard-boxes/">wholesale cardboard boxes page</a>.</p>`,
     },
   ],
   faqHeading: 'Pennsylvania distribution questions',
   faqs: [
-    { q: 'Can you deliver directly to a fulfilment centre?', a: 'Yes. Give us the receiving address, the booking reference and the pallet or carton labelling that site requires, and the shipment goes straight there rather than through you.' },
-    { q: 'Which strength rating should a distribution centre specify?', a: 'Edge Crush Test. It predicts stacking performance, which is the failure mode in racked storage. Mullen burst matters for individually handled parcels, not for palletised loads.' },
+    { q: 'Can you deliver directly to a fulfillment center?', a: 'Yes. Give us the receiving address, the booking reference and the pallet or carton labeling that site requires, and the shipment goes straight there rather than through you.' },
+    { q: 'Which strength rating should a distribution center specify?', a: 'Edge Crush Test. It predicts stacking performance, which is the failure mode in racked storage. Mullen burst matters for individually handled parcels, not for palletized loads.' },
     { q: 'How long can boxes sit stacked before strength becomes a concern?', a: 'Board creeps under sustained load, so weeks matter more than days. If stock sits for a month at height, specify to the stack rather than to the weight — or reduce the stack height.' },
     { q: 'What quantity unlocks the better price breaks?', a: 'Setup costs largely disappear into the run by 2,500 units. Mill-rate board pricing and scheduled call-off delivery become available from around 10,000.' },
     { q: 'Can we consolidate several box sizes into one order?', a: 'Yes, and where they share a board grade it is usually cheaper than ordering them separately across a year. It also simplifies the packing bench.' },
-    { q: 'What does a distribution centre usually specify on a carton?', a: 'Edge Crush Test rather than Mullen burst, a stated gross weight, and a case count on the outer. ECT is the relevant number because the failure mode in a warehouse is compression from the stack above rather than puncture. Send the receiving requirements and we will build to them rather than approximate them.' },
+    { q: 'What does a distribution center usually specify on a carton?', a: 'Edge Crush Test rather than Mullen burst, a stated gross weight, and a case count on the outer. ECT is the relevant number because the failure mode in a warehouse is compression from the stack above rather than puncture. Send the receiving requirements and we will build to them rather than approximate them.' },
     { q: 'Does ordering several box sizes together cost less than separate runs?', a: 'In almost every case, yes. Setup is charged per dieline rather than per order, so several sizes produced together share the scheduling and the freight rather than each carrying its own. The saving is largest where the sizes use the same board grade.' },
-    { q: 'Can you produce cartons to a pharmaceutical customer\'s approved artwork?', a: 'Yes. We work to a supplied dieline and colour standard, hold the approved version on file, and produce every later run against it. Where a batch code or regulated symbol appears on the carton, tell us which face it sits on so the board is oriented for legibility rather than for cutting efficiency.' },
+    { q: 'Can you produce cartons to a pharmaceutical customer\'s approved artwork?', a: 'Yes. We work to a supplied dieline and color standard, hold the approved version on file, and produce every later run against it. Where a batch code or regulated symbol appears on the carton, tell us which face it sits on so the board is oriented for legibility rather than for cutting efficiency.' },
     { q: 'How high can cartons stack before the bottom layer is at risk?', a: 'It follows from the ECT rating, the pallet pattern and how long the load sits. A carton loses strength while it holds weight, so a stack that is safe for a week is not necessarily safe for a quarter. Tell us the storage duration alongside the pallet height and we will specify the grade around both.' },
     { q: 'Do you deliver on a schedule rather than all at once?', a: 'Yes. Call-off delivery gives you the price of the full quantity with deliveries spread across an agreed period, which is how most distribution customers buy. It is arranged at quote stage because the schedule affects the freight rather than the unit price.' },
   ],

@@ -17,13 +17,13 @@ const S = {
   muted: '#6b7480',
 };
 
-/** Length, width and height on an open box, with the convention labelled. */
+/** Length, width and height on an open box, with the convention labeled. */
 export const boxDimensions = (): string => FIG(
   'How length, width and height are measured on a cardboard box',
   'Length is the longer side of the opening, width the shorter. Height is measured from the base to the top of the opening, ignoring the flaps.',
   `<svg viewBox="0 0 520 300" xmlns="http://www.w3.org/2000/svg">
     <title>Box dimension convention</title>
-    <desc>An open-topped box with the longer opening edge labelled length, the shorter edge labelled width, and the vertical side labelled height.</desc>
+    <desc>An open-topped box with the longer opening edge labeled length, the shorter edge labeled width, and the vertical side labeled height.</desc>
     <polygon points="120,120 320,120 400,80 200,80" fill="${S.face}" stroke="${S.line}" stroke-width="2"/>
     <polygon points="120,120 320,120 320,230 120,230" fill="${S.faceDark}" stroke="${S.line}" stroke-width="2"/>
     <polygon points="320,120 400,80 400,190 320,230" fill="#c8d6e4" stroke="${S.line}" stroke-width="2"/>
@@ -59,7 +59,7 @@ export const wallConstructions = (): string => {
       <text x="240" y="52" font-size="12" fill="${S.muted}">up to about 20 lb</text>
       <text x="20" y="106" font-size="14" font-weight="700" fill="${S.ink}">Double wall — 48 ECT</text>
       ${liner(20, 114, 200)}${wave(20, 126, 200)}${liner(20, 132, 200)}${wave(20, 144, 200)}${liner(20, 150, 200)}
-      <text x="240" y="138" font-size="12" fill="${S.muted}">30–65 lb, palletised freight</text>
+      <text x="240" y="138" font-size="12" fill="${S.muted}">30–65 lb, palletized freight</text>
       <text x="20" y="196" font-size="14" font-weight="700" fill="${S.ink}">Triple wall — 90+ ECT</text>
       ${liner(20, 204, 200)}${wave(20, 216, 200)}${liner(20, 222, 200)}
       <rect x="20" y="228" width="200" height="5" fill="${S.blue}"/>
