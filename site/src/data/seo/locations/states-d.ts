@@ -7,9 +7,9 @@ export const tennessee: LocationPage = {
   description: 'Cardboard packaging for Tennessee businesses — boxes built for air freight dimension limits, merchandise and apparel mailers, and healthcare distribution.',
   h1: 'Cardboard Boxes for Tennessee',
   eyebrow: 'Southeast',
-  summary: 'Boxes sized for air freight rate bands, whiskey gift cartons, music merchandise and heavy parts from Tennessee plants.',
+  summary: 'Boxes sized for air freight rate bands, candle and souvenir cartons, music merchandise and heavy parts from Tennessee plants.',
   lede: `<p>Tennessee stretches more than four hundred miles from the Mississippi River to the Appalachians, and state law splits it into three grand divisions. Its packaging problems split the same way. West Tennessee ships through one of the busiest air cargo hubs in the world, Middle Tennessee builds cars and presses records, and East Tennessee sells to millions of mountain visitors every year.</p>
-<p>This page is organized around those divisions and the industries inside them. A whiskey gift carton, a vinyl mailer and a bracket carton for an assembly line share almost nothing except the corrugated they are made from.</p>`,
+<p>This page is organized around those divisions and the industries inside them. A candle carton, a vinyl mailer and a bracket carton for an assembly line share almost nothing except the corrugated they are made from.</p>`,
   layout: 'form-in-hero',
   facts: [
     { label: 'Minimum', value: '100 boxes' },
@@ -22,10 +22,10 @@ export const tennessee: LocationPage = {
       html: `<p>Before choosing a board or a print method, it helps to know which Tennessee a shipment belongs to. The same grade can be more than one division needs and too light for another.</p>
 ${specTable('Tennessee packaging by grand division', ['Division', 'Typical shippers', 'What the box has to survive'], [
   ['<strong>West</strong>', 'Air express shippers, river and rail distributors, food processors', 'Dimensional weight billing and fast hub sortation'],
-  ['<strong>Middle</strong>', 'Distilleries, vehicle and parts suppliers, record labels', 'Retail display, line-side handling and release-day spikes'],
+  ['<strong>Middle</strong>', 'Record labels, vehicle and parts suppliers, healthcare distributors', 'Retail display, line-side handling and release-day spikes'],
   ['<strong>East</strong>', 'Souvenir retailers, craft makers, appliance and HVAC plants', 'Summer mountain humidity and tall, top-loaded stacks'],
 ])}
-<p>Most businesses sit squarely in one row. The ones that straddle two, such as a distillery mailing gift sets by air, should specify for the harsher row and accept a slightly heavier box.</p>`,
+<p>Most businesses sit squarely in one row. The ones that straddle two, such as a mountain candle maker sending online orders overnight through Memphis, should specify for the harsher row and accept a slightly heavier box.</p>`,
     },
     {
       h2: 'West Tennessee and the Memphis air hub',
@@ -41,16 +41,16 @@ ${specTable('Tennessee packaging by grand division', ['Division', 'Typical shipp
 <p>Every size is cut to its own dieline, so an odd dimension carries no surcharge. <a href="/product/custom-size-cardboard-boxes/">Custom size cardboard boxes for air shippers</a> are priced on board area and quantity alone.</p>`,
     },
     {
-      h2: 'Whiskey cartons that sell and survive',
-      html: `<p>Tennessee whiskey is a style defined in state law, and the distilleries around Lynchburg and across Middle Tennessee draw visitors who buy bottles to carry home or give away. That gives the packaging two jobs at once: a retail display piece and a guard for glass.</p>
-<p>A good whiskey gift box settles a few decisions early:</p>
+      h2: 'Candle cartons for Smoky Mountain makers',
+      html: `<p>Candles are one of the most common things visitors carry home from East Tennessee, and many are poured in small workshops near the mountain towns. Most come in glass jars or tins, and most leave either in a shopping bag or in a parcel bound for a repeat customer who found the maker online.</p>
+<p>A candle carton has a short list of jobs, and it pays to settle them before artwork starts:</p>
 <ul>
-  <li><strong>Folding carton or rigid.</strong> SBS paperboard with a foil or spot finish suits a standard release. Rigid board with a magnetic or lift-off lid suits a limited edition.</li>
-  <li><strong>Shoulder and base support.</strong> A die-cut insert that grips the bottle stops the rattle that chips labels and cracks glass.</li>
-  <li><strong>Room for a pair.</strong> Distillery shops sell plenty of two-bottle and bottle-and-glass sets, so plan a second cavity from the start.</li>
-  <li><strong>A shipper around it.</strong> A gift box is not a mailer. Direct shipments still need a corrugated outer with cell dividers.</li>
+  <li><strong>Fit the vessel, not the label.</strong> Measure the jar at its widest point, lid on, and leave about an eighth of an inch of clearance so it slides in without scuffing.</li>
+  <li><strong>Hold glass off the walls.</strong> A die-cut collar or base insert keeps a jar from knocking against the carton, which is where chips start.</li>
+  <li><strong>Plan for heat.</strong> Soy and paraffin soften in a hot delivery van, so a carton that holds the jar upright keeps the surface from sliding and setting at an angle.</li>
+  <li><strong>Leave room for the safety panel.</strong> Burn instructions and warnings need a clear side panel, so place them in the dieline before the design fills it.</li>
 </ul>
-<p>Rules on shipping spirits to consumers vary by state and by carrier, so confirm them before designing a mail-order range. On the retail side, <a href="/product/cardboard-liquor-gift-boxes/">liquor gift boxes with fitted inserts</a> cover single bottles and paired sets.</p>`,
+<p>Scent names and seasonal editions change often, so many makers print one carton structure and change a label or a sleeve per fragrance. <a href="/product/cardboard-candle-boxes/">Printed candle boxes for jar and tin candles</a> come in short runs that suit a workshop's release rhythm.</p>`,
     },
     {
       h2: 'Records, tours and release dates',
@@ -79,7 +79,7 @@ ${specTable('Tennessee packaging by grand division', ['Division', 'Typical shipp
     { q: 'Can you meet a fixed release or tour date?', a: 'Production runs 7–10 business days from artwork approval, and shipping is free anywhere in the US. Tell us the date at quote stage and we will confirm it before you commit rather than after.' },
     { q: 'Printed mailer or printed shipper for merchandise?', a: 'Mailer, in almost every case. It is what the customer opens and photographs. A printed outer shipper is seen briefly and recycled.' },
     { q: 'How do I run several merchandise designs cheaply?', a: 'Keep one box structure and vary a printed sleeve or a label. One dieline, one structural approval, and only the artwork changes per design.' },
-    { q: 'Can a whiskey gift box also be used to mail the bottle?', a: 'Not on its own. A gift carton is built to present the bottle, not to survive a parcel network. Put it inside a corrugated shipper with dividers or a fitted insert, and check the spirits shipping rules for the destination state and the carrier first.' },
+    { q: 'Can a retail candle carton be mailed without an outer box?', a: 'Not safely. A retail carton is built to present the jar on a shelf, not to survive a parcel network. Put it inside a corrugated mailer with an insert, and in summer choose a route short enough that the wax does not soften in transit.' },
     { q: 'What board grade suits heavy automotive parts?', a: 'Usually double or triple wall, chosen from the part weight and how high the boxes will stack. Send the weight, the footprint and the pallet pattern and we will recommend a grade and an insert.' },
     { q: 'How small can a souvenir shop order be?', a: 'The minimum is 100 boxes, and digital print keeps small runs of several designs affordable. Quotes usually come back within one business day, and design support is free.' },
   ],
@@ -407,26 +407,26 @@ ${specTable('Domestic versus export specification', ['Factor', 'Domestic shipmen
 
 export const colorado: LocationPage = {
   slug: 'colorado', kind: 'state', name: 'Colorado', region: 'West',
-  title: 'Cardboard Boxes in Colorado | Craft Beverage & Outdoor Gear',
-  description: 'Cardboard packaging for Colorado businesses — craft beverage carriers and bottle dividers, outdoor gear boxes, and altitude effects on sealed packaging.',
+  title: 'Cardboard Boxes in Colorado | Natural Foods & Outdoor Gear',
+  description: 'Cardboard packaging for Colorado businesses — natural food and sauce jar cartons, outdoor gear boxes, and altitude effects on sealed packaging.',
   h1: 'Cardboard Boxes for Colorado',
   eyebrow: 'West',
-  summary: 'Craft beverage carriers, natural food cartons, outdoor gear packaging, and the one place where altitude genuinely changes a box.',
-  lede: `<p>Colorado's economy leans toward things people drink, wear outdoors and eat with an eye on the label. The Front Range is thick with craft breweries, the natural and organic food trade grew up around Boulder, and gear brands sell to customers who judge the packaging as part of the product.</p>
+  summary: 'Chile sauce and jar packs, natural food cartons, outdoor gear packaging, and the one place where altitude genuinely changes a box.',
+  lede: `<p>Colorado's economy leans toward things people wear outdoors and eat with an eye on the label. Pueblo chile has a following well beyond the state, the natural and organic food trade grew up around Boulder, and gear brands sell to customers who judge the packaging as part of the product.</p>
 <p>It is also the state where altitude becomes a real packaging question. Metro freight and winter handling are covered in <a href="/locations/denver/">packaging for Denver freight and weather</a>, so this page looks at what Colorado makes.</p>`,
   layout: 'form-after-first-section',
   sections: [
     {
-      h2: 'Breweries, cideries and canned drinks',
-      html: `<p>Beer and cider travel in glass and aluminum, and both survive compression far better than impact. The damage almost always comes from one container striking another, so the divider grid does more protecting than the outer board.</p>
-<p>Sizing the grid is where people slip. Each cell is the container diameter plus two or three millimeters, and the divider walls themselves take up length. On a grid four cells wide there are three internal walls, and they have to fit inside the box before any cell does.</p>
-${specTable('Beverage packs and suggested builds', ['Pack', 'Approximate weight', 'Suggested build'], [
-  ['<strong>Four 16 oz cans</strong>', 'About 4.5 lb', 'Folding carrier or single wall tray'],
-  ['<strong>Six 12 oz bottles</strong>', 'About 7 lb', 'Carrier with a center handle'],
-  ['<strong>Twelve 750 ml bottles</strong>', 'About 35–40 lb', 'Double wall with full-height dividers'],
-  ['<strong>Twenty-four 12 oz cans</strong>', 'About 20 lb', 'Double wall case with hand holes'],
+      h2: 'Pueblo chile, salsas and jarred sauces',
+      html: `<p>Every late summer, roadside stands around Pueblo roast green chile in rotating drums, and the crop has become a point of local pride. Much of it ends up in jars and bottles: roasted chile, salsa, hot sauce and green chile stew bases that small producers sell at farmers markets and ship to former Coloradans who miss the taste.</p>
+<p>Glass jars handle a stacking load well and a sharp knock badly. Breakage almost always comes from one jar striking its neighbor, so the divider grid protects more than the outer board does.</p>
+<p>Sizing that grid is the step people get wrong. Each cell is the jar diameter plus a small clearance, and the divider walls take up length of their own. A grid four cells wide has three internal walls, and those have to fit inside the box before any cell does.</p>
+${specTable('Jar and sauce packs with suggested builds', ['Pack', 'Approximate weight', 'Suggested build'], [
+  ['<strong>Three 16 oz jars</strong>', 'About 4 lb', 'Gift carton with a fitted insert'],
+  ['<strong>Six 5 oz hot sauce bottles</strong>', 'About 3 lb', 'Single wall with a divider grid'],
+  ['<strong>Twelve 16 oz jars</strong>', 'About 16 lb', 'Double wall with full-height dividers'],
 ])}
-<p>Direct shipping of beer to consumers is restricted in many states, so most Colorado brewers ship cases to distributors and sell carriers over the bar. For the cases, <a href="/product/cardboard-boxes-for-bottles/">bottle boxes with corrugated divider grids</a> keep necks and bases apart.</p>`,
+<p>Leaky lids are the other risk, since a single cracked jar of salsa can ruin a whole case. A liner or a bag around each jar contains the mess. For sauce and salsa producers, <a href="/product/cardboard-boxes-for-bottles/">divided boxes for sauce bottles and jars</a> keep each container in its own cell.</p>`,
     },
     {
       h2: 'Tea, granola and natural foods',
@@ -472,13 +472,13 @@ ${specTable('Beverage packs and suggested builds', ['Pack', 'Approximate weight'
   ],
   faqHeading: 'Colorado packaging questions',
   faqs: [
-    { q: 'How do I size a divider grid for cans or bottles?', a: 'Cell size is the container diameter plus two to three millimeters. Then add the divider walls: on a four-wide grid that is three internal walls, each around 3 mm, which have to fit inside the box length.' },
-    { q: 'What board suits a 12-bottle case?', a: 'Double wall. Twelve full wine-size bottles weigh roughly 35 to 40 lb, and the load concentrates on the base. The dividers do the protecting; the board handles the stack.' },
+    { q: 'How do I size a divider grid for sauce jars?', a: 'Cell size is the container diameter plus two to three millimeters. Then add the divider walls: on a four-wide grid that is three internal walls, each around 3 mm, which have to fit inside the box length.' },
+    { q: 'What board suits a case of twelve glass jars?', a: 'Double wall. Twelve full 16 oz jars weigh around 16 lb, and the load sits on the base. The dividers do the protecting, and the board handles the stack.' },
     { q: 'Does altitude affect cardboard boxes?', a: 'Not the box itself, because corrugated equalizes freely. It affects sealed pouches and containers inside the box, which expand as outside pressure drops. Allow headroom in the internal height if you ship sealed packs over the mountains or by air.' },
     { q: 'What packaging suits a brand selling on sustainability?', a: 'A tight box with a die-cut corrugated insert, uncoated or with a water-based coating. It recycles in one piece, and right-sizing reduces measured impact more than most material substitutions do.' },
     { q: 'Can carriers be printed with brand artwork?', a: 'Yes, including the handle panel customers look at while carrying them. Carriers are usually flexo-printed for bold flat artwork, or litho-laminated where photographic quality is needed. Both are quoted per unit at your volume.' },
     { q: 'What undermines a recyclability claim on a printed box?', a: 'Laminates, foil and heavy varnish, in that order. Water-based inks and dispersion coatings stay in the paper stream. If the claim is going on the box, the finish has to be chosen before the artwork rather than after it.' },
-    { q: 'Do beer cases need a different grade for cold storage?', a: 'Often, yes. A cold store condenses moisture onto anything brought in warm, so the grade is chosen for the damp state the case will be in while it carries the load, not its dry rating on arrival.' },
+    { q: 'Do peach and melon boxes need a different grade for cold storage?', a: 'Often, yes. A cooler condenses moisture onto anything brought in warm, so the grade is chosen for the damp state the box will be in while it carries the load, not its dry rating on arrival.' },
     { q: 'When should fruit growers order harvest boxes?', a: 'Several weeks before the first pick. Production takes 7–10 business days after artwork approval, and a spring order leaves time for a proof and any changes before the season starts.' },
   ],
   products: [
@@ -491,13 +491,13 @@ ${specTable('Beverage packs and suggested builds', ['Pack', 'Approximate weight'
     { path: '/product/cardboard-boxes-with-handle/', note: 'Handled boxes for Colorado granola and trail snack brands packing gift bundles for outdoor shops and trailhead stores.', industry: 'Snacks & confectionery' },
   ],
   shop: [
-    { path: '/product/cardboard-boxes-for-bottles/', label: 'Bottle packaging' },
-    { path: '/product/cardboard-juice-bottle-carriers/', label: 'Bottle carriers' },
+    { path: '/product/cardboard-boxes-for-bottles/', label: 'Sauce bottle packaging' },
+    { path: '/product/cardboard-juice-bottle-carriers/', label: 'Juice bottle carriers' },
     { path: '/product/cardboard-recycled-kraft-boxes/', label: 'Recycled kraft boxes' },
   ],
   guides: [
     { path: '/resources/cardboard-box-inserts-guide/', label: 'Dividers and inserts' },
     { path: '/resources/recyclable-cardboard-packaging/', label: 'Recyclable packaging' },
   ],
-  cta: { heading: 'Quote a Colorado order', body: 'Send the container dimensions and the pack count and we will build the divider grid around them.', label: 'Request a quote' },
+  cta: { heading: 'Quote a Colorado order', body: 'Send the jar or bottle dimensions and the pack count and we will build the divider grid around them.', label: 'Request a quote' },
 };

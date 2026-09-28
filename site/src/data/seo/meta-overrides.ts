@@ -206,10 +206,6 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     title: 'Cardboard Ring Boxes | Small Jewelry Boxes, Wholesale',
     description: 'Small cardboard ring and jewelry boxes with foam or card inserts. Rigid and folding styles, printed or plain, from 100 units.',
   },
-  '/product/cardboard-liquor-gift-boxes/': {
-    title: 'Liquor Gift Boxes | Cardboard Bottle Presentation Boxes',
-    description: 'Rigid and folding liquor gift boxes sized to spirit and wine bottles, with fitted inserts and premium print finishes. Wholesale pricing.',
-  },
   '/product/tiny-cardboard-boxes/': {
     title: 'Tiny Cardboard Boxes | Mini Boxes for Samples & Jewelry',
     description: 'Tiny cardboard boxes under 4 x 4 x 2 inches for samples, jewelry, USB drives and single cosmetics. Custom sizes from 100 units.',

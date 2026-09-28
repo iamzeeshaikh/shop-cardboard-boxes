@@ -116,12 +116,12 @@ ${specTable('New Jersey packaging by sector', ['Sector', 'Typical box', 'What to
 
 export const virginia: LocationPage = {
   slug: 'virginia', kind: 'state', name: 'Virginia', region: 'Southeast',
-  title: 'Cardboard Boxes in Virginia | Hardware, Wine & Port Freight',
-  description: 'Cardboard packaging for Virginia businesses — server and hardware shipping, wine and bottle boxes with fitted dividers, and export packaging.',
+  title: 'Cardboard Boxes in Virginia | Hardware, Food & Port Freight',
+  description: 'Cardboard packaging for Virginia businesses — server and hardware shipping, orchard fruit and holiday food gift boxes, and export packaging.',
   h1: 'Cardboard Boxes for Virginia',
   eyebrow: 'Southeast',
-  summary: 'Hardware and equipment shipping, bottle packaging with fitted dividers, and export freight through the Hampton Roads corridor.',
-  lede: `<p>Virginia's packaging demand splits along an unusual line. In the north, technology hardware: heavy, expensive, shock-sensitive and shipped constantly. In the Piedmont and the valleys, wine and specialty food. On the coast, shipyards and export freight.</p>
+  summary: 'Hardware and equipment shipping, orchard fruit and food gift packaging, and export freight through the Hampton Roads corridor.',
+  lede: `<p>Virginia's packaging demand splits along an unusual line. In the north, technology hardware: heavy, expensive, shock-sensitive and shipped constantly. In the Piedmont and the valleys, orchard fruit and specialty food. On the coast, shipyards and export freight.</p>
 <p>Each region has a different failure to design against, so this page takes them one at a time.</p>`,
   layout: 'form-at-end',
   sections: [
@@ -145,14 +145,14 @@ export const virginia: LocationPage = {
 <p>Volume is the other factor. A data center build-out can need the same carton in the thousands, so once a design is approved, offset or flexo print brings the unit price well below what a digital run costs.</p>`,
     },
     {
-      h2: 'Wine country and bottle packaging',
-      html: `<p>Virginia has hundreds of wineries, from Loudoun to Charlottesville to the Shenandoah Valley. Most sell a large share of their wine through tasting rooms and clubs, and that means bottles in parcel networks.</p>
-<p>Bottles are the clearest case in packaging where fit beats board. Glass survives compression well and impact badly, and the impact that breaks it is almost always bottle against bottle. Corrugated dividers that hold each neck and base separately solve it, because the bottles never touch.</p>
-<p>Gifting asks the box to do a second job. <a href="/product/cardboard-liquor-gift-boxes/">Rigid bottle gift boxes for wineries</a> add an outer that holds its shape once the wrapping is off.</p>
-${specTable('Bottle box configurations', ['Config', 'Gross weight', 'Board'], [
-  ['<strong>3 bottles</strong>', 'Around 10 lb', 'Single wall with dividers'],
-  ['<strong>6 bottles</strong>', 'Around 20 lb', 'Single or double wall'],
-  ['<strong>12 bottles</strong>', 'Around 40 lb', 'Double wall'],
+      h2: 'Shenandoah Valley apples and orchard stands',
+      html: `<p>Frederick County and the northern Shenandoah Valley have grown apples commercially for generations, and Winchester still holds an apple blossom festival each spring. Beside the large packers are family orchards that sell apples, peaches, apple butter and preserves from roadside stands, pick-your-own farms and small websites.</p>
+<p>Fruit bruises wherever it presses on something hard, and in a carton that something is usually another piece of fruit. A die-cut tray that gives each apple its own pocket stops that contact. Loose fruit in a deep box settles on the road, and the bottom layer ends up carrying everything above it.</p>
+<p>Fall is the busy season for gift packs, when visitors drive out to the orchards and want to take a dozen apples home or send some to a relative. <a href="/product/cardboard-fruit-packaging-boxes/">Printed fruit boxes for orchard gift packs</a> turn a paper bag of fruit into something that looks like a present.</p>
+${specTable('Orchard box configurations', ['Pack', 'Typical contents', 'Board'], [
+  ['<strong>Gift half-dozen</strong>', 'Six apples or peaches in a tray', 'Printed single wall'],
+  ['<strong>Peck box</strong>', 'Loose fruit for the drive home', 'Single wall with side vents'],
+  ['<strong>Mixed gift box</strong>', 'Fruit plus jars of apple butter', 'Single wall with a fitted insert'],
 ])}`,
     },
     {
@@ -189,9 +189,9 @@ ${specTable('Bottle box configurations', ['Config', 'Gross weight', 'Board'], [
   faqHeading: 'Virginia packaging questions',
   faqs: [
     { q: 'How is packaging specified for a rack-mounted unit with protruding rails?', a: 'From the outline of the unit including the rails, not from the chassis. Rails are the usual puncture point because they concentrate the whole weight of the unit onto a small area of wall. A die-cut insert that captures the rails solves it.' },
-    { q: 'How many bottles should one box hold?', a: 'Three, six and twelve are the common configurations. Twelve full bottles weigh around 40 lb, which is firmly double wall territory. The dividers matter more than the board, because bottles break against each other.' },
-    { q: 'Can bottle dividers be made for an unusual bottle shape?', a: 'Yes. Send the bottle or its dimensions at the widest points and we build the divider grid around it, allowing clearance at the neck as well as the base.' },
-    { q: 'Do wine club shipments need a different box from retail cases?', a: 'Yes, because the journey is different. A retail case travels on a pallet and is handled twice. A club shipment goes through a parcel network and is handled many times, often by machinery, which points at molded dividers and a heavier outer.' },
+    { q: 'How should apples be packed so they do not bruise in transit?', a: 'Give each piece its own pocket in a tray or insert so fruit never presses against fruit. Loose fruit in a deep carton settles during the trip, and the bottom layer takes the weight of everything above it.' },
+    { q: 'Can one gift box hold fresh fruit and glass jars together?', a: 'Yes, with a fitted insert that gives each jar its own cell, apart from the fruit. Glass survives compression well and impact badly, so the aim is to keep jars from knocking against anything hard.' },
+    { q: 'Do orchard stands need vented boxes for fresh fruit?', a: 'For fruit that travels further than a short drive home, yes. Vents let heat and moisture escape, which slows ripening inside the box. Keep them away from the corners so the carton holds its stacking strength.' },
     { q: 'When should holiday food gift boxes be ordered?', a: 'Early enough to allow a proof round plus the 7 to 10 business day production window, with a margin for freight. For Thanksgiving and Christmas shipping, most businesses order in early fall.' },
     { q: 'Do corrugated crates work for international export?', a: 'Yes, and they avoid the heat-treatment and marking requirements that apply to solid wood packaging. They are also lighter, which matters on a container manifest.' },
     { q: 'Can you print markings required by a supply contract?', a: 'We print the markings you specify in the position you specify. Send the contract wording with the request and we quote to it. Interpreting the contract stays with you.' },
@@ -208,15 +208,15 @@ ${specTable('Bottle box configurations', ['Config', 'Gross weight', 'Board'], [
     { path: '/product/cardboard-pen-packaging-boxes/', note: 'Branded pen boxes for government contractors handing out promotional gifts at conferences and client meetings.', industry: 'Corporate & promotional' },
   ],
   shop: [
-    { path: '/product/cardboard-boxes-for-bottles/', label: 'Bottle packaging' },
+    { path: '/product/cardboard-fruit-packaging-boxes/', label: 'Fruit packaging boxes' },
     { path: '/product/cardboard-computer-accessory-boxes/', label: 'Hardware packaging' },
-    { path: '/product/cardboard-liquor-gift-boxes/', label: 'Bottle gift boxes' },
+    { path: '/product-category/food-related-cardboard-boxes/', label: 'Food gift boxes' },
   ],
   guides: [
     { path: '/resources/packaging-fragile-products/', label: 'Packaging fragile products' },
     { path: '/resources/cardboard-box-inserts-guide/', label: 'Dividers and inserts' },
   ],
-  cta: { heading: 'Quote a Virginia order', body: 'Hardware, bottles or export freight — each needs a different answer. Tell us which and we will start there.', label: 'Request pricing' },
+  cta: { heading: 'Quote a Virginia order', body: 'Hardware, food gifts or export freight — each needs a different answer. Tell us which and we will start there.', label: 'Request pricing' },
 };
 
 export const washington: LocationPage = {
@@ -249,7 +249,7 @@ ${specTable('Washington crop calendar and packaging', ['Product', 'Main packing 
   ['<strong>Sweet cherries</strong>', 'Early to late summer', 'Small vented boxes, order before harvest'],
   ['<strong>Apples and pears</strong>', 'Fall harvest, then from storage', 'Vented export trays, humidity-rated grade'],
   ['<strong>Potatoes and onions</strong>', 'Fall and winter', 'Bulk bins and heavy trays for dense loads'],
-  ['<strong>Wine</strong>', 'Year-round, with holiday peaks', 'Divided shippers and gift sets'],
+  ['<strong>Red raspberries and blueberries</strong>', 'Mid to late summer', 'Shallow vented trays that stack without crushing'],
   ['<strong>Shellfish and fish</strong>', 'Year-round, by fishery', 'Insulated boxes with moisture barrier'],
 ])}
 <p>With 7–10 business days of production plus a proof round, three to four weeks ahead of the first pick is a safe ordering point.</p>`,
@@ -274,10 +274,11 @@ ${specTable('Washington crop calendar and packaging', ['Product', 'Main packing 
 <p>Where a customer names its own packaging specification, send it with your request and we quote to it. A <a href="/product/cardboard-industrial-parts-packaging/">partitioned box for industrial parts</a> is the usual base.</p>`,
     },
     {
-      h2: 'Wine from the Columbia Valley and Walla Walla',
-      html: `<p>Most of Washington's grapes grow east of the Cascades, in the Yakima Valley, the Red Mountain area and around Walla Walla. Many of those wineries sell to buyers on the west side of the state and far beyond, so their bottles cross a mountain pass in the back of a van or ride a parcel network east.</p>
-<p>Summer is the difficult season. The dry side of the state gets hot, and a closed truck gets hotter. That affects the wine more than the box, but it also softens tape and glue, so heat-rated closures are worth specifying on summer club shipments.</p>
-<p>Tasting rooms also sell gift packs that mix a bottle with dried fruit, jam or chocolate from nearby farms. A gift hamper box with a fitted insert holds the bottle still and gives the other items their own space.</p>`,
+      h2: 'Lavender farms and gift makers on the Olympic Peninsula',
+      html: `<p>The Sequim-Dungeness Valley sits in the rain shadow of the Olympic Mountains, and its dry summers suit lavender. Many small farms grow it, and the town hosts a lavender weekend every July that draws visitors from across the region.</p>
+<p>What those farms sell is mostly small and light: sachets, dried bundles, soaps, essential oils, lotions and candles. The packaging job is presentation and containment rather than strength. Essential oil and lotion bottles need a snug insert so they stay upright, and anything oily needs a coated or lined inner surface so a small leak does not stain the outer print.</p>
+<p>Scent is the other consideration. A sachet or bar packed in an open-window box sells itself on a farm-stand shelf, while one headed into the mail is better in a closed carton that keeps the fragrance from fading before it arrives. <a href="/product/cardboard-soap-boxes/">Printed soap boxes for lavender farms</a> cover both, with or without a window.</p>
+<p>Much of this trade is seasonal and tied to visitors, so a farm often needs a modest run before July and a second one for holiday online orders in the fall.</p>`,
     },
     {
       h2: 'Coffee roasters across the state',

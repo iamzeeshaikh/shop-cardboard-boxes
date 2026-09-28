@@ -11,6 +11,7 @@ import { usSpellingHtml, usSpellingText } from './us-spelling';
 import { extractProductFaqs } from './extract';
 import { upgradeImages, webpFor } from './images';
 import { repairContent } from './repairs';
+import { RETIRED_PRODUCTS } from './retired';
 import { quoteForm, cta, linkRow, productCards } from './blocks';
 import { configurator } from './configurator';
 import searchIndex from '../../../public/product-search.json';
@@ -30,6 +31,7 @@ const thumb = (url: string): string => url.replace(/(\.[a-z]+)$/i, '-300x300$1')
 /** Product cards built from the real catalog image, for the related-boxes row. */
 function cardsFor(paths: string[]) {
   return paths
+    .filter((path) => !RETIRED_PRODUCTS.has(path))
     .map((path) => searchByPath.get(path))
     .filter((record): record is SearchRecord => Boolean(record))
     .map((record) => ({
@@ -43,7 +45,7 @@ function cardsFor(paths: string[]) {
 /** Other products in the same collection, used when a page has no hand-picked set. */
 function siblingPaths(categorySlug: string, selfPath: string, limit = 4): string[] {
   return (products as unknown as ProductRecord[])
-    .filter((product) => product.path !== selfPath && product.categories.some((category) => category.slug === categorySlug))
+    .filter((product) => product.path !== selfPath && !RETIRED_PRODUCTS.has(product.path) && product.categories.some((category) => category.slug === categorySlug))
     .slice(0, limit)
     .map((product) => product.path);
 }

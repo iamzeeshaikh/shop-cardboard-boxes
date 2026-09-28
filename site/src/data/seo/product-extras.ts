@@ -224,7 +224,6 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtra> = {
   },
   '/product/cardboard-boxes-for-bottles/': {
     related: [
-      { path: '/product/cardboard-liquor-gift-boxes/', label: 'Liquor gift boxes' },
       { path: '/product/cardboard-juice-bottle-carriers/', label: 'Juice bottle carriers' },
       { path: '/product/cardboard-divider-packaging/', label: 'Divider packaging' },
       { path: '/product/cardboard-partitioned-insert-boxes/', label: 'Partitioned boxes' },

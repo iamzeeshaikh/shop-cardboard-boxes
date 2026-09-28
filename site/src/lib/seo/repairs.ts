@@ -1,4 +1,5 @@
 import routeIndex from '../../data/route-index.json';
+import { stripRetiredCards } from './retired';
 
 const knownPaths = new Set(routeIndex.map((route) => route.path));
 
@@ -22,6 +23,25 @@ for (const route of routeIndex) {
  * HTML rather than by editing the recovered snapshot, so the original capture stays
  * intact as the reference for what the live site used to do.
  */
+const ALCOHOL_WORDING: Record<string, [string, string][]> = {
+  '/product/cardboard-boxes-for-bottles/': [
+    ['packaging wine, cosmetics, sauces, or essential oils', 'packaging cosmetics, sauces, juices or essential oils'],
+    ['Wine, Beer, Spirits, Beverages', 'Juices, Sauces, Oils, Beverages'],
+    ['Alcohol, Cosmetics, Gifting', 'Beverages, Cosmetics, Gifting'],
+    ['Designed for wine, beer, spirits, and bottled products', 'Designed for juices, sauces, oils and other bottled products'],
+  ],
+  '/product/cardboard-box-inserts/': [
+    ['heavier packaging like wine bottles, candle jars', 'heavier packaging like glass bottles, candle jars'],
+    ['Wine bottles, candles', 'Glass bottles, candles'],
+  ],
+  '/product/cardboard-coffee-packaging-boxes/': [
+    ['<a href="/product/cardboard-liquor-gift-boxes/"><strong>Cardboard Liquor Gift Boxes</strong></a>', '<a href="/product/cardboard-tea-packaging-boxes/"><strong>Cardboard Tea Packaging Boxes</strong></a>'],
+  ],
+  '/product/cardboard-paper-boxes/': [
+    ['Wine, juice, or wellness drinks', 'Juice or wellness drinks'],
+  ],
+};
+
 export function repairContent(path: string, html: string): string {
   if (PROTECTED_PATHS.has(path)) return html;
   let result = html;
@@ -132,6 +152,12 @@ export function repairContent(path: string, html: string): string {
   if (path === '/contact-us/') {
     result = result.replace('Visit our office or mail us at the address above.', 'Mail us at the address above.');
   }
+
+  // No alcohol anywhere on the site (owner, 2026-09-28): cards for the retired liquor
+  // product go, and the recovered product copy that named wine, beer or spirits is
+  // reworded to the non-alcohol uses the same boxes are sold for.
+  result = stripRetiredCards(result);
+  for (const [from, to] of ALCOHOL_WORDING[path] ?? []) result = result.split(from).join(to);
 
   return result;
 }

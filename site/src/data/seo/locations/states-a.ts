@@ -7,8 +7,8 @@ export const california: LocationPage = {
   description: 'Custom cardboard boxes shipped to California businesses — produce packing in the Central Valley, beauty brands in LA, and ecommerce across the state.',
   h1: 'Cardboard Boxes for California Businesses',
   eyebrow: 'West',
-  summary: 'Produce packing in the Central Valley, wine country shippers, Bay Area hardware and fulfillment in the Inland Empire.',
-  lede: `<p>California asks more different things of a cardboard box than any other state we ship to. A grower near Fresno needs a vented tray that stacks high in a cold room. A Sonoma winery needs a shipper that carries glass through a hot August. A hardware startup in the South Bay needs a retail carton with an insert cut to the millimeter. A fulfillment operation in the Inland Empire needs three sizes and a price that holds all year.</p>
+  summary: 'Produce packing in the Central Valley, nut and date gift boxes, Bay Area hardware and fulfillment in the Inland Empire.',
+  lede: `<p>California asks more different things of a cardboard box than any other state we ship to. A grower near Fresno needs a vented tray that stacks high in a cold room. A date grower in the Coachella Valley needs a gift box that stays neat through a hot August. A hardware startup in the South Bay needs a retail carton with an insert cut to the millimeter. A fulfillment operation in the Inland Empire needs three sizes and a price that holds all year.</p>
 <p>We produce every one of those to order, in 7–10 business days after artwork approval, with free delivery anywhere in the United States. What follows is what tends to matter to each of those customers, region by region.</p>`,
   layout: 'form-in-hero',
   facts: [
@@ -25,16 +25,16 @@ export const california: LocationPage = {
 <p>Shallow loads buy the strength back more cheaply. A single-layer tray carries less weight per stack, so the same vent pattern needs less extra grade. Cold-room humidity is the other factor. Corrugated loses a real share of its stacking strength in sustained damp, so anything going into refrigerated storage for more than a few days is normally specified a grade up.</p>`,
     },
     {
-      h2: 'Wine country, from Napa to Paso Robles',
-      html: `<p>North Coast and Central Coast wineries ship many of their bottles direct to club members, and glass is the least forgiving thing a corrugated box carries. The two risks are impact and heat. A bottle that touches its neighbor breaks on the first hard drop, and a case left in a hot trailer can push wine past the cork.</p>
-<p>Heat is mostly a timing problem, which is why many wineries hold club shipments through the hottest weeks of summer. Impact is a box problem, and the answer is separation:</p>
+      h2: 'Almonds, pistachios and desert dates',
+      html: `<p>California orchards grow most of the almonds and pistachios eaten in the country, and the Coachella Valley is home to the date gardens that supply Medjools each fall. Bulk nuts leave the hullers in tote bags and lined cartons. The custom box work sits further down the chain, with the family farms, roadside stands and online shops that sell roasted, flavored and gift-packed nuts and dates straight to shoppers.</p>
+<p>Those products are light but oily, and sugar-rich dates turn sticky in a warm truck. The box has to keep grease off the print and hold a tidy arrangement through a long parcel trip. What usually works:</p>
 <ul>
-  <li>Individual cells, so no bottle touches another bottle or the outer wall.</li>
-  <li>Clearance above and below each bottle, so a drop on the end is absorbed by board rather than glass.</li>
-  <li>A double wall outer for six- and twelve-bottle cases, where the combined weight makes a single wall case bow.</li>
-  <li>Printing on the inner flaps rather than the outer, which gets scuffed by every carrier in the chain.</li>
+  <li>A grease-resistant liner or an inner pouch, so oil from roasted nuts never reaches the printed board.</li>
+  <li>Fitted trays with shallow wells, so an assortment of dates or flavored almonds arrives in the order it was packed.</li>
+  <li>A lid with a snug friction fit rather than a tuck flap, which keeps the gift closed once the tape is cut.</li>
+  <li>Plain kraft outers for summer shipments, with the printed box riding inside where heat and scuffs cannot reach it.</li>
 </ul>
-<p>Carriers set their own rules for shipping wine, so confirm what they accept before the design is final. For tasting-room sales and gift sets, <a href="/product/cardboard-boxes-for-bottles/">bottle boxes with fitted cell inserts</a> do the separating inside a printed outer.</p>`,
+<p>Holiday orders from corporate buyers are the busiest part of the year for this trade, so artwork should be settled by early fall. For mixed assortments, <a href="/product/cardboard-gift-hamper-boxes/">gift hamper boxes for nut assortments</a> hold several compartments inside one printed outer.</p>`,
     },
     {
       h2: 'Hardware and devices from the Bay Area',
@@ -314,8 +314,8 @@ export const newYork: LocationPage = {
   description: 'Custom cardboard boxes for New York businesses — apparel and accessories, specialty food, and packaging built for dense urban delivery and small stockrooms.',
   h1: 'Cardboard Boxes for New York Businesses',
   eyebrow: 'Northeast',
-  summary: 'Upstate orchards, dairy, Finger Lakes wine and maple, plus precision parts and winter storage beyond the city.',
-  lede: `<p>Most people picture one city when they hear New York, but the state's packaging demand is spread across orchards, dairy farms, wineries, maple woods and manufacturing towns running from the Hudson Valley to Buffalo. The five boroughs are covered on our page on <a href="/locations/new-york-city/">packaging for New York City businesses</a>. This page is about the rest of the state, and about downstate brands whose goods are made upstate.</p>
+  summary: 'Upstate orchards, dairy, maple and visitor gifts, plus precision parts and winter storage beyond the city.',
+  lede: `<p>Most people picture one city when they hear New York, but the state's packaging demand is spread across orchards, dairy farms, maple woods, tourist towns and manufacturing towns running from the Hudson Valley to Buffalo. The five boroughs are covered on our page on <a href="/locations/new-york-city/">packaging for New York City businesses</a>. This page is about the rest of the state, and about downstate brands whose goods are made upstate.</p>
 <p>Two things tie the state together from a packaging point of view: long winters that change how boxes are stored and sealed, and seasonal producers who need their packaging inside a narrow window.</p>`,
   layout: 'form-in-hero',
   facts: [
@@ -326,8 +326,8 @@ export const newYork: LocationPage = {
   sections: [
     {
       h2: 'Orchards of the Hudson Valley and Lake Ontario',
-      html: `<p>Apple orchards line the Hudson Valley and the southern shore of Lake Ontario, and the harvest runs from late summer well into the fall. Wholesale fruit moves in the bins and cartons the packing houses already use. The part of the trade that needs custom boxes is the direct side: farm stands, pick-your-own orchards, cider mills and mail-order gift packs.</p>
-<p>Those customers want a box that carries a few pounds of fruit, has a handle, and takes the orchard's name home in the car. A handled gable box does that without a bag, and it ships flat until the season opens. Cider donuts, pies and jars of apple butter ride out in the same structures from the same stand.</p>
+      html: `<p>Apple orchards line the Hudson Valley and the southern shore of Lake Ontario, and the harvest runs from late summer well into the fall. Wholesale fruit moves in the bins and cartons the packing houses already use. The part of the trade that needs custom boxes is the direct side: farm stands, pick-your-own orchards, orchard bakeries and mail-order gift packs.</p>
+<p>Those customers want a box that carries a few pounds of fruit, has a handle, and takes the orchard's name home in the car. A handled gable box does that without a bag, and it ships flat until the season opens. Apple donuts, pies and jars of apple butter ride out in the same structures from the same stand.</p>
 <p><a href="/product/cardboard-gable-boxes/">Handled gable boxes for farm stands</a> start at 100 units, so a small orchard can print its own rather than using stock boxes.</p>`,
     },
     {
@@ -343,15 +343,15 @@ export const newYork: LocationPage = {
 <p>Returnable glass is the most specific of these, because the carrier has to survive many trips between farm and kitchen. <a href="/product/cardboard-milk-bottle-holders/">Milk bottle holders with carry handles</a> keep two or four bottles upright and apart.</p>`,
     },
     {
-      h2: 'Finger Lakes wine and craft spirits',
-      html: `<p>The Finger Lakes are best known for Riesling, and the region's wineries sit alongside a growing number of craft distilleries and cideries across the state. Most sell a large part of their output from the tasting room and through clubs, which means the box is often the last thing a visitor carries away.</p>
-${specTable('Bottle packaging by sales channel', ['Channel', 'Structure', 'What matters most'], [
-  ['<strong>Tasting-room gift</strong>', 'Printed one- or two-bottle box', 'Presentation and a carry handle'],
-  ['<strong>Club or direct shipment</strong>', 'Corrugated shipper with cells', 'Separation and drop protection'],
-  ['<strong>Wholesale case</strong>', 'Plain slotted case with dividers', 'Stacking strength and clear marking'],
-  ['<strong>Holiday corporate gift</strong>', 'Rigid box with an insert', 'Finish and a fitted cavity'],
+      h2: 'Visitor gifts from Niagara Falls to Lake Placid',
+      html: `<p>Upstate New York draws visitors year round: summer crowds at Niagara Falls, hikers and skiers around Lake Placid, baseball fans in Cooperstown, and weekend drivers touring the Finger Lakes towns. Many of them head home with something from a gift shop, a museum store or a farm market, and a small printed box turns a loose item into a present.</p>
+${specTable('Gift packaging by where it sells', ['Where it sells', 'Structure', 'What matters most'], [
+  ['<strong>Gift shop counter</strong>', 'Small printed tuck box', 'A clear picture of the place and a low unit price'],
+  ['<strong>Museum or visitor center store</strong>', 'Two-piece box with an insert', 'A finish that suits a keepsake'],
+  ['<strong>Farm market or roadside stand</strong>', 'Handled carry box', 'Easy to carry back to the car'],
+  ['<strong>Online reorder after the trip</strong>', 'Mailer with the gift box inside', 'Arrives looking like the shop version'],
 ])}
-<p>Spirits bottles vary far more in shape than wine bottles, so a distillery usually needs the insert cut around its own glass. <a href="/product/cardboard-liquor-gift-boxes/">Liquor gift boxes with fitted inserts</a> are built from the bottle drawing rather than a stock size.</p>`,
+<p>Seasonality drives the order. Summer and fall foliage weekends sell the most, so boxes for the year are usually printed in spring and delivered in drops. For ornaments, magnets and small keepsakes, <a href="/product/cardboard-ornament-boxes/">ornament boxes for gift shop keepsakes</a> hold the item in a fitted insert behind a printed lid.</p>`,
     },
     {
       h2: 'Maple season in the Adirondacks and Catskills',
@@ -362,7 +362,7 @@ ${specTable('Bottle packaging by sales channel', ['Channel', 'Structure', 'What 
   <li>Order gift boxes in late summer, ahead of fall festivals and holiday orders.</li>
   <li>Keep a small reserve for the late rush of corporate gift requests.</li>
 </ol>
-<p>Glass syrup bottles need cells in the same way wine does, and plastic jugs need a snug fit so they do not dent in transit. <a href="/product/cardboard-syrup-packaging-boxes/">Syrup packaging boxes for glass bottles</a> can be made for either.</p>`,
+<p>Glass syrup bottles need cells like any other glass, and plastic jugs need a snug fit so they do not dent in transit. <a href="/product/cardboard-syrup-packaging-boxes/">Syrup packaging boxes for glass bottles</a> can be made for either.</p>`,
     },
     {
       h2: 'Optics, glass and precision parts upstate',
@@ -384,7 +384,7 @@ ${specTable('Bottle packaging by sales channel', ['Channel', 'Structure', 'What 
     { q: 'Can a small orchard or farm stand order printed boxes?', a: 'Yes. The minimum is 100 boxes, and digital printing keeps short runs affordable. Prices start at $0.20 a box and depend on size, board, printing and quantity.' },
     { q: 'Does freezing weather affect tape and adhesives?', a: 'It affects tape more than board. Pressure-sensitive tape loses tack below freezing, so seal cartons indoors or use water-activated paper tape, which bonds into the fiber and holds in the cold.' },
     { q: 'When should a maple producer order holiday gift boxes?', a: 'Late summer is a good target. It leaves time for artwork, production and delivery before fall festivals, and keeps the order clear of the holiday rush when many other gift brands are ordering too.' },
-    { q: 'Can you make wine shippers that carriers will accept?', a: 'Carriers set their own packaging rules for wine and spirits. Tell us which carrier you use and send its requirements, and we build the cells and outer to match rather than to a generic design.' },
+    { q: 'Can a gift shop order several small designs at once?', a: 'Yes. Send the size and artwork for each design on one quote request and we price them together. The 100-box minimum and digital printing keep a short run for each attraction or product line affordable.' },
     { q: 'What stops an optical part being scratched in transit?', a: 'An insert that holds the part by its edges, a coated or SBS face wherever board touches it, and enough clearance that the outer can take a knock without the part moving. Send the part drawing and we cut the cavity to it.' },
     { q: 'Can I spread an annual order across the season?', a: 'Yes. You commit to the annual quantity, which sets the price, and we ship it in drops on a schedule you choose. It suits farms and makers with little storage and a busy few months.' },
     { q: 'Can boxes go to a co-packer instead of the farm?', a: 'Yes. Boxes go to whichever address receives them, which is often a co-packer, a creamery or a fulfillment center rather than the farm itself. Give us the receiving details at quote stage so freight is priced to the right place.' },
@@ -394,7 +394,7 @@ ${specTable('Bottle packaging by sales channel', ['Channel', 'Structure', 'What 
     { path: '/product/cube-cardboard-boxes/', note: 'Cube boxes for farmstead cheese wedges and specialty dairy gifts from upstate New York creameries sold at markets and online.', industry: 'Specialty food' },
     { path: '/product/cardboard-cookie-packaging-boxes/', note: 'Cookie boxes for upstate bakeries and orchard farm stands packing a dozen for visitors to carry home in the fall.', industry: 'Bakery & desserts' },
     { path: '/product/cardboard-shoulder-boxes/', note: 'Shoulder boxes give upstate farms and maple producers a premium lift-off gift box for syrup, honey or preserves.', industry: 'Gifts & souvenirs' },
-    { path: '/product/cardboard-donut-boxes/', note: 'Donut boxes for orchard bakeries selling cider donuts by the half dozen during New York apple-picking season.', industry: 'Bakery & desserts' },
+    { path: '/product/cardboard-donut-boxes/', note: 'Donut boxes for orchard bakeries selling apple donuts by the half dozen during New York apple-picking season.', industry: 'Bakery & desserts' },
     { path: '/product/cardboard-muffin-boxes/', note: 'Muffin boxes with inserts for New York cafes and farm bakeries packing apple, blueberry and pumpkin muffins for takeout.', industry: 'Bakery & desserts' },
     { path: '/product/cardboard-camera-lens-boxes/', note: 'Fitted boxes for lenses, optics and precision components from upstate makers, with inserts that stop glass from shifting in transit.', industry: 'Electronics & tech' },
   ],

@@ -2,6 +2,7 @@ import routeIndex from '../data/route-index.json';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { refreshOffers } from './offer';
+import { stripRetiredFromJsonLd } from './seo/retired';
 
 export interface Snapshot {
   path: string;
@@ -38,6 +39,8 @@ export function getSnapshot(pathname: string): Snapshot | undefined {
   // The captured JSON-LD carries a frozen priceValidUntil; refresh it here, at
   // the one point every route loads a snapshot through, so no route can miss it.
   snapshot.jsonLd = refreshOffers(snapshot.jsonLd ?? [], pathname);
+  // Products taken off the site leave no entry in a captured listing's schema.
+  snapshot.jsonLd = stripRetiredFromJsonLd(snapshot.jsonLd);
   cache.set(file, snapshot);
   return snapshot;
 }

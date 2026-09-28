@@ -325,7 +325,7 @@ export const northCarolina: LocationPage = {
   description: 'Cardboard packaging for North Carolina businesses — oversized furniture cartons, medical and laboratory packaging, and seasonal farm and holiday boxes.',
   h1: 'Cardboard Boxes for North Carolina',
   eyebrow: 'Southeast',
-  summary: 'Oversized furniture cartons, laboratory and medical packaging, and seasonal boxes for sweet potatoes, Fraser firs and craft drinks.',
+  summary: 'Oversized furniture cartons, laboratory and medical packaging, and seasonal boxes for sweet potatoes, Fraser firs and handmade pottery.',
   lede: `<p>North Carolina's packaging enquiries split along its geography. The Piedmont furniture belt around High Point needs very large, very strong cartons. The Research Triangle needs small, clean, precisely specified ones. The eastern farm counties need produce cartons by the truckload at harvest.</p>
 <p>The one thing they share is that the standard catalog answer is rarely the right one. Each starts from the product and the route rather than from a stock size.</p>`,
   layout: 'form-at-end',
@@ -385,11 +385,11 @@ ${specTable('Furniture carton by piece type', ['Piece', 'Main risk', 'Specificat
 <p>Because the season is fixed, order dates are fixed too. Artwork should be approved in early fall, so production is finished long before the first cut.</p>`,
     },
     {
-      h2: 'Craft brewing, cider and wine',
-      html: `<p>Asheville and the Piedmont have built a large craft beverage scene, from breweries to mountain cideries and Yadkin Valley wineries. Their packaging splits in two: taproom carry-out and bottles shipped to wholesalers or club members.</p>
-<p>Glass shipped by parcel needs a divider for every bottle and a carton that keeps necks clear of the top flaps. Carry-out packs care more about print and a comfortable handle than about drop protection.</p>
-<p>Seasonal releases are where short runs pay off. A limited batch might need only a few hundred printed cartons, and digital print below about 500 units keeps each release in its own artwork without a plate cost.</p>
-<p>For shipped and gift bottles, <a href="/product/cardboard-boxes-for-bottles/">cardboard boxes for bottles with dividers</a> hold each bottle apart and carry the brewery's label artwork on the outer.</p>`,
+      h2: 'Seagrove pottery and mountain crafts',
+      html: `<p>North Carolina has a long handmade tradition. Seagrove, in the Piedmont, is known for its many working pottery shops, and Asheville and the Blue Ridge towns are home to weavers, woodworkers, glassblowers and jewelers who sell through galleries, craft fairs and their own websites.</p>
+<p>Handmade ware is hard to pack because no two pieces are quite the same. A mug or a bowl thrown on the wheel varies a little in height and width, so a box cut to the exact size of one piece can be loose around the next. The usual answer is a partitioned insert with a little spare room in each cell, filled with a crumpled paper wrap rather than foam.</p>
+<p>Shows and holiday markets are where short runs pay off. A potter might need only a few hundred printed boxes for a fall sale, and digital print at that quantity keeps each collection in its own artwork without a plate cost.</p>
+<p>For mugs, bowls and small vases shipped in sets, <a href="/product/cardboard-partitioned-insert-boxes/">partitioned insert boxes for handmade pottery</a> keep every piece in its own cell inside one printed outer.</p>`,
     },
   ],
   faqHeading: 'North Carolina questions',
@@ -403,7 +403,7 @@ ${specTable('Furniture carton by piece type', ['Piece', 'Main risk', 'Specificat
     { q: 'Can you package reagent kits that travel with gel packs?', a: 'Yes. A coated liner or moisture-resistant board stops sweating gel packs from softening the carton, and an insert keeps the vials upright and separate from the coolant.' },
     { q: 'Should an oversized carton ship flat or assembled?', a: 'Flat, in nearly every case. An assembled carton of that size is mostly air on the freight invoice, and it arrives creased from handling. Flat-packed with an assembly sheet costs less to ship and reaches you square.' },
     { q: 'What carton suits sweet potatoes packed through the year?', a: 'A vented carton with a strong base, sized for the grade and pack weight you sell. Because packing runs year-round, a single approved size range reordered as needed works better than one huge harvest order.' },
-    { q: 'How many bottles can a shipping carton hold safely?', a: 'That depends on bottle size and route rather than a fixed number. Every bottle needs its own cell, and parcel shipments need more cushioning at the top and base than a pallet shipment to a distributor.' },
+    { q: 'How do you pack pottery that varies from piece to piece?', a: 'Size each cell for the largest piece in the range, then take up the difference with paper wrap. A cell cut tight to one sample leaves the next piece rattling, and a loose piece is the one that chips.' },
   ],
   products: [
     { path: '/product/cardboard-medical-device-packaging/', note: 'Cartons with fitted inserts for small medical devices from Research Triangle companies, keeping components secure through distribution.', industry: 'Health & wellness' },
@@ -494,7 +494,7 @@ ${specTable('What a Michigan winter does to board', ['Condition', 'Effect on the
       h2: 'Farm markets and u-pick season',
       html: `<p>Roadside markets and u-pick orchards run from strawberry season to the apple and pumpkin weeks in fall. They sell by the carry-out box, and the box is part of the visit.</p>
 <p>What matters is a handle that holds a full load of apples, a base that does not sag on a warm afternoon and a printed farm name that goes home with the customer. Short runs from 100 boxes make seasonal artwork affordable, and digital print keeps small quantities economical.</p>
-<p>A market that also ships jams, cider or cherry products through the winter can reuse the same printed look on a mailer, so the brand carries from the farm stand to the doorstep.</p>
+<p>A market that also ships jams, dried cherries or cherry salsa through the winter can reuse the same printed look on a mailer, so the brand carries from the farm stand to the doorstep.</p>
 <p>For carry-out fruit, <a href="/product/cardboard-boxes-with-handle/">cardboard boxes with handles for farm markets</a> fold flat for storage and assemble in seconds at the till.</p>`,
     },
   ],

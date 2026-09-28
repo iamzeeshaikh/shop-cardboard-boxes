@@ -148,7 +148,7 @@ export const denver: LocationPage = {
     },
     {
       h2: 'Conventions, festivals and venue catering',
-      html: `<p>Denver hosts a steady run of conventions at the Colorado Convention Center, beer festivals, concerts at Red Rocks and home games for several major-league teams. Caterers and event planners buy short runs against dates that will not move.</p>
+      html: `<p>Denver hosts a steady run of conventions at the Colorado Convention Center, food festivals, concerts at Red Rocks and home games for several major-league teams. Caterers and event planners buy short runs against dates that will not move.</p>
 <p>Event packaging is judged in a few seconds and thrown away within hours, so the spend belongs in print and assembly speed rather than board strength. That suits digital printing: no plate cost at 100 units, and artwork that can change late when a sponsor is confirmed. Production is 7–10 business days, so a date-sensitive order should be quoted about three weeks out.</p>
 <p>For catering, the priorities are assembly speed and a lid that takes stacking weight in a transport rack. A crash-lock base saves real staff time at a few hundred boxes per event. Boxed lunches for conference delegates are the other big order, and <a href="/product/cardboard-catering-trays/">catering trays with reinforced bases</a> cover shared platters.</p>`,
     },
@@ -174,7 +174,7 @@ ${specTable('Snack and natural food cartons: what each needs', ['Product', 'Main
       h2: 'Shipping from Denver to the wider region',
       html: `<p>Denver is the largest city for several hundred miles in every direction, so many local brands sell into Wyoming, Montana, New Mexico and Utah from here. Long ground legs across empty country mean few transfers but long hours of vibration.</p>
 <p>For those long hauls, a box packed tight and taped across both seams matters more than the board grade, because few transfers means the risk is steady vibration rather than drops.</p>
-<p>Orders start at 100 boxes and ship free anywhere in the US. Prices start at $0.20 a box, and quotes usually return within one business day. Craft brewing and outdoor gear, which dominate the rest of the state, are covered on the <a href="/locations/colorado/">Colorado state packaging page</a>.</p>`,
+<p>Orders start at 100 boxes and ship free anywhere in the US. Prices start at $0.20 a box, and quotes usually return within one business day. Outdoor gear and natural foods, which are strong across the rest of the state, are covered on the <a href="/locations/colorado/">Colorado state packaging page</a>.</p>`,
     },
   ],
   faqHeading: 'Denver packaging questions',
@@ -341,7 +341,7 @@ export const nashville: LocationPage = {
     },
     {
       h2: 'Bachelorette weekends and party favors',
-      html: `<p>Nashville has become one of the country's best-known destinations for bachelorette parties and group weekends. Planners, rental hosts and gift shops on and around Broadway buy small printed runs for welcome bags, favors and hangover kits.</p>
+      html: `<p>Nashville has become one of the country's best-known destinations for bachelorette parties and group weekends. Planners, rental hosts and gift shops on and around Broadway buy small printed runs for welcome bags, favors and spa-day self-care kits.</p>
 <ul>
   <li><strong>Runs are small</strong>, often 100 to 300 units, and suit digital print.</li>
   <li><strong>Artwork changes by group</strong>, with names, dates and themes.</li>
@@ -366,9 +366,9 @@ ${specTable('Music merchandise: how it fails and what fixes it', ['Item', 'Typic
     {
       h2: 'Gift and visitor retail',
       html: `<p>A large share of what visitors buy in Nashville travels home in luggage. That rewards packaging that protects without bulk and does not mind being compressed.</p>
-<p>Shops in the Gulch, East Nashville and around the Ryman sell candles, hot sauce, boots, prints and local spirits. Most of it is bought on the last day of a trip and squeezed into a carry-on.</p>
+<p>Shops in the Gulch, East Nashville and around the Ryman sell candles, hot sauce, boots, prints and local honey. Most of it is bought on the last day of a trip and squeezed into a carry-on.</p>
 <p>A folding carton with a fitted insert weighs less and travels flatter than a rigid box. A rigid lid and base box reads as a gift and holds its shape, at more cost and more bulk. Which is right depends on whether the box is the gift or merely carries it.</p>
-<p>Bottles need both answers at once: protected in transit and presentable on arrival. Distillery shops selling Tennessee whiskey commonly choose <a href="/product/cardboard-liquor-gift-boxes/">bottle gift boxes with fitted inserts</a> that hold the neck and base apart.</p>`,
+<p>Bottles need both answers at once: protected in transit and presentable on arrival. Shops selling Tennessee hot sauce and sorghum syrup commonly choose <a href="/product/cardboard-boxes-for-bottles/">sauce bottle boxes with fitted inserts</a> that hold the neck and base apart.</p>`,
     },
     {
       h2: 'Hot chicken and takeout',
@@ -398,7 +398,7 @@ ${specTable('Music merchandise: how it fails and what fixes it', ['Item', 'Typic
     { q: 'Why offset printing for healthcare kits sent to many sites?', a: 'Consistency across batches. A mixed spot ink reproduces exactly and small regulated type stays sharp, where digital simulates shades in CMYK and can drift slightly between runs.' },
     { q: 'Can packaging be produced against a fixed release or tour date?', a: 'Yes. Production is 7–10 business days from artwork approval, plus transit. Give us the date at quote stage and send dimensions early so the dieline is ready before the artwork is final.' },
     { q: 'What gift packaging survives a suitcase?', a: 'A folding carton with a fitted insert, which protects without bulk and tolerates compression. Rigid boxes present better but weigh more and cannot be flattened.' },
-    { q: 'What suits a single whiskey bottle gift?', a: 'A fitted insert that holds the neck and base separately inside a rigid outer. The bottle should not touch the wall at any point, or it scuffs the label or breaks.' },
+    { q: 'What suits a single hot sauce bottle gift?', a: 'A fitted insert that holds the neck and base separately inside a rigid outer. The bottle should not touch the wall at any point, or it scuffs the label or breaks.' },
     { q: 'How small can a bachelorette favor box run be?', a: 'Our minimum is 100 boxes. Digital print carries no plate cost at that quantity, so a run printed with a group name and date is practical.' },
     { q: 'How should vinyl records be shipped?', a: 'In a rigid mailer with crush zones at the corners, so a dropped parcel dents the mailer rather than the jacket. The record should not be able to slide inside.' },
     { q: 'What makes a takeout box work for hot chicken?', a: 'Vent holes for steam, a grease-resistant inner and a locking tab. Without the vents the lid softens, and without the coating oil reaches the print.' },
@@ -416,7 +416,7 @@ ${specTable('Music merchandise: how it fails and what fixes it', ['Item', 'Typic
   ],
   shop: [
     { path: '/product/cardboard-medical-device-packaging/', label: 'Medical device packaging' },
-    { path: '/product/cardboard-liquor-gift-boxes/', label: 'Bottle gift boxes' },
+    { path: '/product/cardboard-gift-boxes/', label: 'Gift boxes' },
     { path: '/product/cardboard-catering-trays/', label: 'Catering trays' },
   ],
   guides: [
@@ -451,7 +451,7 @@ ${specTable('Turning an internal size into a billable size', ['Board', 'Add per 
     },
     {
       h2: 'Beverage carriers and dividers',
-      html: `<p>Atlanta is the home of one of the world's largest soft drink companies, and around it has grown a scene of craft sodas, cold brew, kombucha and spirits. That sector needs divider grids more than heavy board.</p>
+      html: `<p>Atlanta is the home of one of the world's largest soft drink companies, and around it has grown a scene of craft sodas, cold brew coffee, bottled sweet tea and fresh juice. That sector needs divider grids more than heavy board.</p>
 <p>Glass and aluminum survive compression well and impact badly, and the impact that damages them is container against container. The grid arithmetic is where these go wrong: cell size is container diameter plus two to three millimeters, and the divider walls themselves take up length inside the box. On a four-wide grid that is three internal walls of around 3 mm each.</p>
 <p>Shelf-ready cartons are the other half of beverage work. A tear-away front turns the shipper into a display, so a grocery or convenience store can put a case straight on the shelf without unpacking it.</p>
 <p>For grids you are specifying yourself, the <a href="/resources/cardboard-box-inserts-guide/">inserts and divider sizing guide</a> works the calculation through step by step.</p>`,

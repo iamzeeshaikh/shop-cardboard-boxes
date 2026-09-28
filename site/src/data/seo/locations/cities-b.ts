@@ -210,27 +210,27 @@ ${specTable('Sizing a tamale order box', ['Order', 'Box style', 'Why it works'],
 
 export const sanDiego: LocationPage = {
   slug: 'san-diego', kind: 'city', name: 'San Diego', stateName: 'California', stateSlug: 'california', region: 'West',
-  title: 'Cardboard Boxes in San Diego | Craft Beer, Biotech & Seafood',
-  description: 'Cardboard packaging for San Diego businesses — craft beer carriers and bottle dividers, biotech shipping, and seafood and cold chain boxes.',
+  title: 'Cardboard Boxes in San Diego | Coffee, Biotech & Seafood',
+  description: 'Cardboard packaging for San Diego businesses — coffee roaster mailers and gift boxes, biotech shipping, and seafood and cold chain boxes.',
   h1: 'Cardboard Boxes for San Diego',
   eyebrow: 'City',
-  summary: 'Craft beer carriers, biotech shipping, and cold chain packaging for a coastal food trade.',
-  lede: `<p>San Diego orders boxes for two trades that could hardly be more different. Its breweries treat the carrier as part of the brand. Its biotech labs treat the shipper as part of a protocol.</p>
+  summary: 'Coffee roaster boxes, biotech shipping, and cold chain packaging for a coastal food trade.',
+  lede: `<p>San Diego orders boxes for two trades that could hardly be more different. Its specialty coffee roasters treat the box as part of the brand. Its biotech labs treat the shipper as part of a protocol.</p>
 <p>Around them sit a working harbor, avocado groves in the backcountry and factories just across the border. Each one brings its own packaging headache, and none of them is the same as Los Angeles.</p>`,
   layout: 'form-at-end',
   sections: [
     {
-      h2: 'Taproom to-go: carriers for a brewing city',
-      html: `<p>San Diego has one of the densest brewery scenes in the country, and much of the beer leaves taprooms in cans and crowlers. A carrier here is handed across a bar, swung from a hand and put straight into a car. It has to look good and it has to hold.</p>
-<p>Cans and glass cope well with top load and badly with knocks. Most breakage happens where two containers touch, not where a container meets the outer wall. Separating them is the whole job.</p>
-${specTable('Pack formats breweries ask about', ['Format', 'Approximate load', 'Build'], [
-  ['<strong>Four-pack of 16 oz cans</strong>', 'About 4 lb', 'Handled paperboard or single wall'],
-  ['<strong>Six bottles for gift sale</strong>', 'About 20 lb', 'Single or double wall with dividers'],
-  ['<strong>Twelve-bottle case</strong>', 'About 40 lb', 'Double wall, full-height partitions'],
-  ['<strong>Mixed taproom sampler</strong>', 'Varies', 'Adjustable insert for mixed heights'],
+      h2: 'Roasters, subscriptions and the coffee gift box',
+      html: `<p>San Diego has a busy specialty coffee scene, with small-batch roasters and cafes spread from North Park and Little Italy up to Encinitas and Oceanside. Many of them sell as much beans online and by subscription as they do over the counter, so the box does double duty as shipper and shelf face.</p>
+<p>Roasted coffee is light but sensitive. The bag inside carries the freshness valve, and the carton around it has to keep that valve from being crushed while still fitting a mailbox slot or a retail shelf.</p>
+${specTable('Coffee pack formats roasters ask about', ['Format', 'Typical contents', 'Build'], [
+  ['<strong>Single-bag mailer</strong>', 'One 12 oz valve bag', 'E-flute mailer sized to the bag'],
+  ['<strong>Subscription box</strong>', 'Two or three bags plus a card', 'Printed mailer with a folding divider'],
+  ['<strong>Retail carton</strong>', 'One bag or a tin', 'Paperboard carton with a hang tab or flat base'],
+  ['<strong>Holiday gift set</strong>', 'Beans, a mug and filters', 'Rigid lid box with a fitted insert'],
 ])}
-<p>Taper matters when sizing cells. A can is a straight cylinder, while a bottle narrows at the shoulder and needs support at base and neck. Many breweries also run limited releases in bottles, so a single carrier often has to fit two formats across a year.</p>
-<p>Plan for that at the start. An insert that can be swapped while keeping the same outer box saves a second tooling cost. <a href="/product/cardboard-boxes-for-bottles/">Bottle boxes with corrugated partitions</a> keep each container in its own cell from taproom to fridge.</p>`,
+<p>Oils in fresh roasts can mark uncoated paperboard, so a carton that touches the bag directly benefits from a light coating or an inner sleeve. Roasters who sell whole bean and ground in different bag sizes often keep one outer and change only the insert.</p>
+<p>Plan the range early. Holding one mailer size across subscription tiers keeps flat stock simple and ordering predictable. <a href="/product/cardboard-coffee-packaging-boxes/">Printed coffee packaging boxes for roasters</a> cover mailers, retail cartons and gift sets.</p>`,
     },
     {
       h2: 'Torrey Pines and Sorrento Valley labs',
@@ -282,13 +282,13 @@ ${specTable('Pack formats breweries ask about', ['Format', 'Approximate load', '
   ],
   faqHeading: 'San Diego packaging questions',
   faqs: [
-    { q: 'How should a brewery size cells for a can carrier?', a: 'Measure the can, add a small clearance, then add the thickness of each divider wall to the inside of the box. Forgetting the wall thickness is the usual reason a grid will not fit.' },
-    { q: 'Does a bottle need a different insert from a can?', a: 'Yes. A can is straight, so the cell only needs clearance. A bottle narrows at the shoulder, so the insert has to support base and neck or the bottle rocks.' },
+    { q: 'What size mailer suits a 12 oz coffee bag?', a: 'Measure the filled bag lying flat, including the valve, then add a little clearance on each side. A mailer that pinches the valve can stop it venting and crease the bag.' },
+    { q: 'Can one outer box serve several coffee subscription tiers?', a: 'Yes. Keep the outer size fixed and change the folding insert, so a one-bag and a three-bag order ship in the same printed mailer.' },
     { q: 'Can a lab reorder exactly the box it validated?', a: 'Yes. The approved dieline and board grade are kept on file, so a reorder needs only the quantity, and any proposed change is flagged before production.' },
     { q: 'What damages seafood boxes most?', a: 'Repeated wetting from ice melt, salt air and washdown. Each wet and dry cycle costs strength that does not come back, so wet-strength board and a coating are the baseline.' },
     { q: 'How do boxes survive a border inspection?', a: 'With a closure that can be opened and closed again cleanly, and labels that show what is inside. A box that only seals once looks tampered with after a check.' },
     { q: 'Why do fruit boxes have holes?', a: 'To let heat and ripening gas escape. Lining the vents up across a stacked pallet keeps air moving through every layer.' },
-    { q: 'Can a beer carrier be printed on every panel?', a: 'Yes, including the handle panel, which is the face people see while it is carried. Digital print suits runs from 100, and flexo or offset becomes cheaper from about 500.' },
+    { q: 'Can a coffee gift box be printed inside and out?', a: 'Yes, including the inside of the lid, which is the face people see when the gift is opened. Digital print suits runs from 100, and flexo or offset becomes cheaper from about 500.' },
   ],
   products: [
     { path: '/product/cardboard-supplement-boxes/', note: 'Printed supplement cartons for Sorrento Valley and Carlsbad wellness brands with room for detailed ingredient panels.', industry: 'Health & wellness' },
@@ -300,7 +300,7 @@ ${specTable('Pack formats breweries ask about', ['Format', 'Approximate load', '
     { path: '/product/cardboard-gable-boxes/', note: 'Handled gable boxes for San Diego taco shops and poke counters packing to-go orders for the beach.', industry: 'Restaurants & takeout' },
   ],
   shop: [
-    { path: '/product/cardboard-boxes-for-bottles/', label: 'Bottle and can packaging' },
+    { path: '/product/cardboard-coffee-packaging-boxes/', label: 'Coffee packaging' },
     { path: '/product/cardboard-insulated-cold-boxes/', label: 'Insulated cold boxes' },
     { path: '/product/cardboard-seafood-packaging-boxes/', label: 'Seafood packaging' },
   ],
@@ -476,7 +476,7 @@ ${specTable('Common device packaging choices', ['Product', 'Main risk', 'Typical
     },
     {
       h2: 'Food trailers and barbecue',
-      html: `<p>Austin food trailers serve from tight windows with little storage. Many trailers park in the same lot for years, while others move between breweries and events. Boxes must be compact when flat, quick to fold and able to handle grease and steam on short runs for pop-ups and events.</p>
+      html: `<p>Austin food trailers serve from tight windows with little storage. Many trailers park in the same lot for years, while others move between food truck parks, festivals and events. Boxes must be compact when flat, quick to fold and able to handle grease and steam on short runs for pop-ups and events.</p>
 <p>Barbecue adds weight. Brisket sold by the pound, with sides, pushes a thin clamshell past its limit. A water-based dispersion coating deals with the fat while staying recyclable, and vents high on the side walls stop steam from softening the box before it reaches the table. <a href="/product/cardboard-takeout-box/">Takeout boxes with grease-resistant coating</a> hold up to a full plate.</p>
 <p>A trailer name printed on the lid costs little on a digital run and follows the food to offices and parks across town. Keep one size for mains and one for sides to save space in the window.</p>`,
     },

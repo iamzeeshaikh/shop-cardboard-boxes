@@ -1,4 +1,5 @@
 import routeIndex from '../route-index.json';
+import { RETIRED_PRODUCTS } from '../../lib/seo/retired';
 
 /**
  * Permanent redirects added in this pass. Both cases retire a URL that has no reason
@@ -36,4 +37,6 @@ export const SEO_REDIRECTS = new Map<string, string>([
   ...caseVariantCategories,
   ['/cardboard-boxes-new-york/', '/locations/new-york/'],
   ['/product/cardboard-meat-packaging-boxes-2/', '/product/cardboard-meat-packaging-boxes/'],
+  // 4. Retired products (lib/seo/retired.ts) go to the closest product still sold.
+  ...RETIRED_PRODUCTS,
 ]);
