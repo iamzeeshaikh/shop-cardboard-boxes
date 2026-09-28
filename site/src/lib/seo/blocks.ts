@@ -47,7 +47,7 @@ export function quoteForm(options: QuoteFormOptions = {}): string {
 </form>`;
 }
 
-export interface ProductRef { path: string; title: string; image?: string; alt?: string; blurb?: string; meta?: string }
+export interface ProductRef { path: string; title: string; image?: string; alt?: string; blurb?: string; meta?: string; filter?: string }
 
 /** Product cards that reuse the recovered image renditions rather than new artwork. */
 export function productCards(products: ProductRef[], columns = 4): string {
@@ -55,7 +55,7 @@ export function productCards(products: ProductRef[], columns = 4): string {
     const image = product.image
       ? `<img src="${esc(product.image)}" alt="${esc(product.alt || product.title)}" width="300" height="300" loading="${index < columns ? 'eager' : 'lazy'}" decoding="async" />`
       : '';
-    return `<li class="scb-thumbcard">${product.image ? `<a href="${esc(product.path)}" tabindex="-1" aria-hidden="true">${image}</a>` : ''}<div class="scb-thumbcard-body">${product.meta ? `<span class="scb-card-meta">${esc(product.meta)}</span>` : ''}<h3><a href="${esc(product.path)}">${esc(product.title)}</a></h3>${product.blurb ? `<p>${esc(product.blurb)}</p>` : ''}</div></li>`;
+    return `<li class="scb-thumbcard"${product.filter ? ` data-filter="${esc(product.filter)}"` : ''}>${product.image ? `<a href="${esc(product.path)}" tabindex="-1" aria-hidden="true">${image}</a>` : ''}<div class="scb-thumbcard-body">${product.meta ? `<span class="scb-card-meta">${esc(product.meta)}</span>` : ''}<h3><a href="${esc(product.path)}">${esc(product.title)}</a></h3>${product.blurb ? `<p>${esc(product.blurb)}</p>` : ''}</div></li>`;
   }).join('');
   return `<ul class="scb-cards">${items}</ul>`;
 }

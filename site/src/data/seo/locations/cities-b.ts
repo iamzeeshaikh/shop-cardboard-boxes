@@ -291,13 +291,13 @@ ${specTable('Pack formats breweries ask about', ['Format', 'Approximate load', '
     { q: 'Can a beer carrier be printed on every panel?', a: 'Yes, including the handle panel, which is the face people see while it is carried. Digital print suits runs from 100, and flexo or offset becomes cheaper from about 500.' },
   ],
   products: [
-    { path: '/product/cardboard-liquor-gift-boxes/', note: 'Presentation boxes for anniversary releases, barrel-aged bottles and distillery gift sets from San Diego\'s brewing scene.', industry: 'Wine, beer & spirits' },
-    { path: '/product/cardboard-gable-boxes/', note: 'Handled gable boxes for taprooms sending crowlers, cans and merch home with visitors after a brewery tour.', industry: 'Wine, beer & spirits' },
     { path: '/product/cardboard-supplement-boxes/', note: 'Printed supplement cartons for Sorrento Valley and Carlsbad wellness brands with room for detailed ingredient panels.', industry: 'Health & wellness' },
     { path: '/product/cardboard-vitamin-packaging-boxes/', note: 'Vitamin boxes for San Diego nutrition brands packing bottles and sachets for retail shelves and online orders.', industry: 'Health & wellness' },
     { path: '/product/cardboard-sushi-boxes/', note: 'Flat, lidded boxes for San Diego sushi bars packing tuna and uni orders to go without crushing the rolls.', industry: 'Restaurants & takeout' },
     { path: '/product/cardboard-minimalist-packaging-boxes/', note: 'Clean, simple boxes for North County surf and golf apparel brands shipping hats, rash guards and gloves.', industry: 'Apparel & footwear' },
     { path: '/product/cardboard-eco-friendly-compostable-boxes/', note: 'Compostable boxes for coastal surf brands whose customers expect packaging that matches their environmental values.', industry: 'Apparel & footwear' },
+    { path: '/product/cardboard-soap-packaging/', note: 'Soap boxes for North County makers selling natural bars in beach shops, farmers markets and online.', industry: 'Beauty & cosmetics' },
+    { path: '/product/cardboard-gable-boxes/', note: 'Handled gable boxes for San Diego taco shops and poke counters packing to-go orders for the beach.', industry: 'Restaurants & takeout' },
   ],
   shop: [
     { path: '/product/cardboard-boxes-for-bottles/', label: 'Bottle and can packaging' },

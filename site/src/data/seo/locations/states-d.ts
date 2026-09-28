@@ -84,13 +84,13 @@ ${specTable('Tennessee packaging by grand division', ['Division', 'Typical shipp
     { q: 'How small can a souvenir shop order be?', a: 'The minimum is 100 boxes, and digital print keeps small runs of several designs affordable. Quotes usually come back within one business day, and design support is free.' },
   ],
   products: [
-    { path: '/product/cardboard-liquor-gift-boxes/', note: 'Presentation cartons for Tennessee whiskey releases, distillery shop sets and bottles bought as holiday gifts.', industry: 'Wine, beer & spirits' },
-    { path: '/product/cardboard-rigid-flip-top-boxes/', note: 'Rigid flip-top boxes for small-batch distillers packing tasting sets and limited releases for collectors.', industry: 'Wine, beer & spirits' },
     { path: '/product/cardboard-cd-dvd-packaging-boxes/', note: 'Disc packaging for Nashville and Memphis artists selling physical releases at shows and through fan stores.', industry: 'Music & entertainment' },
     { path: '/product/cardboard-sticker-packaging-boxes/', note: 'Sticker packs in branded boxes for bands and labels building merch bundles around tours and release dates.', industry: 'Music & entertainment' },
     { path: '/product/cardboard-badge-packaging-boxes/', note: 'Small boxes for enamel pins and badges that touring acts sell at merch tables and ship with vinyl preorders.', industry: 'Music & entertainment' },
     { path: '/product/cardboard-keychain-boxes/', note: 'Keychain boxes for Smokies gift shops in Gatlinburg and Pigeon Forge that sell souvenirs in steady volume.', industry: 'Gifts & souvenirs' },
     { path: '/product/cardboard-candy-favor-boxes/', note: 'Candy boxes for fudge and taffy shops near the Smokies that pack treats for visitors to carry home.', industry: 'Gifts & souvenirs' },
+    { path: '/product/cardboard-candle-boxes/', note: 'Candle boxes for Smoky Mountain gift shops and Gatlinburg makers selling hand-poured candles to visitors.', industry: 'Candles & home fragrance' },
+    { path: '/product/cardboard-rigid-flip-top-boxes/', note: 'Rigid flip-top boxes for Tennessee makers packing collector sets and limited releases sold in gift shops and online.', industry: 'Gifts & souvenirs' },
   ],
   shop: [
     { path: '/product/custom-size-cardboard-boxes/', label: 'Custom size boxes' },
@@ -482,13 +482,13 @@ ${specTable('Beverage packs and suggested builds', ['Pack', 'Approximate weight'
     { q: 'When should fruit growers order harvest boxes?', a: 'Several weeks before the first pick. Production takes 7–10 business days after artwork approval, and a spring order leaves time for a proof and any changes before the season starts.' },
   ],
   products: [
-    { path: '/product/cardboard-juice-bottle-carriers/', note: 'Bottle carriers for Colorado breweries and cideries selling four-packs and mixed packs from taprooms and liquor stores.', industry: 'Wine, beer & spirits' },
-    { path: '/product/cardboard-boxes-with-handle/', note: 'Handled boxes for taprooms packing can bundles and merch for customers who walk out with a gift set.', industry: 'Wine, beer & spirits' },
     { path: '/product/cardboard-tea-packaging-boxes/', note: 'Tea cartons for Boulder blenders packing herbal and specialty teas for natural food stores and online orders.', industry: 'Coffee & tea' },
     { path: '/product/cardboard-pyramid-boxes/', note: 'Pyramid boxes for tea sampler sets that natural food brands sell as gifts and trial packs.', industry: 'Coffee & tea' },
     { path: '/product/cardboard-hanging-display-packaging/', note: 'Hang-tab packaging for socks, gloves and small gear accessories that outdoor brands sell on pegboard walls.', industry: 'Apparel & footwear' },
     { path: '/product/folding-cardboard-boxes/', note: 'Folding cartons for Colorado outdoor apparel brands shipping base layers and caps flat until they are packed.', industry: 'Apparel & footwear' },
     { path: '/product/cardboard-biscuit-packaging-boxes/', note: 'Printed cartons for granola and snack bar makers who sell through natural grocers along the Front Range.', industry: 'Snacks & confectionery' },
+    { path: '/product/cardboard-coffee-packaging-boxes/', note: 'Coffee boxes for Colorado roasters shipping bags of beans to subscribers across the Front Range and mountain towns.', industry: 'Coffee & tea' },
+    { path: '/product/cardboard-boxes-with-handle/', note: 'Handled boxes for Colorado granola and trail snack brands packing gift bundles for outdoor shops and trailhead stores.', industry: 'Snacks & confectionery' },
   ],
   shop: [
     { path: '/product/cardboard-boxes-for-bottles/', label: 'Bottle packaging' },

@@ -515,7 +515,7 @@ ${specTable('Turning an internal size into a billable size', ['Board', 'Add per 
     { path: '/product/cardboard-earbuds-packaging-boxes/', note: 'Fitted earbuds boxes for audio brands and artist merch lines, with inserts that keep the case and tips in place.', industry: 'Electronics & tech' },
     { path: '/product/cardboard-luxury-magnet-boxes/', note: 'Magnetic closure boxes for headquarters gifting programs, a premium feel for client gifts and executive recognition.', industry: 'Corporate & promotional' },
     { path: '/product/cardboard-promotional-packaging-boxes/', note: 'Promotional boxes for employee swag and event giveaways, printed with company branding and packed in batches.', industry: 'Corporate & promotional' },
-    { path: '/product/cardboard-juice-bottle-carriers/', note: 'Bottle carriers for craft breweries and beverage brands selling four-packs and gift sets at taprooms and markets.', industry: 'Wine, beer & spirits' },
+    { path: '/product/cardboard-takeout-box/', note: 'Takeout boxes for Atlanta wing spots and food hall counters sending orders out with delivery drivers across the perimeter.', industry: 'Restaurants & takeout' },
     { path: '/product/cardboard-noodle-boxes/', note: 'Noodle boxes for food hall vendors and takeout kitchens, with folded tops that hold sauce and heat to the table.', industry: 'Restaurants & takeout' },
     { path: '/product/cardboard-pillow-packaging-boxes/', note: 'Pillow boxes for online sellers adding small items to orders, shipping flat and folding shut without tape.', industry: 'Subscriptions & ecommerce' },
   ],

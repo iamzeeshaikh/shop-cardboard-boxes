@@ -95,7 +95,7 @@ ${specTable('Finishes and California recycling', ['Finish or component', 'Stays 
   products: [
     { path: '/product/cardboard-cosmetic-serum-boxes/', note: 'Slim folding cartons for California clean-beauty serums, printable on uncoated board so a recycling claim on the box stays accurate.', industry: 'Beauty & cosmetics' },
     { path: '/product/cardboard-facial-mask-packaging-boxes/', note: 'Flat cartons for sheet masks and skincare sachets from Los Angeles beauty brands, sized to sit neatly in retail trays and gift sets.', industry: 'Beauty & cosmetics' },
-    { path: '/product/cardboard-liquor-gift-boxes/', note: 'Gift boxes for Napa, Sonoma and Paso Robles wineries selling single bottles in tasting rooms or sending club members a holiday release.', industry: 'Wine, beer & spirits' },
+    { path: '/product/cardboard-skincare-kit-boxes/', note: 'Kit boxes for California skincare brands bundling a cleanser, serum and cream into one routine set for launches and subscription drops.', industry: 'Beauty & cosmetics' },
     { path: '/product/cardboard-vr-headset-boxes/', note: 'Retail cartons with fitted board inserts for Bay Area hardware launches, where a device loose in its tray looks like a cheap one.', industry: 'Electronics & tech' },
     { path: '/product/cardboard-earbuds-packaging-boxes/', note: 'Compact boxes for earbuds and charging cases, giving South Bay audio startups a premium unboxing without a plastic clamshell.', industry: 'Electronics & tech' },
     { path: '/product/cardboard-mailing-boxes/', note: 'Printed mailers for California direct-to-consumer brands shipping out of Inland Empire fulfillment centers, built to survive parcel sorting and still look good.', industry: 'Subscriptions & ecommerce' },
@@ -392,8 +392,8 @@ ${specTable('Bottle packaging by sales channel', ['Channel', 'Structure', 'What 
   products: [
     { path: '/product/cardboard-syrup-packaging-boxes/', note: 'Protective boxes for maple syrup bottles from Adirondack and Catskill sugarhouses, sized for farm-store shelves and holiday gift orders.', industry: 'Specialty food' },
     { path: '/product/cube-cardboard-boxes/', note: 'Cube boxes for farmstead cheese wedges and specialty dairy gifts from upstate New York creameries sold at markets and online.', industry: 'Specialty food' },
-    { path: '/product/cardboard-juice-bottle-carriers/', note: 'Bottle carriers for Finger Lakes cideries and Hudson Valley orchards selling cider and juice by the multipack at farm stands.', industry: 'Wine, beer & spirits' },
-    { path: '/product/cardboard-shoulder-boxes/', note: 'Shoulder boxes give New York craft distillers a premium gift box for a single bottle of whiskey, gin or apple brandy.', industry: 'Wine, beer & spirits' },
+    { path: '/product/cardboard-cookie-packaging-boxes/', note: 'Cookie boxes for upstate bakeries and orchard farm stands packing a dozen for visitors to carry home in the fall.', industry: 'Bakery & desserts' },
+    { path: '/product/cardboard-shoulder-boxes/', note: 'Shoulder boxes give upstate farms and maple producers a premium lift-off gift box for syrup, honey or preserves.', industry: 'Gifts & souvenirs' },
     { path: '/product/cardboard-donut-boxes/', note: 'Donut boxes for orchard bakeries selling cider donuts by the half dozen during New York apple-picking season.', industry: 'Bakery & desserts' },
     { path: '/product/cardboard-muffin-boxes/', note: 'Muffin boxes with inserts for New York cafes and farm bakeries packing apple, blueberry and pumpkin muffins for takeout.', industry: 'Bakery & desserts' },
     { path: '/product/cardboard-camera-lens-boxes/', note: 'Fitted boxes for lenses, optics and precision components from upstate makers, with inserts that stop glass from shifting in transit.', industry: 'Electronics & tech' },

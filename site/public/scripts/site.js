@@ -204,5 +204,29 @@
 
   if (location.pathname === '/thank-you/') { const id = new URLSearchParams(location.search).get('order') || sessionStorage.getItem('scb_last_order'); if (id) document.querySelector('.site-content')?.insertAdjacentHTML('afterbegin', `<div class="scb-local-notice" style="max-width:1180px;margin:30px auto">Thank you. Your local test order ${escapeHtml(id)} has been received. No payment or email was sent.</div>`); }
   document.querySelectorAll('.woocommerce-product-gallery__image a').forEach((link) => link.addEventListener('click', (event) => { const main = document.querySelector('.woocommerce-product-gallery__wrapper img'); const selected = link.querySelector('img'); if (!main || !selected || link === main.closest('a')) return; event.preventDefault(); main.src = link.href || selected.src; main.srcset = ''; emit('select_product_image', { src: main.src }); }));
+  // Location pages: industry chips filter the recommended boxes beneath them.
+  // A card can belong to several industries ("a|b"); the hub filters every region at once.
+  document.querySelectorAll('[data-ind-filter]').forEach((bar) => {
+    const grids = bar.dataset.indTarget
+      ? [...document.querySelectorAll(bar.dataset.indTarget)]
+      : [bar.parentElement?.querySelector('.scb-ind-grid')].filter(Boolean);
+    if (!grids.length) return;
+    bar.addEventListener('click', (event) => {
+      const chip = event.target.closest('.scb-ind-chip');
+      if (!chip) return;
+      const industry = chip.dataset.industry || '';
+      bar.querySelectorAll('.scb-ind-chip').forEach((other) => other.setAttribute('aria-pressed', String(other === chip)));
+      grids.forEach((grid) => {
+        let shown = 0;
+        grid.querySelectorAll('[data-filter]').forEach((card) => {
+          card.hidden = Boolean(industry) && !card.dataset.filter.split('|').includes(industry);
+          if (!card.hidden) shown += 1;
+        });
+        const group = grid.closest('[data-ind-group]');
+        if (group) group.hidden = shown === 0;
+      });
+      emit('filter_industry', { industry: industry || 'all', page: location.pathname });
+    });
+  });
   Promise.all([renderCart(), renderCheckout(), renderSearch()]).catch((error) => { console.error(error); emit('local_runtime_error', { message: error.message }); });
 })();

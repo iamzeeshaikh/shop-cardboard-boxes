@@ -1,28 +1,166 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { toSnapshot } from '../../lib/seo/chrome';
-import { STATES, CITIES, REGIONS } from '../../data/seo/locations';
+import { STATES, CITIES, REGIONS, LOCATIONS } from '../../data/seo/locations';
 import type { LocationPage } from '../../data/seo/locations';
-import { breadcrumbHtml, breadcrumbJsonLd, esc, abs } from '../../lib/seo/util';
-import { cta, linkRow } from '../../lib/seo/blocks';
+import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from '../../lib/seo/util';
+import { cta, productCards, specTable } from '../../lib/seo/blocks';
+import { upgradeImages } from '../../lib/seo/images';
+import { resourceBySlug } from '../../data/seo/resources';
+import { photoFor, topSmallBoxCards } from '../../lib/seo/location-media';
 
 const crumbs = [{ name: 'Home', path: '/' }, { name: 'Where we ship', path: '/locations/' }];
 
-const REGION_NOTE: Record<string, string> = {
-  Northeast: 'Dense delivery, limited storage and a heavy concentration of regulated manufacturing.',
-  Southeast: 'Humidity that changes the board grade, port freight, and a large protein and produce trade.',
-  Midwest: 'Palletized distribution, food manufacturing at scale, and parts packaging for industry.',
-  Southwest: 'Heat that affects adhesives more than board, long in-state freight, and high-volume food service.',
-  West: 'Produce export, beauty and beverage brands, and some of the longest domestic journeys we ship into.',
+/**
+ * What each region asks of a box. Written as guidance, not geography: every paragraph
+ * is about a packaging decision that comes up there more than elsewhere.
+ */
+const REGION_COPY: Record<string, { lede: string; body: string; points: string[] }> = {
+  Northeast: {
+    lede: 'Dense delivery, little storage and a lot of regulated manufacturing.',
+    body: `<p>Northeast orders are shaped by space. City customers receive boxes through narrow halls and walk-up stairs, so deliveries tend to be smaller and more frequent. Upstate and New England producers face the opposite problem: long winters, unheated docks and seasonal peaks.</p>
+<p>Pharmaceutical, biotech and medical device makers run along the corridor from New Jersey to Massachusetts. Their cartons carry lot codes, inserts and approval steps, so artwork is locked early and changes are rare.</p>`,
+    points: [
+      'Flat-packed small boxes that fit a stockroom shelf, not a pallet bay.',
+      'Pill, vitamin and device cartons with room for regulatory copy.',
+      'Coated board where stock moves between cold docks and warm rooms.',
+    ],
+  },
+  Southeast: {
+    lede: 'Humidity that changes the board grade, port freight and a busy gift trade.',
+    body: `<p>Humidity is the Southeast's packaging problem. Damp air softens corrugated over weeks, so a box that stacks well in a dry warehouse can sag in a Florida or Georgia summer. The fix is usually a coating or a better fit, not simply a heavier board.</p>
+<p>The region also runs on visitors and gifts. Beach towns, mountain towns and music cities sell a steady stream of candles, keepsakes and food gifts, each wanting a small box that looks good on a shop shelf.</p>`,
+    points: [
+      'Moisture-resistant coatings for boxes stored through the summer.',
+      'Gift, candle and souvenir boxes for tourist retail.',
+      'Takeout and bakery boxes for a large restaurant trade.',
+    ],
+  },
+  Midwest: {
+    lede: 'Food manufacturing at scale, palletized distribution and parts packaging.',
+    body: `<p>The Midwest makes and moves a lot of packaged food. Snack, candy, cereal and bakery brands need cartons that run on packing lines, stack in trucks and still look right on a grocery shelf.</p>
+<p>It is also the country's distribution middle. Boxes that leave a Midwest warehouse can travel in any direction, so the size ladder matters: fewer, better-chosen sizes cut freight costs more than cheaper board does.</p>`,
+    points: [
+      'Snack, popcorn, chocolate and biscuit cartons for retail.',
+      'Small electronics and component boxes for industrial suppliers.',
+      'Box ladders trimmed to the sizes that actually ship.',
+    ],
+  },
+  Southwest: {
+    lede: 'Heat that tests adhesives, long in-state freight and high-volume food service.',
+    body: `<p>Sustained heat affects glue and print before it affects board. A delivery van in a Phoenix or San Antonio summer can run far hotter than the air outside, so closures and inks are chosen with that in mind.</p>
+<p>Distances inside Texas and Arizona are long, and food service runs at real volume. Catering, takeout and event packaging are ordered in large quantities around fixed dates such as festivals, sports seasons and holidays.</p>`,
+    points: [
+      'Heat-tolerant closures and inks for summer delivery.',
+      'Takeout, lunch and event boxes ordered around fixed dates.',
+      'Corporate gift and welcome kit boxes for head offices.',
+    ],
+  },
+  West: {
+    lede: 'Beauty, tech and food brands, and some of the longest journeys we ship.',
+    body: `<p>West Coast brands buy packaging as part of the product. Beauty, wellness and hardware startups want small boxes that photograph well, protect a device and carry a recycling claim that holds up.</p>
+<p>Distance matters too. A box made to order travels a long way to reach Seattle or San Diego, and freight into mountain towns adds handling. A tight fit and a fitted insert do more for these journeys than a heavier outer.</p>`,
+    points: [
+      'Serum, skincare and supplement boxes for wellness brands.',
+      'Device boxes with fitted inserts for hardware launches.',
+      'Coffee, tea and specialty food cartons for retail and subscription.',
+    ],
+  },
 };
 
-const card = (location: LocationPage) => `<li class="scb-card"><span class="scb-card-meta">${location.kind === 'state' ? 'State' : `City · ${esc(location.stateName || '')}`}</span><h3><a href="/locations/${esc(location.slug)}/">${esc(location.name)}</a></h3><p>${esc(location.summary)}</p></li>`;
+const industriesOf = (location: LocationPage) => [...new Set(location.products.map((item) => item.industry))];
+
+// Every industry the location pages recommend for, ranked by how many places list it.
+const industryCounts = new Map<string, number>();
+for (const location of LOCATIONS) for (const industry of industriesOf(location)) industryCounts.set(industry, (industryCounts.get(industry) ?? 0) + 1);
+const topIndustries = [...industryCounts.entries()].sort((a, b) => b[1] - a[1]);
+
+// Each card shows the first of its place's picks whose photo is not already on the page,
+// so no two cards (or the hero) repeat an image.
+const usedPhotos = new Set<string>();
+const uniquePhotoFor = (location: LocationPage) => {
+  for (const item of location.products) {
+    const photo = photoFor(item.path);
+    if (photo && !usedPhotos.has(photo.image)) { usedPhotos.add(photo.image); return photo; }
+  }
+  return location.products[0] ? photoFor(location.products[0].path) : undefined;
+};
+
+const locationCard = (location: LocationPage, index: number) => {
+  const photo = uniquePhotoFor(location);
+  const industries = industriesOf(location);
+  const meta = location.kind === 'state' ? 'State' : `City · ${location.stateName ?? ''}`;
+  return `<li class="scb-thumbcard scb-loc-card" data-filter="${esc(industries.join('|'))}">
+    ${photo ? `<a href="/locations/${esc(location.slug)}/" tabindex="-1" aria-hidden="true"><img src="${esc(photo.image)}" alt="${esc(`${photo.title}, a box we recommend for ${location.name}`)}" width="300" height="300" loading="${index < 4 ? 'eager' : 'lazy'}" decoding="async" /></a>` : ''}
+    <div class="scb-thumbcard-body">
+      <span class="scb-card-meta">${esc(meta)}</span>
+      <h3><a href="/locations/${esc(location.slug)}/">Cardboard boxes in ${esc(location.name)}</a></h3>
+      <p>${esc(location.summary)}</p>
+      <ul class="scb-loc-card-tags">${industries.slice(0, 3).map((industry) => `<li>${esc(industry)}</li>`).join('')}</ul>
+    </div>
+  </li>`;
+};
 
 const byRegion = REGIONS.map((region) => ({
   region,
   states: STATES.filter((location) => location.region === region),
   cities: CITIES.filter((location) => location.region === region),
 })).filter((group) => group.states.length || group.cities.length);
+
+// Hero: one photo from each region's first location, so the page opens on real boxes.
+const heroPhotos = byRegion.slice(0, 3).flatMap((group) => {
+  const first = [...group.states, ...group.cities][0];
+  const photo = first ? uniquePhotoFor(first) : undefined;
+  return photo ? [{ path: `/locations/${first.slug}/`, ...photo }] : [];
+});
+// The hero borrowed those places' first photos, so their cards take the next pick.
+
+const regionSections = byRegion.map((group, index) => {
+  const copy = REGION_COPY[group.region];
+  let cardIndex = 0;
+  return `<section class="scb-section${index % 2 === 1 ? ' scb-tinted' : ''}" id="${esc(group.region.toLowerCase())}" data-ind-group>
+    <h2>${esc(group.region)}</h2>
+    <p class="scb-lede">${esc(copy?.lede ?? '')}</p>
+    ${copy?.body ?? ''}
+    ${copy ? `<ul>${copy.points.map((point) => `<li>${esc(point)}</li>`).join('')}</ul>` : ''}
+    <ul class="scb-cards scb-ind-grid">${[...group.states, ...group.cities].map((location) => locationCard(location, cardIndex++)).join('')}</ul>
+  </section>`;
+}).join('');
+
+const regionTable = specTable(
+  'What each region tends to ask for',
+  ['Region', 'Main packaging concern', 'Industries we pack for most', 'Small boxes ordered'],
+  byRegion.map((group) => {
+    const places = [...group.states, ...group.cities];
+    const counts = new Map<string, number>();
+    for (const place of places) for (const industry of industriesOf(place)) counts.set(industry, (counts.get(industry) ?? 0) + 1);
+    const top = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([industry]) => industry);
+    return [
+      `<strong>${esc(group.region)}</strong>`,
+      esc(REGION_COPY[group.region]?.lede ?? ''),
+      esc(top.join(', ')),
+      esc(REGION_COPY[group.region]?.points[0] ?? ''),
+    ];
+  }),
+);
+
+const guidePaths = ['cardboard-box-sizes-guide', 'how-to-choose-a-shipping-box', 'ecommerce-packaging-guide', 'custom-box-printing-methods'];
+const guideCards = guidePaths.flatMap((slug) => {
+  const guide = resourceBySlug.get(slug);
+  if (!guide) return [];
+  const product = guide.shop.find((item) => item.path.startsWith('/product/'));
+  const photo = product ? photoFor(product.path) : undefined;
+  return [{ path: `/resources/${slug}/`, title: guide.h1, blurb: guide.summary, meta: 'Packaging guide', image: photo?.image, alt: photo?.alt }];
+});
+
+const faqs = [
+  { q: 'Do you ship to every state?', a: 'Yes. Every order ships to any address in the United States, and shipping is included in the price. The quote gives the delivery date for your address.' },
+  { q: 'Do you have warehouses or offices in these locations?', a: 'No. We have no regional warehouses, offices, showrooms or pickup points, and no local phone numbers. Every box is made to order and shipped to you.' },
+  { q: 'How long does an order take?', a: 'Production takes 7 to 10 business days after you approve the artwork. Transit time depends on the distance, and the quote states it before you order.' },
+  { q: 'What is the minimum order?', a: '100 boxes. Prices start at $0.20 a box and fall as the quantity rises. Size, board and printing set the final price.' },
+  { q: 'Can you deliver to a fulfillment center or 3PL?', a: 'Yes. Give us the receiving address and any dock or labeling rules when you ask for a quote, and the delivery is booked to meet them.' },
+  { q: 'Which boxes do most businesses order?', a: 'Small boxes: single shipping boxes, round boxes, shoe boxes, bottle boxes, bakery boxes and product cartons for cosmetics, food and electronics. They sell in the largest quantities.' },
+];
 
 const contentHtml = `<div class="site-content">
   <div class="scb-intro">
@@ -31,35 +169,67 @@ const contentHtml = `<div class="site-content">
         ${breadcrumbHtml(crumbs)}
         <span class="scb-eyebrow">Where we ship</span>
         <h1>Cardboard Boxes Across the United States</h1>
-        <p>We produce to order and ship anywhere in the country, with delivery included. These pages cover what customers in each market actually ask us for — the industries, the constraints and the specifications that keep coming up in that part of the country.</p>
+        <p>We make every box to order and ship it anywhere in the country, with delivery included. These pages cover 20 states and 20 cities. Each one explains the industries, the conditions and the box choices that come up most in that place.</p>
         <p><strong>What these pages are not:</strong> we have no regional warehouses, offices, showrooms or collection points, and no local phone numbers. Everything is made to order and shipped to you.</p>
+        <ul class="scb-intro-facts">
+          <li><strong>40</strong>Location guides</li>
+          <li><strong>Free</strong>US-wide shipping</li>
+          <li><strong>7–10 days</strong>Production</li>
+          <li><strong>$0.20</strong>From, per box</li>
+          <li><strong>100</strong>Box minimum</li>
+        </ul>
       </div>
-      <div>
-        <div class="scb-quote">
-          <h2>Shipping anywhere in the US</h2>
-          <p class="scb-quote-note">Delivery is included in the price, wherever you are. Production runs 8–10 business days from artwork approval.</p>
-          <p><a class="scb-btn scb-btn-solid" href="/contact-us/" style="width:100%">Get a delivered price</a></p>
-        </div>
-      </div>
+      <div>${heroPhotos.length === 3 ? `<div class="scb-hero-mosaic">${heroPhotos.map((photo, index) => `<a href="${esc(photo.path)}" tabindex="-1" aria-hidden="true"><img src="${esc(photo.image)}" alt="${esc(photo.alt)}" width="300" height="300" loading="eager" decoding="async"${index === 0 ? ' fetchpriority="high"' : ''} /></a>`).join('')}</div>` : ''}</div>
     </div>
   </div>
-  ${byRegion.map((group, index) => `<section class="scb-section${index % 2 === 1 ? ' scb-tinted' : ''}">
-    <h2>${esc(group.region)}</h2>
-    <p class="scb-lede">${esc(REGION_NOTE[group.region] || '')}</p>
-    ${group.states.length ? `<h3>States</h3><ul class="scb-cards">${group.states.map(card).join('')}</ul>` : ''}
-    ${group.cities.length ? `<h3>Cities</h3><ul class="scb-cards">${group.cities.map(card).join('')}</ul>` : ''}
-  </section>`).join('')}
+
   <section class="scb-section">
-    <h2>The same answers, wherever you are</h2>
-    <p>Most packaging questions are not regional at all. If you would rather go straight to the specification, these are the guides customers reach for most.</p>
-    ${linkRow([
-      { path: '/resources/cardboard-box-sizes-guide/', label: 'Cardboard box sizes' },
-      { path: '/resources/how-to-choose-a-shipping-box/', label: 'Choosing a shipping box' },
-      { path: '/resources/corrugated-box-strength-guide/', label: 'Board strength explained' },
-      { path: '/resources/', label: 'All packaging guides' },
-      { path: '/design-your-box/', label: 'Design your box' },
-    ])}
+    <h2>Find your location</h2>
+    <p class="scb-lede">Pick an industry to see the places where it matters most, or jump to a region.</p>
+    <div class="scb-ind" data-ind-filter data-ind-target=".scb-locations-hub .scb-ind-grid">
+      <span class="scb-ind-label" id="scb-hub-ind-label">Top industries across the US</span>
+      <div class="scb-ind-chips" role="group" aria-labelledby="scb-hub-ind-label">
+        <button type="button" class="scb-ind-chip" data-industry="" aria-pressed="true">All</button>
+        ${topIndustries.map(([industry, count]) => `<button type="button" class="scb-ind-chip" data-industry="${esc(industry)}" aria-pressed="false">${esc(industry)} <span class="scb-ind-count">${count}</span></button>`).join('')}
+      </div>
+    </div>
+    <ul class="scb-loc-jump">${byRegion.map((group) => `<li><a href="#${esc(group.region.toLowerCase())}">${esc(group.region)} <span>${group.states.length + group.cities.length} places</span></a></li>`).join('')}</ul>
   </section>
+
+  ${regionSections}
+
+  <section class="scb-section">
+    <h2>How the regions compare</h2>
+    <p>The same box behaves differently in a humid Gulf summer, an unheated New England dock and a Phoenix delivery van. This table sums up what each region's pages cover, and which industries appear most often in their recommendations.</p>
+    ${regionTable}
+  </section>
+
+  <section class="scb-section scb-tinted">
+    <h2>How an order reaches you</h2>
+    <p>Wherever you are, the order follows the same five steps. Nothing ships from a local branch, so production time is the same in every state; only the transit leg varies with distance.</p>
+    <ol>
+      <li><strong>Send the brief.</strong> The box style, the inside size, the quantity and the delivery address.</li>
+      <li><strong>Get a quote.</strong> Usually within one business day, with board options, the price and the delivery date.</li>
+      <li><strong>Approve the proof.</strong> Free design help is included, and nothing is made until you approve it.</li>
+      <li><strong>Production.</strong> 7 to 10 business days from approval.</li>
+      <li><strong>Delivery.</strong> Shipped to your door, your store or your fulfillment center, with shipping included.</li>
+    </ol>
+    <p>If you are still choosing the box itself, <a href="/design-your-box/">the step-by-step box designer</a> builds a brief we can price.</p>
+  </section>
+
+  <section class="scb-section">
+    <h2>Our most popular small boxes</h2>
+    <p class="scb-lede">These are the small boxes customers order most, in every region. Each is made to order in your size, from $0.20 a box.</p>
+    ${productCards(topSmallBoxCards(), 4)}
+  </section>
+
+  <section class="scb-section scb-tinted">
+    <h2>Guides that apply everywhere</h2>
+    <p>Most packaging questions are not regional at all. These guides cover the decisions that come up in every market, from sizing to print.</p>
+    ${productCards(guideCards, 4)}
+  </section>
+
+  ${faqHtml(faqs, 'Shipping across the US')}
   ${cta('Get a delivered price', 'Tell us the box, the quantity and where it is going. Delivery is included anywhere in the United States, and the quote says so.', [{ path: '/contact-us/', label: 'Request a quote' }, { path: '/products/', label: 'Browse every box', kind: 'ghost' }])}
 </div>`;
 
@@ -67,10 +237,11 @@ const snapshot = toSnapshot({
   path: '/locations/',
   title: 'Where We Ship | Cardboard Boxes Across the United States',
   description: 'Custom cardboard boxes shipped free across the US. Market notes for 20 states and 20 cities — the industries, constraints and specifications that come up in each.',
-  contentHtml,
-  bodyClass: 'scb-locations-hub',
+  contentHtml: upgradeImages(contentHtml),
+  bodyClass: 'scb-locations-hub scb-location',
   jsonLd: [
     breadcrumbJsonLd(crumbs),
+    faqJsonLd(faqs, '/locations/'),
     JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',

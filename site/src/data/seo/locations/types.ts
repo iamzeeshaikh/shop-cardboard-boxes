@@ -22,7 +22,7 @@ export interface LocationSection {
  */
 export const INDUSTRIES = [
   'Bakery & desserts', 'Snacks & confectionery', 'Restaurants & takeout', 'Specialty food',
-  'Wine, beer & spirits', 'Coffee & tea', 'Beauty & cosmetics', 'Health & wellness',
+  'Coffee & tea', 'Beauty & cosmetics', 'Health & wellness',
   'Jewelry & accessories', 'Electronics & tech', 'Apparel & footwear', 'Gifts & souvenirs',
   'Events & weddings', 'Candles & home fragrance', 'Subscriptions & ecommerce',
   'Corporate & promotional', 'Music & entertainment', 'Retail stores',
