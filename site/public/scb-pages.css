@@ -618,3 +618,15 @@ input:focus-visible, select:focus-visible, textarea:focus-visible,
   html { scroll-behavior: auto; }
   .scb-subnav { transition: none; }
 }
+
+/* Location pages: product photos in the hero, and image cards throughout. */
+.scb-hero-mosaic { display: grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; aspect-ratio: 4 / 3; }
+.scb-hero-mosaic a { display: block; overflow: hidden; border-radius: var(--scb-radius); background: #fff; box-shadow: 0 10px 28px rgba(0,0,0,.28); }
+.scb-hero-mosaic a:first-child { grid-row: 1 / span 2; }
+.scb-hero-mosaic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.scb-hero-mosaic a:hover img { transform: scale(1.04); }
+.scb-location .scb-thumbcard { transition: box-shadow .2s ease, transform .2s ease; }
+.scb-location .scb-thumbcard:hover { box-shadow: 0 12px 30px rgba(38,37,35,.12); transform: translateY(-2px); }
+.scb-location .scb-thumbcard img { aspect-ratio: 4 / 3; }
+.scb-location .scb-thumbcard p { line-height: 1.55; color: var(--scb-body); }
+@media (max-width: 860px) { .scb-hero-mosaic { aspect-ratio: 16 / 10; margin-top: 8px; } }

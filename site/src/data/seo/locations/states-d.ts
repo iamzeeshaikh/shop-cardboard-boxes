@@ -7,8 +7,9 @@ export const tennessee: LocationPage = {
   description: 'Cardboard packaging for Tennessee businesses — boxes built for air freight dimension limits, merchandise and apparel mailers, and healthcare distribution.',
   h1: 'Cardboard Boxes for Tennessee',
   eyebrow: 'Southeast',
-  summary: 'Boxes sized for air freight rate bands, merchandise mailers, and healthcare distribution packaging.',
-  lede: `<p>Tennessee's packaging conversations are unusually often about dimensions rather than strength, because so much of what leaves the state goes by air. Air freight punishes volume harder than any other mode, and a box that is an inch too big in one direction costs money on every single parcel.</p>`,
+  summary: 'Boxes sized for air freight rate bands, whiskey gift cartons, music merchandise and heavy parts from Tennessee plants.',
+  lede: `<p>Tennessee stretches more than four hundred miles from the Mississippi River to the Appalachians, and state law splits it into three grand divisions. Its packaging problems split the same way. West Tennessee ships through one of the busiest air cargo hubs in the world, Middle Tennessee builds cars and presses records, and East Tennessee sells to millions of mountain visitors every year.</p>
+<p>This page is organized around those divisions and the industries inside them. A whiskey gift carton, a vinyl mailer and a bracket carton for an assembly line share almost nothing except the corrugated they are made from.</p>`,
   layout: 'form-in-hero',
   facts: [
     { label: 'Minimum', value: '100 boxes' },
@@ -17,40 +18,79 @@ export const tennessee: LocationPage = {
   ],
   sections: [
     {
-      h2: 'Sizing boxes to air freight bands',
-      html: `<p>Air carriers bill on dimensional weight with a less forgiving divisor than ground services. A light product in a generous box is billed as though it were heavy, and the penalty recurs on every shipment.</p>
-<p>The fix is unglamorous: measure a week of real orders, sort by largest single dimension, and build three or four box sizes that each cover about a quarter of them. Then check each box against your carrier's band table using <em>external</em> dimensions — internal size plus roughly twice the board thickness, plus any tape overlap.</p>
-${specTable('What an inch costs', ['Box', 'Volume', 'Billable at a 139 divisor'], [
-  ['12 × 10 × 8 in', '960 in³', '≈ 6.9 lb'],
-  ['11 × 9 × 7 in', '693 in³', '≈ 5.0 lb'],
-  ['10 × 8 × 6 in', '480 in³', '≈ 3.5 lb'],
+      h2: 'Three grand divisions, three different briefs',
+      html: `<p>Before choosing a board or a print method, it helps to know which Tennessee a shipment belongs to. The same grade can be more than one division needs and too light for another.</p>
+${specTable('Tennessee packaging by grand division', ['Division', 'Typical shippers', 'What the box has to survive'], [
+  ['<strong>West</strong>', 'Air express shippers, river and rail distributors, food processors', 'Dimensional weight billing and fast hub sortation'],
+  ['<strong>Middle</strong>', 'Distilleries, vehicle and parts suppliers, record labels', 'Retail display, line-side handling and release-day spikes'],
+  ['<strong>East</strong>', 'Souvenir retailers, craft makers, appliance and HVAC plants', 'Summer mountain humidity and tall, top-loaded stacks'],
 ])}
-<p>There is no premium for a non-standard size, because every box is cut to a dieline built for your measurements rather than pulled from a stock range. <a href="/product/custom-size-cardboard-boxes/">Custom size boxes</a> are priced on board area and run length, not on how unusual the dimensions are.</p>
-<p>Choosing the size in the first place is the harder part, and <a href="/resources/how-to-choose-a-shipping-box/">the shipping box guide</a> works through it from the product outward.</p>`,
+<p>Most businesses sit squarely in one row. The ones that straddle two, such as a distillery mailing gift sets by air, should specify for the harsher row and accept a slightly heavier box.</p>`,
     },
     {
-      h2: 'Merchandise and apparel',
-      html: `<p>Music and event merchandise ships in bursts, which makes ordering rhythm as important as specification. A tour or a release is a fixed quantity on a fixed date, so a single run with a firm delivery date beats an open account.</p>
-<p>For the boxes themselves, printed <a href="/product/cardboard-mailing-boxes/">mailers with a printed inner face</a> do more brand work than printed shippers, because the customer sees the mailer and photographs it.</p>
-<p>Where several designs are needed at once, reprinting the structure for every variant is the expensive way to do it. A plain box with <a href="/product/cardboard-sleeve-packaging/">printed sleeves over a stock tray</a> changes the artwork without changing the tooling.</p>`,
+      h2: 'West Tennessee and the Memphis air hub',
+      html: `<p>Memphis is home to the FedEx global hub, so a large share of parcels leaving the state fly overnight. Air freight is billed on dimensional weight with a stricter divisor than ground service. Empty space inside a box is charged as if it were product.</p>
+<p>The cheapest fix is nearly always a tighter box rather than a lighter board. We suggest working in this order:</p>
+<ol>
+  <li><strong>Pull real order data.</strong> Take two or three weeks of shipments and note the three dimensions of what went into each box.</li>
+  <li><strong>Sort by the longest side.</strong> The longest side decides which box a product needs, so group orders by it first.</li>
+  <li><strong>Draw three or four cut lines.</strong> Each resulting size should cover a similar share of orders with little void.</li>
+  <li><strong>Convert to outside dimensions.</strong> Add the board thickness on each side before comparing a box with the carrier's rate table.</li>
+  <li><strong>Drop-test samples.</strong> Hub sortation is fast and rough, so a few corner drops from waist height reveal weak joints before you order in volume.</li>
+</ol>
+<p>Every size is cut to its own dieline, so an odd dimension carries no surcharge. <a href="/product/custom-size-cardboard-boxes/">Custom size cardboard boxes for air shippers</a> are priced on board area and quantity alone.</p>`,
     },
     {
-      h2: 'Healthcare distribution',
-      html: `<p>Nashville's healthcare sector needs cartons that carry regulated information legibly and identically across batches. That points at offset printing and a consistent white board rather than digital and kraft. See <a href="/product/cardboard-medical-device-packaging/">medical device packaging</a>.</p>`,
+      h2: 'Whiskey cartons that sell and survive',
+      html: `<p>Tennessee whiskey is a style defined in state law, and the distilleries around Lynchburg and across Middle Tennessee draw visitors who buy bottles to carry home or give away. That gives the packaging two jobs at once: a retail display piece and a guard for glass.</p>
+<p>A good whiskey gift box settles a few decisions early:</p>
+<ul>
+  <li><strong>Folding carton or rigid.</strong> SBS paperboard with a foil or spot finish suits a standard release. Rigid board with a magnetic or lift-off lid suits a limited edition.</li>
+  <li><strong>Shoulder and base support.</strong> A die-cut insert that grips the bottle stops the rattle that chips labels and cracks glass.</li>
+  <li><strong>Room for a pair.</strong> Distillery shops sell plenty of two-bottle and bottle-and-glass sets, so plan a second cavity from the start.</li>
+  <li><strong>A shipper around it.</strong> A gift box is not a mailer. Direct shipments still need a corrugated outer with cell dividers.</li>
+</ul>
+<p>Rules on shipping spirits to consumers vary by state and by carrier, so confirm them before designing a mail-order range. On the retail side, <a href="/product/cardboard-liquor-gift-boxes/">liquor gift boxes with fitted inserts</a> cover single bottles and paired sets.</p>`,
+    },
+    {
+      h2: 'Records, tours and release dates',
+      html: `<p>Music is an industry across Tennessee, from the studios of Middle Tennessee to the blues and soul heritage of Memphis. For packaging, the important point is that music merchandise sells in spikes. A record release, a festival weekend or a tour leg is a fixed quantity on a fixed date.</p>
+<p>That rhythm favors one planned run with a confirmed delivery date over an open reorder account. Production takes 7–10 business days after artwork approval, so count back from the day the merch table opens, not the day the artwork is finished.</p>
+<p>Vinyl needs a rigid mailer with corner protection, because record corners dent at the slightest drop. CDs and cassettes fit small printed boxes that double as collectibles. Gig posters ship rolled in tubes, never folded. When one release has several variants, keep a single box structure and change only a printed sleeve, which saves tooling on every variant.</p>
+<p>For compact media sold at shows and online, <a href="/product/cardboard-cd-dvd-packaging-boxes/">printed CD and DVD packaging boxes</a> run economically at merch-table quantities.</p>`,
+    },
+    {
+      h2: 'Parts and appliances from Tennessee plants',
+      html: `<p>Vehicle assembly plants around Smyrna, Spring Hill and Chattanooga draw a large supplier base into the state, and appliance and HVAC makers add more heavy freight. These shippers care about three things. The box must fit the rack or pallet pattern, survive forklift handling, and arrive on the day the line needs it.</p>
+<p>Heavy parts usually call for double or triple wall board, somewhere between 44 and 90 ECT, with inserts that hold each part by its strongest points. A bracket or flange that sticks out is where punctures begin, so protect those edges directly instead of raising the grade across the whole box.</p>
+<p>Appliances and compressors are top-loaded in warehouses, so corner posts and a full-overlap bottom add strength where it counts. The <a href="/resources/boxes-for-heavy-products/">guide to boxes for heavy products</a> sets out the grade calculations.</p>`,
+    },
+    {
+      h2: 'Souvenirs and gifts around the Smokies',
+      html: `<p>Gatlinburg, Pigeon Forge and the towns around Great Smoky Mountains National Park live on visitors. Their shops sell small gifts in steady volume: candles, fudge, jams, carved pieces and keepsakes. These retailers reorder small quantities often, so the 100-box minimum matters more to them than the price at 5,000.</p>
+<p>Two local conditions shape the order. Summers in the mountains are humid, and uncoated paperboard on an open shelf can soften and warp, so an aqueous coating earns its small cost. Visitor traffic also peaks twice, in summer and again for fall foliage, so stock should land before each surge rather than during it.</p>
+<p>Digital print keeps short runs of several designs affordable below about 500 units. <a href="/product/cardboard-keychain-boxes/">Small printed keychain and keepsake boxes</a> are a typical first order for a gift shop.</p>`,
     },
   ],
   faqHeading: 'Tennessee packaging questions',
   faqs: [
-    { q: 'How do I size a box to an air freight rate band?', a: 'Work from external dimensions — internal size plus roughly twice the board thickness on each axis, plus tape overlap. Get the band table from your carrier and we will build the dieline to sit inside it.' },
+    { q: 'How do I size a box to an air freight rate band?', a: 'Work from external dimensions: internal size plus roughly twice the board thickness on each axis, plus tape overlap. Send your carrier\'s rate table and we will build the dieline to sit inside it.' },
     { q: 'Does a custom size cost more than a standard one?', a: 'No. Every box is cut to a dieline made for your order, so the dimensions themselves carry no premium. Board grade, printing and quantity set the price.' },
-    { q: 'Can you meet a fixed release or tour date?', a: 'Production runs 8–10 business days from artwork approval. Tell us the date at quote stage and we will confirm it before you commit rather than after.' },
+    { q: 'Can you meet a fixed release or tour date?', a: 'Production runs 7–10 business days from artwork approval, and shipping is free anywhere in the US. Tell us the date at quote stage and we will confirm it before you commit rather than after.' },
     { q: 'Printed mailer or printed shipper for merchandise?', a: 'Mailer, in almost every case. It is what the customer opens and photographs. A printed outer shipper is seen briefly and recycled.' },
     { q: 'How do I run several merchandise designs cheaply?', a: 'Keep one box structure and vary a printed sleeve or a label. One dieline, one structural approval, and only the artwork changes per design.' },
-    { q: 'How much does dropping one air freight band actually save?', a: 'Enough that it usually pays for the tooling in a single shipment. Bands step at fixed dimensional thresholds, so a box a centimeter over one pays the next band\'s rate on every unit for the life of the design. Send a week of shipment dimensions and we will show where your current sizes sit against the bands.' },
-    { q: 'Can a merchandise box be reused as the mailer to the customer?', a: 'Where the print survives the trade journey, yes, and it saves a repack. The usual obstacle is that the case is scuffed by the time it reaches the merch table. A plain outer holding printed inners keeps the retail piece clean until it is sold.' },
-    { q: 'What lead time does a fixed release or tour date need?', a: 'Production is normally 8–10 business days from artwork approval, plus transit. For a date that cannot move, build a week of contingency in and send dimensions before the artwork is signed off — the dieline can be cut while the print is still being argued about.' },
-    { q: 'Does healthcare distribution need a different outer from retail?', a: 'Usually a plainer one. Where a carton carries regulated content, the outer\'s job is to protect it and to identify the contents unambiguously, not to sell. That means a legible case code and a board grade set for the warehouse stack rather than for the shelf.' },
-    { q: 'Can several merchandise designs share one dieline?', a: 'Yes, and it is the cheapest way to run a range. One structure, one tooling cost, and the artwork changes between runs. Where designs must ship simultaneously, printed sleeves over a plain box separate the variants without a second dieline.' },
+    { q: 'Can a whiskey gift box also be used to mail the bottle?', a: 'Not on its own. A gift carton is built to present the bottle, not to survive a parcel network. Put it inside a corrugated shipper with dividers or a fitted insert, and check the spirits shipping rules for the destination state and the carrier first.' },
+    { q: 'What board grade suits heavy automotive parts?', a: 'Usually double or triple wall, chosen from the part weight and how high the boxes will stack. Send the weight, the footprint and the pallet pattern and we will recommend a grade and an insert.' },
+    { q: 'How small can a souvenir shop order be?', a: 'The minimum is 100 boxes, and digital print keeps small runs of several designs affordable. Quotes usually come back within one business day, and design support is free.' },
+  ],
+  products: [
+    { path: '/product/custom-size-cardboard-boxes/', note: 'Cut to your measured order sizes, so parcels flying out through Memphis stop paying dimensional weight on empty space.' },
+    { path: '/product/cardboard-liquor-gift-boxes/', note: 'Presentation cartons with bottle-gripping inserts for Tennessee whiskey releases, distillery shop sets and holiday gifting.' },
+    { path: '/product/cardboard-cd-dvd-packaging-boxes/', note: 'Compact printed boxes for albums and box sets sold at shows, in record stores and through online release drops.' },
+    { path: '/product/cardboard-poster-shipping-tubes/', note: 'Gig posters and screen prints travel rolled and arrive without creases, which matters when the poster is the collectible.' },
+    { path: '/product/cardboard-sleeve-packaging/', note: 'One stock box with many printed sleeves is the cheap way to run several variants of the same release.' },
+    { path: '/product/cardboard-appliance-packaging-boxes/', note: 'Heavy cartons with corner support for appliance and HVAC units that sit top-loaded in warehouse stacks.' },
+    { path: '/product/cardboard-keychain-boxes/', note: 'Small printed keepsake boxes that suit Smoky Mountain gift shops ordering short runs before each visitor season.' },
   ],
   shop: [
     { path: '/product/custom-size-cardboard-boxes/', label: 'Custom size boxes' },
@@ -70,42 +110,85 @@ export const indiana: LocationPage = {
   description: 'Cardboard packaging for Indiana businesses — pharmaceutical distribution cartons, recreational vehicle component boxes and oversized parts packaging.',
   h1: 'Cardboard Boxes for Indiana',
   eyebrow: 'Midwest',
-  summary: 'Pharmaceutical distribution cartons, oversized vehicle component boxes, and packaging built around awkward shapes.',
-  lede: `<p>Indiana's two largest packaging demands could hardly be less alike. Pharmaceutical distribution wants small, precise, repeatable cartons. Recreational vehicle manufacturing wants very large boxes for components that are neither square nor light.</p>`,
+  summary: 'RV component boxes, orthopedic device cartons, dense parts packaging and seasonal farm and snack boxes.',
+  lede: `<p>Indiana makes more of the country's physical goods than its size suggests. Elkhart County builds a large share of the nation's recreational vehicles, Warsaw is known worldwide for orthopedic implants, and the steel mills along Lake Michigan feed manufacturers across the Midwest. Each of those industries sends out boxes with a different weakness to guard against.</p>
+<p>This page covers the state's heavy and technical shippers. Pharmaceutical distribution in the capital is covered on the <a href="/locations/indianapolis/">Indianapolis packaging page</a>.</p>`,
   layout: 'form-after-first-section',
   sections: [
     {
-      h2: 'Pharmaceutical distribution cartons',
-      html: `<p>A distribution carton for regulated products has to do three things consistently: hold the regulated text at the specified size, present a barcode that scans first time, and reproduce identically from batch to batch.</p>
-<p>Consistency is what rules out digital printing for most of this work — a mixed spot ink on an offset press reproduces exactly, while a digital simulation drifts slightly between runs. A coated white board holds small type better than kraft does.</p>
-<p>Regulated cartons are the clearest case, and <a href="/product/cardboard-pill-packaging-boxes/">pill packaging boxes</a> are produced against a signed-off dieline so that every reorder matches.</p>
-<p>Which board suits which press is a question the <a href="/resources/cardboard-packaging-materials/">materials guide</a> answers in more detail than a specification sheet will.</p>`,
-    },
-    {
-      h2: 'Oversized and awkward components',
-      html: `<p>Recreational vehicle and trailer components are the difficult class: long, irregular, and often with protruding fittings that will find any weak point in a box.</p>
-<p>Three responses, applied together:</p>
+      h2: 'RV components out of Elkhart County',
+      html: `<p>Recreational vehicle and trailer plants buy parts from a dense web of suppliers across northern Indiana: windows, doors, awnings, furniture, fixtures and trim. These parts are long, irregular and often carry fittings that stick out.</p>
+<p>Three rules, applied together, keep them intact:</p>
 <ul>
-  <li><strong>Build to the bounding box, then cut it back.</strong> Start from the largest dimension in each axis, then use an insert to take up the space the shape leaves empty.</li>
-  <li><strong>Protect the protrusions specifically.</strong> A bracket or fitting sticking out is where the puncture happens, not the flat faces.</li>
+  <li><strong>Build to the bounding box, then fill it.</strong> Start from the largest dimension on each axis, then use an insert to take up the space the shape leaves empty.</li>
+  <li><strong>Protect the protrusions.</strong> A bracket or fitting sticking out is where the puncture happens, not the flat faces.</li>
   <li><strong>Reinforce along the long axis.</strong> A long box loses stacking strength far faster than a cube of the same board, so panel support matters as much as grade.</li>
 </ul>
-<p>The range runs from bulky and light to small and dense, and the two need opposite specifications. <a href="/product/large-cardboard-boxes/">Large cardboard boxes</a> hold their shape across a long span where the contents weigh little.</p>
-<p>Dense components invert that, concentrating weight into a small footprint. <a href="/product/cardboard-industrial-parts-packaging/">Industrial parts packaging</a> is built for the load rather than the volume.</p>`,
+<p>RV output follows dealer demand, so supplier volumes swing from season to season. Keeping approved dielines on file lets a supplier reorder quickly when the plant schedule jumps. For light, bulky parts such as cushions and trim, <a href="/product/large-cardboard-boxes/">large cardboard boxes with rigid panels</a> hold their shape across a long span.</p>`,
+    },
+    {
+      h2: 'Orthopedic devices from Warsaw',
+      html: `<p>Warsaw and the surrounding county host several of the largest orthopedic device companies, along with the machine shops and finishing suppliers that serve them. Implants, instruments and trial sets are small, valuable and tightly regulated.</p>
+<p>The sterile barrier is the device maker's own validated system. The carton around it has different jobs, roughly in this order of importance:</p>
+<ol>
+  <li><strong>Carry the label legibly.</strong> Lot codes, UDI barcodes and symbols must print sharply on every unit, which favors coated white SBS board.</li>
+  <li><strong>Protect the sterile pack.</strong> A die-cut insert stops a tray sliding about and scuffing its lid.</li>
+  <li><strong>Match every run.</strong> A validated carton should not change between orders, so the approved dieline and ink standard stay on file.</li>
+  <li><strong>Ship in sturdy cases.</strong> Instrument sets are heavy for their size, so the outer case is graded for density rather than volume.</li>
+</ol>
+<p>Offset printing reproduces a mixed spot ink identically from batch to batch, which is why it suits regulated cartons above about 500 units. <a href="/product/cardboard-medical-device-packaging/">Medical device packaging with fitted inserts</a> is built around this workflow.</p>`,
+    },
+    {
+      h2: 'Steel, engines and dense parts',
+      html: `<p>The mills of Northwest Indiana and the engine and drivetrain makers further south produce the opposite of RV parts: small, dense items that pack a lot of weight into a tiny footprint. A box of castings or bearings can outweigh a far larger carton of trim.</p>
+<p>Dense loads break boxes at the bottom seam and the corners, not across the panels. The fixes are a heavier flute, a full-overlap bottom flap and a partition that stops the load shifting. Where weight bears on a single point, no board grade will fix it, but an insert that spreads the load into the corners will.</p>
+${specTable('Matching board to Indiana parts', ['Part type', 'Typical board', 'Main risk'], [
+  ['<strong>Castings and forgings</strong>', 'Triple wall, 70–90 ECT', 'Bottom blowout under point loads'],
+  ['<strong>Bearings and fasteners</strong>', 'Double wall, 48–61 ECT', 'Seam failure from dense, shifting weight'],
+  ['<strong>Machined engine parts</strong>', 'Double wall with a VCI liner', 'Surface scuffing and corrosion'],
+  ['<strong>RV trim and fixtures</strong>', 'Single or double wall, long format', 'Panel buckling along the length'],
+])}
+<p>For the heaviest small items, <a href="/product/cardboard-industrial-parts-packaging/">industrial parts packaging for dense loads</a> is sized to weight first and volume second.</p>`,
+    },
+    {
+      h2: 'Popcorn, seed and the farm year',
+      html: `<p>Indiana is one of the leading popcorn-growing states, and corn and soybeans cover much of the remaining farmland. That supports snack brands, seed companies and farm suppliers who all need packaging at very different scales.</p>
+<p>Popcorn brands sell through grocery, gift and school fundraising channels, where a printed carton has to look appealing and keep kernels dry. Seed and input suppliers ship heavier, plainer cases that ride in barns and pickup beds. Both buy seasonally, so ordering a year's quantity and scheduling deliveries around planting and harvest keeps boxes out of damp storage.</p>
+<p>The two groups want different things from the printer. A snack carton is often digital for the first year, while the brand tests flavors in runs of a few hundred. A seed case prints one or two flat inks by flexo and runs in the thousands once the product line settles.</p>
+<p>For snack makers, <a href="/product/cardboard-popcorn-packaging-boxes/">printed popcorn packaging boxes</a> work for both grocery shelves and gift orders.</p>`,
+    },
+    {
+      h2: 'Limestone, furniture and bulky goods',
+      html: `<p>Southern Indiana has long histories in limestone quarrying around Bedford and furniture making around Jasper. Stone samples, tiles and garden pieces are heavy and abrasive. Furniture is bulky, finished and easy to scuff.</p>
+<p>Stone needs heavy board and edge protectors, because a sharp cut edge will slice through a single wall liner in transit. Finished furniture needs the opposite: a snug box with corner blocks, so no finished face touches the board as it moves. Knock-down pieces ship best in flat, long cartons that sit on a pallet without overhang.</p>
+<p>Standard sizes rarely fit this kind of product, and every box is cut to its own dieline at no premium. <a href="/product/triple-wall-cardboard-boxes/">Triple wall cardboard boxes for stone</a> handle the heaviest slabs and samples.</p>`,
+    },
+    {
+      h2: 'Buying around a production schedule',
+      html: `<p>Most Indiana manufacturers do not want a year of boxes filling the building. The workable pattern is to agree an annual quantity for the volume price, then take deliveries on a schedule that tracks the line.</p>
+<p>A few habits keep that running smoothly. Hold one approved dieline per part family, so a reorder needs only a quantity. Give us every delivery address up front, since shipping is free anywhere in the US and the split is planned at quote stage. And allow 7–10 business days of production after any artwork or dieline change.</p>
+<p>For a new part, the fastest route is a sample. Send one, or a drawing with the weight, and we return a dieline and a quote, usually within one business day.</p>`,
     },
   ],
   faqHeading: 'Indiana packaging questions',
   faqs: [
-    { q: 'Why is offset printing preferred for pharmaceutical cartons?', a: 'Consistency. A mixed spot ink reproduces identically across runs and small regulated type stays sharp. Digital printing simulates color in CMYK, which drifts slightly between batches.' },
-    { q: 'How do you package an awkwardly shaped component?', a: 'Build the box to the bounding box — the largest dimension in each axis — then use a die-cut insert to fill the space the shape leaves and to protect any protruding fittings, which is where punctures actually happen.' },
-    { q: 'Why do long boxes fail more often than cubes?', a: 'A long panel buckles at a much lower load than a short one, so a tall or long box loses stacking strength faster than a cube of the same board. Panel support and proportion matter as much as board grade.' },
-    { q: 'Can you supply to a production line schedule?', a: 'Yes, through scheduled call-off. Commit to an annual quantity for the volume price and take delivery on a schedule that matches your line rather than your storage.' },
+    { q: 'Why is offset printing preferred for regulated device cartons?', a: 'Consistency. A mixed spot ink reproduces identically across runs and small regulated type stays sharp. Digital print builds every shade from four process inks, which can drift slightly between batches.' },
+    { q: 'How do you package an awkwardly shaped component?', a: 'Build the box to the bounding box, meaning the largest dimension in each axis, then use a die-cut insert to fill the space the shape leaves and to protect any protruding fittings, which is where punctures actually happen.' },
+    { q: 'Why do long boxes fail more often than cubes?', a: 'A long panel buckles at a much lower load than a short one, so a long box loses stacking strength faster than a cube of the same board. Panel support and proportion matter as much as board grade.' },
+    { q: 'Can you supply to a production line schedule?', a: 'Yes, through scheduled deliveries. Commit to an annual quantity for the volume price and take delivery on a schedule that matches your line rather than your storage.' },
     { q: 'Do you hold approved dielines for reorders?', a: 'Yes. Once a structure is approved it stays on file, so a repeat order needs only a quantity and any artwork change.' },
-    { q: 'Why does a long box fail more often than a cube of the same volume?', a: 'Because the span is unsupported in the middle and the load path is longer. A cube transfers weight through four corner posts over a short distance; a long carton flexes between them. Either the board grade goes up or an internal partition breaks the span into two.' },
-    { q: 'How is an awkwardly shaped component packaged without wasting board?', a: 'By building the insert to the shape and the outer to a rectangle. A carton cut to an irregular outline costs more, nests badly on a pallet and gains nothing. The insert absorbs the shape; the box stays square.' },
-    { q: 'Can you produce against a line-side delivery schedule?', a: 'Yes. The annual quantity sets the price and the deliveries follow your build schedule. Tell us the call-off pattern at quote stage, since it affects the freight rather than the unit cost.' },
-    { q: 'What changes when a pharmaceutical carton is produced a second time?', a: 'Nothing should, and that is the point. The approved dieline and color standard stay on file and the second run is produced against them rather than re-specified. Where anything must change, it is re-approved before production rather than adjusted on press.' },
     { q: 'Does a heavier component always need a heavier board?', a: 'Not always. If the weight is spread across the base, board grade is the lever. If it is concentrated on a point or an edge, the board never solves it and an insert that spreads the load into the corners does. Send the weight and the contact area rather than the weight alone.' },
+    { q: 'How do you stop stone samples cutting through a box?', a: 'Edge protectors and a heavier liner. Cut stone has sharp edges that slice single wall board in transit, so the corners get dedicated protection and the box itself is usually double or triple wall.' },
+    { q: 'Can popcorn boxes be printed in small runs for fundraisers?', a: 'Yes. The minimum is 100 boxes, and digital print keeps runs under about 500 units affordable, including several designs in one order.' },
+  ],
+  products: [
+    { path: '/product/large-cardboard-boxes/', note: 'Long-format cartons for RV cushions, trim and fixtures that are bulky but light and need stiff panels.' },
+    { path: '/product/cardboard-industrial-parts-packaging/', note: 'Sized to weight rather than volume for castings, bearings and engine parts shipped from Indiana plants.' },
+    { path: '/product/cardboard-medical-device-packaging/', note: 'Coated white cartons with fitted inserts for orthopedic implants and instrument sets that must match on every rerun.' },
+    { path: '/product/triple-wall-cardboard-boxes/', note: 'Strong enough for limestone samples, tiles and cast parts that would cut through lighter board.' },
+    { path: '/product/cardboard-popcorn-packaging-boxes/', note: 'Printed cartons for Indiana popcorn brands selling through grocery stores, gift shops and school fundraisers.' },
+    { path: '/product/cardboard-partitioned-insert-boxes/', note: 'Partitions stop dense small parts shifting, which protects both the parts and the bottom seam of the box.' },
+    { path: '/product/cardboard-home-decor-packaging/', note: 'Snug boxes with corner blocks for finished furniture and wood pieces from southern Indiana workshops.' },
   ],
   shop: [
     { path: '/product/cardboard-pill-packaging-boxes/', label: 'Pill packaging boxes' },
@@ -125,41 +208,90 @@ export const missouri: LocationPage = {
   description: 'Cardboard packaging for Missouri businesses — central distribution ordering, agricultural and grain-adjacent packaging, and boxes for multi-region shipping.',
   h1: 'Cardboard Boxes for Missouri',
   eyebrow: 'Midwest',
-  summary: 'Central distribution ordering, agricultural packaging, and a box ladder built for shipping in every direction at once.',
-  lede: `<p>Missouri's advantage in distribution is also its packaging challenge: shipments leave in every direction, to climates that ask different things of a box. A pallet heading to Phoenix and a pallet heading to Tampa are not the same specification problem, and most operations end up specifying for the harder one.</p>`,
+  summary: 'Central distribution ordering, farm and meat packaging, sauce cartons and a box ladder built for shipping in every direction.',
+  lede: `<p>Missouri sits near the population center of the United States, with Kansas City on its western edge and St. Louis on its eastern one. Both are major rail and trucking junctions, so freight leaving the state heads in every direction, into climates that ask different things of a box.</p>
+<p>Around those hubs is a broad farm economy, a barbecue and meat trade with a national following, and a visitor industry in the Ozarks. The packaging advice below follows those businesses.</p>`,
   layout: 'form-at-end',
   sections: [
     {
-      h2: 'One specification, several climates',
-      html: `<p>The temptation is to hold two box grades — a lighter one for dry destinations and a heavier one for humid ones. In practice that usually costs more than it saves: two SKUs each miss the volume break, and packers pick the wrong one.</p>
-<p>The better answer is normally a single specification set to the harder condition, with the cost difference recovered through volume. Board grade differences are small in unit terms; carrying an extra SKU is not.</p>
-<p>Where the split is genuinely large — say a substantial cold-chain line alongside a dry-goods line — two specifications are justified. <a href="/resources/corrugated-box-strength-guide/">The strength guide</a> covers how much humidity actually costs in stacking terms.</p>`,
+      h2: 'Shipping in every direction from the middle',
+      html: `<p>A Missouri distribution center can load one trailer for Phoenix and the next for Tampa. Dry heat barely affects corrugated, while Gulf humidity can noticeably weaken its stacking strength within a few days. So most operations end up specifying for the harder destination.</p>
+<p>The instinct is to hold a light grade for dry lanes and a heavy grade for humid ones. That usually costs more than it saves, because each SKU misses the volume break and packers grab the wrong one under pressure.</p>
+<p>A single specification set to the worst lane, bought in one larger run, is normally cheaper overall. Two grades only make sense when a line is genuinely different, such as frozen goods beside dry goods. The <a href="/resources/corrugated-box-strength-guide/">corrugated box strength and humidity guide</a> shows how stacking strength falls as moisture rises.</p>`,
     },
     {
-      h2: 'Agricultural and bulk packaging',
-      html: `<p>Missouri agriculture buys packaging in single large seasonal orders rather than continuously, which makes call-off scheduling worth setting up rather than an afterthought. Commit to the annual quantity for the volume price, take delivery before the season, and avoid a barn full of boxes absorbing moisture through the winter.</p>
-<p>Most of the volume moves on two structures. <a href="/product/cardboard-bulk-shipping-trays/">Bulk shipping trays</a> stack on a pallet without crushing the layer beneath them.</p>
-<p>Where the load fills the footprint rather than sitting in layers, <a href="/product/cardboard-corrugated-pallet-boxes/">corrugated pallet boxes</a> carry it as a single container.</p>
-<p>The terms that apply at this scale — where the breaks fall, and what a call-off schedule changes — are set out on the <a href="/product-category/wholesale-cardboard-boxes/">wholesale cardboard boxes page</a>.</p>`,
+      h2: 'Which lane decides the grade?',
+      html: `<p>Most Missouri shippers run along a handful of interstates. Each corridor carries its own risk, and seeing them side by side makes the choice easier.</p>
+${specTable('Common freight lanes out of Missouri', ['Lane', 'Direction and climate', 'What to allow for'], [
+  ['<strong>I-70 east</strong>', 'Toward the Ohio Valley and the humid East Coast', 'Humidity and long stacked dwell in cross-docks'],
+  ['<strong>I-44 southwest</strong>', 'Toward Oklahoma and Texas', 'Trailer heat, but mostly dry air'],
+  ['<strong>I-55 south</strong>', 'Down the Mississippi valley toward the Gulf', 'Heavy humidity; choose a wet-strength grade'],
+  ['<strong>I-29 and I-35 north</strong>', 'Toward the Plains and the upper Midwest', 'Freeze-thaw cycles and condensation at unloading'],
+])}
+<p>Where one product line ships down all four corridors, the I-55 row usually sets the grade. The extra board cost is small next to a collapsed pallet in a Gulf Coast warehouse.</p>`,
     },
     {
-      h2: 'Consolidating a box ladder',
-      html: `<p>For distribution operations the largest available saving is usually structural rather than commercial. Seven box sizes ordered in small quantities each miss every volume break; four sizes ordered together hit a materially better price and simplify the packing bench at the same time.</p>
-<p>Send us a month of shipment dimensions and we will model the ladder against your order profile rather than quoting from a standard list.</p>`,
+      h2: 'Rivers, rail and the long haul',
+      html: `<p>The Missouri and Mississippi rivers meet just north of St. Louis, and barges still carry grain and bulk cargo along both. Kansas City has one of the country's larger rail networks, with intermodal yards that move containers between trains and trucks.</p>
+<p>Boxed freight riding intermodal sees more handling than a direct truckload. Each transfer adds a lift, a bump and time in an open yard. Cartons bound for that route need tight fits so loads cannot shift, pallet patterns without overhang, and stretch wrap tied into the pallet rather than just around the boxes.</p>
+<p>A long haul also means long dwell. Board that leaves Missouri dry can sit for days in a yard on the coast, so specify it for where it will wait rather than where it was packed.</p>`,
+    },
+    {
+      h2: 'Farm seasons and bulk packaging',
+      html: `<p>Missouri agriculture is broad: soybeans, corn, beef cattle, poultry and, down in the Bootheel, rice and cotton. Farm and food businesses tend to buy packaging in large seasonal orders rather than continuously.</p>
+<p>Ordering it well follows a simple sequence:</p>
+<ol>
+  <li><strong>Set the annual quantity.</strong> Committing to a season's volume unlocks the best unit price.</li>
+  <li><strong>Schedule deliveries before each peak.</strong> Boxes should arrive shortly before harvest or shipping season, not months early.</li>
+  <li><strong>Store flat and off the floor.</strong> Barns and sheds are damp and dusty, and dust holds moisture against the board.</li>
+  <li><strong>Grade for the wet state.</strong> A box loaded in a humid shed carries its load at reduced strength, so specify for that condition rather than its dry rating.</li>
+</ol>
+<p>Most farm volume moves in two formats: stackable trays for produce and eggs, and single containers that fill a pallet. <a href="/product/cardboard-bulk-shipping-trays/">Bulk shipping trays that stack cleanly</a> carry layered loads without crushing the layer beneath.</p>`,
+    },
+    {
+      h2: 'Beef, barbecue and sauce bottles',
+      html: `<p>Kansas City's barbecue tradition and the state's cattle industry support meat processors, sauce makers and rub blenders. Their packaging splits into cold and ambient goods:</p>
+<ul>
+  <li><strong>Fresh and frozen meat</strong> needs board with a wax or poly coating, because purge and condensation soften plain corrugated fast.</li>
+  <li><strong>Sauce bottles</strong> need cell dividers or a snug insert, since glass breaks where bottles touch.</li>
+  <li><strong>Dry rubs and spice sets</strong> suit printed folding cartons, often with a window that shows the blend.</li>
+  <li><strong>Mail-order bundles</strong> that mix all three need an insulated liner for the meat and a separate compartment for glass.</li>
+</ul>
+<p>Sauce brands selling online or in gift shops often start with <a href="/product/cardboard-syrup-packaging-boxes/">upright bottle cartons for sauces</a>, which hold one or several bottles steady.</p>`,
+    },
+    {
+      h2: 'Branson and the Ozark gift trade',
+      html: `<p>Branson and the lake towns of the Ozarks draw large numbers of visitors, and their shops sell fudge, candy, candles, crafts and show merchandise. Most of these retailers need several small printed designs rather than one long run.</p>
+<p>Digital print suits them below about 500 units, and the minimum order is 100 boxes. Ozark summers are humid, so an aqueous coating keeps printed cartons crisp on open shelves. A window makes candy more tempting but lets light in, so it suits products that sell through quickly.</p>
+<p>The season runs from spring well into the holiday show calendar, so shops can split one year's order into two deliveries rather than storing everything at once.</p>
+<p>A typical first order is a <a href="/product/cardboard-candy-favor-boxes/">printed candy and fudge box</a> in two or three sizes.</p>`,
+    },
+    {
+      h2: 'Trimming the box ladder',
+      html: `<p>For distribution operations the largest saving is usually structural rather than commercial. A center carrying seven sizes, each bought in small lots, pays short-run prices on all of them. Cutting back to four sizes bought together usually lands a better price and a faster packing bench.</p>
+<p>Send a month of shipment dimensions and we will model the ladder against your real order profile. Quotes usually come back within one business day, and shipping is free to every Missouri address on the order.</p>
+<p>The ladder is also the place to fix void fill. If a size regularly ships half empty, you are paying for air on every parcel. If every size is a tight squeeze, the range probably has one size too many, and a week of real data will show which one to drop.</p>`,
     },
   ],
   faqHeading: 'Missouri distribution questions',
   faqs: [
     { q: 'Should I hold different box grades for different destinations?', a: 'Usually not. Two SKUs each miss the volume break and packers pick wrong. A single specification set to the harder condition, bought at volume, normally costs less overall.' },
     { q: 'How much does humidity at the destination actually matter?', a: 'Enough that a box specified for a dry warehouse can fail in a humid one, particularly under sustained stacking. If a meaningful share of your volume goes to the Southeast, specify for that.' },
-    { q: 'Can I order a season\'s packaging in one go?', a: 'Yes, and it is usually the cheapest route. Commit to the annual quantity for the volume price and set a call-off schedule so the boxes arrive when you need them rather than months early.' },
-    { q: 'How do I know how many box sizes to carry?', a: 'Send a month of shipment dimensions. We sort by largest single dimension and draw the cut lines so each box covers roughly a quarter of orders — that usually lands on three or four.' },
-    { q: 'Do you deliver to multiple Missouri sites?', a: 'Yes. Give us all the addresses at quote stage so the freight is priced correctly rather than adjusted afterwards.' },
-    { q: 'Is it cheaper to hold one grade or several?', a: 'One, in most operations. Multiple grades save board cost on paper and lose it back in stock-holding, picking errors and short runs of the less common grade. Where a genuinely different destination climate is involved, two grades is usually the practical maximum.' },
-    { q: 'How many box sizes is the right number to carry?', a: 'Fewer than most operations hold and more than one. The test is void fill: if a size is regularly shipped half empty you are paying dimensional weight on air, and if every size is a tight fit you are probably carrying more sizes than the range justifies. A week of shipment dimensions settles it.' },
-    { q: 'What does consolidating a box ladder actually save?', a: 'Two things at once — dimensional weight on the shipments that were oversized, and unit cost on the sizes that were being ordered in small runs. The second is often the larger of the two, and it is the one people do not count.' },
-    { q: 'Do you deliver to several Missouri sites on one order?', a: 'Yes, and it is priced at quote stage rather than adjusted afterwards. Give us the addresses and the split so the freight is costed to the actual drops rather than assumed as one.' },
-    { q: 'Does an agricultural box need a different specification from a warehouse one?', a: 'Usually a wetter one. Field and shed environments run humid and dusty, and a box that will sit loaded under those conditions needs the grade set for its weakened state rather than its dry rating. Dust is the part people forget — it holds moisture against the board.' },
+    { q: 'Can I order a season\'s packaging in one go?', a: 'Yes, and it is usually the cheapest route. Commit to the annual quantity for the volume price and set a delivery schedule so the boxes arrive when you need them rather than months early.' },
+    { q: 'How do I know how many box sizes to carry?', a: 'Send a month of shipment dimensions. We sort by largest single dimension and draw the cut lines so each box covers roughly a quarter of orders, which usually lands on three or four sizes.' },
+    { q: 'Do you deliver to multiple Missouri sites?', a: 'Yes. Give us all the addresses at quote stage so the delivery split is planned correctly rather than adjusted afterwards. Shipping is free anywhere in the US.' },
+    { q: 'What does consolidating a box ladder actually save?', a: 'Two things at once: dimensional weight on the shipments that were oversized, and unit cost on the sizes that were being ordered in small runs. The second is often the larger of the two, and it is the one people do not count.' },
+    { q: 'Does an agricultural box need a different specification from a warehouse one?', a: 'Usually a wetter one. Field and shed environments run humid and dusty, and a box that will sit loaded under those conditions needs the grade set for its weakened state rather than its dry rating.' },
+    { q: 'What coating does a meat box need?', a: 'A wax or poly coating on the inside, or a moisture-resistant liner, because purge and condensation soften plain board quickly. Tell us whether the product ships fresh or frozen, since that changes the coating.' },
+  ],
+  products: [
+    { path: '/product/cardboard-bulk-shipping-trays/', note: 'Stackable trays for Missouri produce, eggs and packaged goods that ride in pallet layers without crushing.' },
+    { path: '/product/cardboard-corrugated-pallet-boxes/', note: 'One container per pallet for seed, feed products and loose parts moving through Kansas City and St. Louis.' },
+    { path: '/product/cardboard-meat-packaging-boxes/', note: 'Coated cartons that stand up to purge and condensation for beef processors and barbecue mail-order shippers.' },
+    { path: '/product/cardboard-syrup-packaging-boxes/', note: 'Upright bottle cartons for Kansas City-style sauces, marinades and syrups sold in stores and online.' },
+    { path: '/product/cardboard-candy-favor-boxes/', note: 'Short-run printed boxes for fudge and candy shops in Branson and around the Ozark lakes.' },
+    { path: '/product/cardboard-egg-trays/', note: 'Trays for Missouri egg producers supplying grocers, farm stands and farmers markets across the state.' },
+    { path: '/product/collapsible-cardboard-boxes/', note: 'Ship and store flat, which suits farm buyers taking a whole season of boxes in scheduled deliveries.' },
   ],
   shop: [
     { path: '/product-category/wholesale-cardboard-boxes/', label: 'Wholesale and bulk' },
@@ -179,39 +311,87 @@ export const maryland: LocationPage = {
   description: 'Cardboard packaging for Maryland businesses — crab and seafood cold chain boxes, biotech shipping, and export packaging through the Port of Baltimore.',
   h1: 'Cardboard Boxes for Maryland',
   eyebrow: 'Northeast',
-  summary: 'Seafood cold chain, biotech shipping, and export packaging through a working port.',
-  lede: `<p>Maryland packs an unusual amount into a small state: a major working port, a dense biotech corridor, and a seafood industry with one of the most demanding cold chains in the country. Each has a different failure mode, and none of them is solved by a heavier box.</p>`,
+  summary: 'Seafood cold chain, biotech shipping, export crates for the port, and poultry and spice packaging.',
+  lede: `<p>Maryland packs an unusual amount into a small state: a major working port, a dense biotech corridor, and a seafood industry with one of the most demanding cold chains in the country. Each has a different failure mode, and none of them is solved by a heavier box.</p>
+<p>Add the poultry farms of the Eastern Shore, a spice trade with deep roots in Baltimore, and a large federal contracting base near Washington, and the range of boxes a Maryland business might need is wide.</p>`,
   layout: 'form-in-hero',
   sections: [
     {
-      h2: 'Seafood and the condensation problem',
-      html: `<p>Chesapeake seafood ships live or chilled, and in both cases the difficulty is water rather than temperature. Live product carries moisture with it; chilled product generates condensation every time the box crosses a temperature boundary. Untreated board absorbs both and loses strength quickly.</p>
-<p>The specification is a moisture barrier plus an insulating liner, with the coolant sized to the journey rather than to the box. Vents are a judgement call: live product needs airflow, chilled product needs the temperature held, and those pull in opposite directions.</p>
-<p>For live and freshly landed catch, <a href="/product/cardboard-seafood-packaging-boxes/">seafood packaging with drainage vents</a> takes the airflow side of that trade.</p>
-<p>For chilled product traveling further, <a href="/product/cardboard-insulated-cold-boxes/">insulated cold boxes</a> take the other side and hold the temperature instead.</p>`,
+      h2: 'Blue crabs and the condensation problem',
+      html: `<p>Chesapeake blue crabs, oysters and rockfish ship live, steamed or chilled, and in every case the difficulty is water more than temperature. Live product carries moisture with it. Chilled product gathers condensation each time the box crosses a temperature boundary. Untreated board absorbs both and loses strength fast.</p>
+<p>The right box depends on which you ship:</p>
+<ul>
+  <li><strong>Live crabs and oysters</strong> need airflow, so vented corrugated with a wax coating and damp packing rather than standing water.</li>
+  <li><strong>Steamed crabs</strong> travel best chilled and sealed, with gel packs sized to the journey.</li>
+  <li><strong>Picked crab meat and fillets</strong> need a leakproof inner container, an insulated liner and a moisture-resistant outer.</li>
+</ul>
+<p>Absorbent pads beat drainage holes in chilled boxes, because holes drain onto the shipment underneath. For live and freshly landed catch, <a href="/product/cardboard-seafood-packaging-boxes/">vented seafood packaging boxes</a> are the starting point.</p>`,
     },
     {
-      h2: 'Biotech and laboratory shipping',
-      html: `<p>The corridor between Baltimore and Washington generates steady demand for temperature-controlled and shock-protected shipping. The recurring requirement is repeatability: the same box, the same insert, the same performance, every time.</p>
-<p>We hold approved dielines on file so a reorder is identical to the one that was validated. For shock-sensitive instruments, the two-box arrangement — inner box suspended inside an outer with a cushioning gap — is the reliable structure, and it is one of the few cases where foam earns its cost.</p>`,
+      h2: 'Keeping the cold chain intact in summer',
+      html: `<p>Crab season peaks in the hottest months, which is also when parcel trucks are hottest inside. Coolant has to be sized to the route rather than the box, since journey time and outside temperature matter more than the carton.</p>
+<ol>
+  <li><strong>Plan for the slowest realistic route.</strong> Size for the longest transit a parcel might take, not the average.</li>
+  <li><strong>Match coolant to that time.</strong> A two-day and a four-day journey need different amounts of gel or dry ice for the same product.</li>
+  <li><strong>Close the air gaps.</strong> Empty space inside an insulated box warms quickly, so fill it.</li>
+  <li><strong>Ship early in the week.</strong> A Friday dispatch can sit in a depot through a hot weekend.</li>
+  <li><strong>Run one logged trial.</strong> A test shipment with a temperature logger settles the coolant question better than any calculation.</li>
+</ol>
+<p>Dry ice carries carrier labeling rules, so check them before the first run. <a href="/product/cardboard-insulated-cold-boxes/">Insulated cold boxes for chilled seafood</a> hold the temperature where a vented box cannot.</p>`,
     },
     {
-      h2: 'Export through Baltimore',
-      html: `<p>Two things matter for export freight. Long dwell in humid conditions reduces stacking strength, so specify a grade above what a dry warehouse would need. And a <a href="/product/cardboard-heavy-duty-shipping-crates/">corrugated crate</a> avoids the ISPM 15 heat-treatment and marking that solid wood packaging requires — removing a cost and a compliance step from the shipment entirely.</p>`,
+      h2: 'Biotech along the I-270 corridor',
+      html: `<p>Montgomery County and the corridor toward Frederick hold a dense cluster of biotech firms, research institutes and contract labs, and Baltimore adds a large university medical research base. Their shipments range from frozen samples to reagents and small instruments.</p>
+<p>The recurring requirement is repeatability. A validated shipper has to be the same box with the same insert every time, so approved dielines and board specifications stay on file and each reorder is produced against them.</p>
+<p>Samples moving between labs in the corridor and research partners elsewhere often go frozen on dry ice. That calls for an insulated inner, a vented outer that lets carbon dioxide escape, and the right hazard label on the outside.</p>
+<p>Shock-sensitive instruments usually ride in a two-box system: an inner carton suspended inside an outer with a cushioning gap. Reagents need a spill-resistant liner and a clear panel for hazard markings, and <a href="/product/cardboard-chemical-safe-cardboard-packaging/">chemical-safe cardboard packaging for lab reagents</a> adds that barrier to the board.</p>
+<p>Startups in the corridor often need small quantities while a product is still in trials. The 100-box minimum and free design support let a lab validate a shipper before committing to a larger run.</p>`,
+    },
+    {
+      h2: 'Exporting through the Port of Baltimore',
+      html: `<p>The Port of Baltimore is known for roll-on, roll-off cargo such as cars and farm and construction machinery, alongside container and bulk freight. Maryland exporters sending parts, equipment and goods through it face two packaging issues.</p>
+<p>First, long dwell in humid yards and holds reduces stacking strength, so export cartons are usually specified a grade above the domestic equivalent. Second, a corrugated crate avoids the ISPM 15 heat treatment and stamping required for solid wood packaging, which removes a cost and a certificate.</p>
+<p>Machinery exporters also tend to ship spare parts kits alongside the main unit. Packing those kits in labeled, partitioned cartons inside the crate saves the buyer a search at the far end.</p>
+${specTable('Domestic versus export specification', ['Factor', 'Domestic shipment', 'Export through Baltimore'], [
+  ['<strong>Board grade</strong>', 'Set for a dry warehouse stack', 'One step heavier for humid dwell'],
+  ['<strong>Moisture protection</strong>', 'Usually none', 'Desiccant plus a coated or lined board'],
+  ['<strong>Crate material</strong>', 'Wood or corrugated', 'Corrugated, which sits outside ISPM 15'],
+  ['<strong>Markings</strong>', 'Carrier label', 'Handling symbols, case numbers and origin marks'],
+])}
+<p>For machinery parts and heavy exports, <a href="/product/cardboard-heavy-duty-shipping-crates/">heavy-duty corrugated shipping crates</a> replace wooden crates on many routes.</p>`,
+    },
+    {
+      h2: 'Poultry, spice and the Eastern Shore',
+      html: `<p>The Delmarva Peninsula is one of the country's major broiler chicken regions, and Maryland's Eastern Shore is a large part of it. Poultry processors need coated, wet-strength cases that survive ice and cold rooms without softening.</p>
+<p>Baltimore's long link with the spice trade shows up in a very different kind of packaging: small printed cartons and tubes for seasoning blends, often sold as gift sets with crab-boil spice beside a mallet or a recipe card. Tourists and online buyers treat these as souvenirs of the Chesapeake. They favor sharp printing on SBS board and sizes that fit a shelf or a mailer.</p>
+<p>Both markets reorder regularly, so an approved dieline on file cuts each repeat order down to a quantity and a date. Shaker-style seasoning packs suit a round format, and <a href="/product/cardboard-cylindrical-boxes/">cylindrical cardboard boxes for spice blends</a> print all the way around.</p>`,
+    },
+    {
+      h2: 'Paperwork for the federal market',
+      html: `<p>Maryland's large federal workforce and contractor base still moves a lot of paper: proposals, certificates, records and training binders. <a href="/product/cardboard-document-mailers/">Rigid cardboard document mailers</a> stop them creasing, and a tear strip makes opening quick in a busy mailroom.</p>
+<p>Plain kraft is fine for most of this work. Where a contractor sends printed onboarding or welcome kits, a branded mailer is worth the small extra cost.</p>
+<p>Agencies and contractors often need the same mailer in two or three sizes, for a letter-size packet, a thick binder and a certificate that must not bend. Ordering all three together meets the volume price sooner, and the minimum is 100 of each size.</p>`,
     },
   ],
   faqHeading: 'Maryland packaging questions',
   faqs: [
-    { q: 'Should a seafood box be vented or sealed?', a: 'It depends on the product. Live shellfish needs airflow; chilled fillets need the temperature held and the moisture kept out. Those requirements conflict, so the box is specified for one or the other rather than both.' },
-    { q: 'How is coolant sized for a chilled shipment?', a: 'To the route — journey duration and ambient temperature both matter more than the box does. A two-day and a four-day journey get different coolant specifications for the same product.' },
-    { q: 'Can you reproduce a validated packaging specification exactly?', a: 'Yes. Approved dielines stay on file, so every reorder matches the one that was validated. A repeat order needs only a quantity.' },
-    { q: 'Do corrugated crates need heat treatment for export?', a: 'No. The ISPM 15 heat-treatment and marking requirements apply to solid wood packaging. Corrugated is exempt, which removes a cost and a compliance step.' },
-    { q: 'Does port dwell time affect the packaging specification?', a: 'Yes. Days in humid conditions measurably reduce stacking strength, so export freight is normally specified a grade above the equivalent domestic shipment.' },
-    { q: 'Should a chilled seafood box be vented or sealed?', a: 'Sealed, if it travels with coolant, because a vent lets the cold out as readily as it lets the moisture. Live product is the exception and needs airflow. The two requirements genuinely conflict, so the answer follows the product rather than the category.' },
+    { q: 'Should a seafood box be vented or sealed?', a: 'It depends on the product. Live crabs and oysters need airflow; chilled or steamed product needs the temperature held and the moisture kept out. Those requirements conflict, so the box is specified for one or the other rather than both.' },
+    { q: 'How is coolant sized for a chilled shipment?', a: 'To the route. Journey duration and outside temperature both matter more than the box does. A two-day and a four-day journey get different coolant specifications for the same product.' },
     { q: 'How is drainage handled in a wet seafood box?', a: 'With an absorbent liner rather than holes. Holes drain onto whatever is beneath in the stack, which is somebody else\'s shipment. A liner holds the liquid until it is unpacked, and it costs less than the claim from the box below.' },
-    { q: 'Can you reproduce a laboratory specification exactly across runs?', a: 'Yes. The dieline, board grade and insert design are held on file and the later run is produced against them rather than re-specified. Where your protocol names dimensions or materials explicitly, we build to those rather than to an equivalent.' },
-    { q: 'Does a corrugated crate need any treatment before export through Baltimore?', a: 'None. The heat treatment and marking rules apply to solid wood packaging, and corrugated sits outside them. That removes a step and a certificate from the process before the container closes.' },
-    { q: 'What does a long dwell at port do to a sealed carton?', a: 'It cycles the humidity inside it. The container heats in the day and cools at night, and moisture condenses on whatever is coldest — often the boxes at the walls. Desiccant handles the air; a coated board handles what lands on the box.' },
+    { q: 'Can you reproduce a laboratory specification exactly across runs?', a: 'Yes. The dieline, board grade and insert design are held on file and each later run is produced against them rather than re-specified. Where your protocol names dimensions or materials explicitly, we build to those rather than to an equivalent.' },
+    { q: 'Do corrugated crates need heat treatment for export?', a: 'No. The ISPM 15 heat treatment and marking requirements apply to solid wood packaging. Corrugated is exempt, which removes a cost and a compliance step.' },
+    { q: 'Does port dwell time affect the packaging specification?', a: 'Yes. Days in humid conditions reduce stacking strength, and containers cycle between warm days and cool nights, so moisture condenses on the boxes at the walls. Export freight is normally specified a grade above the equivalent domestic shipment, often with desiccant.' },
+    { q: 'What board suits poultry processing?', a: 'A wax-coated or wet-strength corrugated case. Poultry is packed with ice or into cold rooms, and plain board softens quickly there. Tell us whether the product ships iced, chilled or frozen.' },
+    { q: 'Can a spice gift set combine a tube and a jar in one box?', a: 'Yes. A printed outer carton with a die-cut insert can hold a seasoning cylinder, a jar and a small tool together. Send the item sizes and we will lay out the insert at no charge.' },
+  ],
+  products: [
+    { path: '/product/cardboard-seafood-packaging-boxes/', note: 'Vented, wax-coated boxes for live Chesapeake crabs and oysters, with room for damp packing material.' },
+    { path: '/product/cardboard-insulated-cold-boxes/', note: 'Insulated shippers for steamed crabs, picked crab meat and fillets traveling on multi-day summer routes.' },
+    { path: '/product/cardboard-heavy-duty-shipping-crates/', note: 'Corrugated crates for machinery parts leaving through Baltimore, with no ISPM 15 treatment or stamping needed.' },
+    { path: '/product/cardboard-chemical-safe-cardboard-packaging/', note: 'Barrier-lined cartons for reagents and lab supplies shipped from biotech firms along the I-270 corridor.' },
+    { path: '/product/cardboard-cylindrical-boxes/', note: 'Round printed packs for seasoning blends and crab-boil spice gift sets sold on shelves and online.' },
+    { path: '/product/cardboard-meat-packaging-boxes/', note: 'Wet-strength cases for Eastern Shore poultry packed with ice or moved straight into cold rooms.' },
+    { path: '/product/cardboard-document-mailers/', note: 'Rigid mailers that keep proposals, certificates and training binders flat for federal contractors and agencies.' },
   ],
   shop: [
     { path: '/product/cardboard-seafood-packaging-boxes/', label: 'Seafood packaging' },
@@ -231,49 +411,84 @@ export const colorado: LocationPage = {
   description: 'Cardboard packaging for Colorado businesses — craft beverage carriers and bottle dividers, outdoor gear boxes, and altitude effects on sealed packaging.',
   h1: 'Cardboard Boxes for Colorado',
   eyebrow: 'West',
-  summary: 'Craft beverage carriers, outdoor gear packaging, and the one place where altitude genuinely changes a box.',
-  lede: `<p>Colorado sends us more beverage packaging enquiries per head than any other state, and a steady stream of outdoor equipment work alongside it. It is also the one place where altitude comes up as a genuine packaging variable rather than a curiosity.</p>`,
+  summary: 'Craft beverage carriers, natural food cartons, outdoor gear packaging, and the one place where altitude genuinely changes a box.',
+  lede: `<p>Colorado's economy leans toward things people drink, wear outdoors and eat with an eye on the label. The Front Range is thick with craft breweries, the natural and organic food trade grew up around Boulder, and gear brands sell to customers who judge the packaging as part of the product.</p>
+<p>It is also the state where altitude becomes a real packaging question. Metro freight and winter handling are covered in <a href="/locations/denver/">packaging for Denver freight and weather</a>, so this page looks at what Colorado makes.</p>`,
   layout: 'form-after-first-section',
   sections: [
     {
-      h2: 'Craft beverage packaging',
-      html: `<p>Beverage packaging is a fit problem, not a strength problem. Glass and cans survive compression well and impact badly, and the impact that damages them is nearly always container against container.</p>
-<p>Corrugated dividers that hold each unit separately solve it, and the divider grid matters more than the board grade. The arithmetic is worth getting right: cell size is the container diameter plus two or three millimeters, and the divider walls themselves take up length inside the box — a common omission that makes the grid not fit.</p>
-${specTable('Common beverage configurations', ['Config', 'Gross weight', 'Board'], [
-  ['4-pack cans', 'Around 4 lb', 'Single wall with dividers'],
-  ['6 bottles', 'Around 20 lb', 'Single or double wall'],
-  ['12 bottles', 'Around 40 lb', 'Double wall'],
-  ['24 cans', 'Around 25 lb', 'Double wall, handled'],
+      h2: 'Breweries, cideries and canned drinks',
+      html: `<p>Beer and cider travel in glass and aluminum, and both survive compression far better than impact. The damage almost always comes from one container striking another, so the divider grid does more protecting than the outer board.</p>
+<p>Sizing the grid is where people slip. Each cell is the container diameter plus two or three millimeters, and the divider walls themselves take up length. On a grid four cells wide there are three internal walls, and they have to fit inside the box before any cell does.</p>
+${specTable('Beverage packs and suggested builds', ['Pack', 'Approximate weight', 'Suggested build'], [
+  ['<strong>Four 16 oz cans</strong>', 'About 4.5 lb', 'Folding carrier or single wall tray'],
+  ['<strong>Six 12 oz bottles</strong>', 'About 7 lb', 'Carrier with a center handle'],
+  ['<strong>Twelve 750 ml bottles</strong>', 'About 35–40 lb', 'Double wall with full-height dividers'],
+  ['<strong>Twenty-four 12 oz cans</strong>', 'About 20 lb', 'Double wall case with hand holes'],
 ])}
-<p>Bottles fail in transit where they touch, so the divider does more work than the outer board. <a href="/product/cardboard-boxes-for-bottles/">Bottle packaging with corrugated dividers</a> keeps each neck and base separated through the journey.</p>
-<p>Taprooms and juice producers selling over the counter need the load carried rather than shipped, which <a href="/product/cardboard-juice-bottle-carriers/">bottle carriers with a center handle</a> are built for.</p>
-<p>Cell sizing is where a divider grid goes wrong, and <a href="/resources/cardboard-box-inserts-guide/">the divider sizing guide</a> works through the arithmetic.</p>`,
+<p>Direct shipping of beer to consumers is restricted in many states, so most Colorado brewers ship cases to distributors and sell carriers over the bar. For the cases, <a href="/product/cardboard-boxes-for-bottles/">bottle boxes with corrugated divider grids</a> keep necks and bases apart.</p>`,
     },
     {
-      h2: 'Outdoor and equipment packaging',
-      html: `<p>Outdoor gear is bulky, often irregular, and frequently sold to customers who care about packaging waste. That combination pushes towards a tight box with a corrugated insert rather than a generous box with foam — better fit, lower dimensional weight, and packaging that goes into the paper stream in one piece.</p>
-<p>The audience here reads the packaging as part of the purchase, so the board is the claim. <a href="/product/cardboard-eco-friendly-compostable-boxes/">Uncoated recyclable boxes</a> keep the material single-stream and obvious.</p>
-<p>Where the look matters as much as the substrate, <a href="/product/cardboard-recycled-kraft-boxes/">recycled kraft board</a> carries the visual signal without a coating.</p>
-<p>Some finishes quietly undermine the claim they are printed on, and <a href="/resources/recyclable-cardboard-packaging/">the recyclability guide</a> sets out which ones do.</p>`,
+      h2: 'Tea, granola and natural foods',
+      html: `<p>Boulder County has been a center of the natural and organic food industry for decades, home to herbal tea blenders, granola and snack brands, and nut butter makers. Their customers read the side panel closely and expect the box to match the claims printed on it.</p>
+<p>That shapes several choices:</p>
+<ul>
+  <li><strong>Board.</strong> Recycled kraft or uncoated SBS signals the brand's values without extra words.</li>
+  <li><strong>Inks and coatings.</strong> Water-based inks and a dispersion coating keep the carton in the paper recycling stream.</li>
+  <li><strong>Freshness barrier.</strong> Tea and granola need an inner bag or liner, which lets the carton itself stay plastic-free.</li>
+  <li><strong>Panel space.</strong> Ingredient lists, certifications and nutrition facts need room, so plan the dieline around them.</li>
+</ul>
+<p>Herbal and loose-leaf blends are the classic case, and <a href="/product/cardboard-tea-packaging-boxes/">printed tea packaging boxes</a> suit both tea bags and pouches.</p>`,
+    },
+    {
+      h2: 'Gear brands and what they ship in',
+      html: `<p>Colorado is home to many outdoor gear companies, from climbing and ski equipment to packs and technical apparel. Their products are bulky, often irregular, and sold to people who notice excess packaging and say so in reviews.</p>
+<p>The answer is a tight box with a corrugated insert rather than a generous box with foam. It fits better, cuts dimensional weight, and goes into the recycling bin in one piece. Skis and poles need long, narrow cartons with end caps. Helmets and boots need a snug box with a crush zone around the shell.</p>
+<p>Gear sales are seasonal too. Ski and snow products ship heavily in autumn and early winter, while climbing, camping and bike gear peak in spring, so a brand covering both can split one annual order into two deliveries.</p>
+<p>Some finishes quietly undermine a recyclability claim, with laminates, foil and heavy varnish the usual culprits, so choose the finish before the artwork. <a href="/product/cardboard-eco-friendly-compostable-boxes/">Uncoated eco-friendly compostable boxes</a> keep the whole pack in the paper stream.</p>`,
+    },
+    {
+      h2: 'Peaches and melons in a short season',
+      html: `<p>Palisade peaches from the Western Slope and Rocky Ford cantaloupes from the Arkansas Valley are two of Colorado's best-known crops, and both reach customers in short, intense seasons. Fruit bruises at contact points and gives off moisture, so produce boxes need vent holes, board that tolerates cold storage, and trays or cells that stop fruit rolling.</p>
+<p>Harvest leaves no room for late packaging. Growers and farm stands shipping gift boxes should confirm quantities in spring, since production takes 7–10 business days after artwork approval and the fruit will not wait. A proof round and any artwork change add a few days, so a firm order by early summer is safer than one placed at first bloom. <a href="/product/cardboard-fruit-packaging-boxes/">Vented fruit packaging boxes for peaches</a> come in single-layer gift and multi-layer case formats.</p>`,
+    },
+    {
+      h2: 'Precision parts for the aerospace sector',
+      html: `<p>Colorado has one of the larger aerospace and space industries in the country, spread along the Front Range from Boulder to Colorado Springs, with suppliers making sensors, electronics and precision parts. Those parts are light, costly and easily damaged by shock.</p>
+<p>The reliable build is the two-box method: an inner carton floated inside an outer with a cushioning gap on every side. Die-cut inserts hold the part by its strongest faces, and a clear label panel carries part and lot numbers. The <a href="/resources/packaging-fragile-products/">guide to packaging fragile products</a> explains how large that gap should be.</p>
+<p>Many of these shipments go to prime contractors with their own receiving rules, so ask for their packaging specification first. It often names board grade, label placement and insert material, and we build to it directly.</p>`,
     },
     {
       h2: 'Does altitude matter?',
-      html: `<p>For the box itself, not really — corrugated is not a sealed system and it equalizes freely. Where altitude does show up is in anything sealed inside the box: pouches, bags and containers that expand as external pressure drops, particularly on air freight.</p>
-<p>That is a filling and sealing question rather than a board question, but it changes the box in one respect: an expanding inner pack needs headroom, or it presses against a lid that was sized flat. If you ship sealed pouches by air, allow for it in the internal height.</p>`,
+      html: `<p>For the box itself, not really. Corrugated is not a sealed system, and it equalizes with the air around it. Altitude matters for anything sealed inside the box: pouches, bags and bottles that swell as outside pressure drops.</p>
+<p>A snack bag filled near sea level puffs up when it reaches a mountain town. The reverse happens to a bag sealed in Colorado and shipped to the coast, which arrives looking deflated. Both are filling questions, but they change the box in small ways:</p>
+<ol>
+  <li><strong>Leave headroom.</strong> Add a few millimeters of internal height so a swelling pouch does not push the lid open.</li>
+  <li><strong>Skip tight overwraps.</strong> A rigid shrink wrap has nowhere to go when the pack expands.</li>
+  <li><strong>Trial one shipment.</strong> A single test parcel over a high mountain pass, or by air, shows how the pack behaves.</li>
+</ol>
+<p>Brands that fill pouches in Colorado and sell mostly at lower elevations should size the carton for the sealed pack as it looks in Colorado, since that is when it is at its largest.</p>`,
     },
   ],
   faqHeading: 'Colorado packaging questions',
   faqs: [
-    { q: 'How do I size a divider grid for cans or bottles?', a: 'Cell size is the container diameter plus two to three millimeters. Then add the divider walls — on a four-wide grid that is three internal walls, each around 3 mm, which has to exist inside the box length.' },
-    { q: 'What board suits a 12-bottle case?', a: 'Double wall. Twelve full bottles is around 40 lb, and the load concentrates on the base. The dividers do the protecting; the board handles the stack.' },
-    { q: 'Does altitude affect cardboard boxes?', a: 'Not the box itself — corrugated equalizes freely. It affects sealed pouches and containers inside the box, which expand as external pressure drops. Allow headroom in the internal height if you ship sealed packs by air.' },
+    { q: 'How do I size a divider grid for cans or bottles?', a: 'Cell size is the container diameter plus two to three millimeters. Then add the divider walls: on a four-wide grid that is three internal walls, each around 3 mm, which have to fit inside the box length.' },
+    { q: 'What board suits a 12-bottle case?', a: 'Double wall. Twelve full wine-size bottles weigh roughly 35 to 40 lb, and the load concentrates on the base. The dividers do the protecting; the board handles the stack.' },
+    { q: 'Does altitude affect cardboard boxes?', a: 'Not the box itself, because corrugated equalizes freely. It affects sealed pouches and containers inside the box, which expand as outside pressure drops. Allow headroom in the internal height if you ship sealed packs over the mountains or by air.' },
     { q: 'What packaging suits a brand selling on sustainability?', a: 'A tight box with a die-cut corrugated insert, uncoated or with a water-based coating. It recycles in one piece, and right-sizing reduces measured impact more than most material substitutions do.' },
-    { q: 'Can carriers be printed with brand artwork?', a: 'Yes. Beverage carriers are usually flexo-printed for bold flat artwork, or litho-laminated where photographic quality is needed. Both are quoted per unit at your volume.' },
-    { q: 'Does thin air at altitude affect a sealed carton?', a: 'Not the board, but it can affect what is inside it. A sealed bag filled near sea level swells at altitude and presses on the carton walls. Where a bag is part of the pack, allowing a few millimeters of clearance costs nothing and prevents a bulging carton on the shelf.' },
-    { q: 'How is a divider grid sized for cans rather than bottles?', a: 'Cans are uniform along their height, so the cell is diameter plus two to three millimeters and nothing else. Bottles taper, so the cell has to hold the base and the neck separately. Mixing the two in one grid means designing for the bottle and letting the can sit loose.' },
-    { q: 'What board suits a case that will sit in a cold store?', a: 'One graded for its damp strength rather than its dry rating, because a cold store condenses onto anything brought in warm. The grade is chosen for the state the box will actually be in when it carries the load, not the state it arrives in.' },
-    { q: 'Can carriers be printed on both the outside and the handle panel?', a: 'Yes. The handle panel is the face a customer looks at while carrying it, and it is the one most often left blank. It prints in the same pass as the rest, so it costs nothing beyond the artwork.' },
+    { q: 'Can carriers be printed with brand artwork?', a: 'Yes, including the handle panel customers look at while carrying them. Carriers are usually flexo-printed for bold flat artwork, or litho-laminated where photographic quality is needed. Both are quoted per unit at your volume.' },
     { q: 'What undermines a recyclability claim on a printed box?', a: 'Laminates, foil and heavy varnish, in that order. Water-based inks and dispersion coatings stay in the paper stream. If the claim is going on the box, the finish has to be chosen before the artwork rather than after it.' },
+    { q: 'Do beer cases need a different grade for cold storage?', a: 'Often, yes. A cold store condenses moisture onto anything brought in warm, so the grade is chosen for the damp state the case will be in while it carries the load, not its dry rating on arrival.' },
+    { q: 'When should fruit growers order harvest boxes?', a: 'Several weeks before the first pick. Production takes 7–10 business days after artwork approval, and a spring order leaves time for a proof and any changes before the season starts.' },
+  ],
+  products: [
+    { path: '/product/cardboard-boxes-for-bottles/', note: 'Cases with full-height corrugated dividers for Colorado brewers and cideries shipping glass to distributors.' },
+    { path: '/product/cardboard-juice-bottle-carriers/', note: 'Handled carriers for taprooms and juice makers selling four-packs and six-packs over the counter.' },
+    { path: '/product/cardboard-tea-packaging-boxes/', note: 'Printed cartons for Boulder-style herbal and loose-leaf tea blends, with room for ingredients and certifications.' },
+    { path: '/product/cardboard-eco-friendly-compostable-boxes/', note: 'Uncoated, single-stream boxes for outdoor gear brands whose customers check the packaging as closely as the product.' },
+    { path: '/product/cardboard-fruit-packaging-boxes/', note: 'Vented boxes for Palisade peaches and Rocky Ford melons, in gift and wholesale case formats.' },
+    { path: '/product/cardboard-recycled-kraft-boxes/', note: 'Natural kraft board for granola, snack and nut butter brands that want the material to carry the message.' },
+    { path: '/product/cardboard-small-equipment-boxes/', note: 'Inner and outer cartons for sensors and precision parts from Front Range aerospace suppliers.' },
   ],
   shop: [
     { path: '/product/cardboard-boxes-for-bottles/', label: 'Bottle packaging' },

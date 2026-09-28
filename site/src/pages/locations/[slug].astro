@@ -3,7 +3,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { toSnapshot } from '../../lib/seo/chrome';
 import { locationBySlug, LOCATIONS } from '../../data/seo/locations';
 import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from '../../lib/seo/util';
-import { quoteForm, cta, navCards } from '../../lib/seo/blocks';
+import { quoteForm, cta, productCards } from '../../lib/seo/blocks';
+import { webpFor, upgradeImages } from '../../lib/seo/images';
+import { resourceBySlug } from '../../data/seo/resources';
+import searchIndex from '../../../public/product-search.json';
+import catalog from '../../data/products.json';
 import { configurator } from '../../lib/seo/configurator';
 
 const slug = Astro.params.slug ?? '';
@@ -29,6 +33,37 @@ const form = quoteForm({
   formName: `Quote — ${location.name}`,
 });
 
+interface SearchRecord { title: string; path: string; image: string; imageAlt: string }
+const searchByPath = new Map((searchIndex as SearchRecord[]).map((record) => [record.path, record]));
+const thumb = (url: string): string => url.replace(/(\.[a-z]+)$/i, '-300x300$1');
+/** The catalog photo for a product, at card size where a rendition exists. */
+const photoFor = (productPath: string) => {
+  const record = searchByPath.get(productPath);
+  if (!record) return undefined;
+  const small = thumb(record.image);
+  return { title: record.title, image: webpFor(small) ? small : record.image, alt: record.imageAlt || `${record.title} product photo` };
+};
+/** A representative product photo for a category or guide card. */
+// Collections authored for this site have no products tagged in the recovered catalog,
+// so each is shown with the product that best stands for it.
+const COLLECTION_PHOTO: Record<string, string> = {
+  '/product-category/cardboard-shipping-boxes/': '/product/cardboard-mailing-boxes/',
+  '/product-category/wholesale-cardboard-boxes/': '/product/corrugated-cardboard-boxes/',
+  '/product-category/retail-and-display-packaging/': '/product/cardboard-counter-display-units/',
+};
+const categoryPhoto = (categoryPath: string) => {
+  if (COLLECTION_PHOTO[categoryPath]) return photoFor(COLLECTION_PHOTO[categoryPath]);
+  const slug = categoryPath.split('/').filter(Boolean).pop();
+  const first = (catalog as { path: string; categories: { slug: string }[] }[]).find((product) => product.categories.some((category) => category.slug === slug));
+  return first ? photoFor(first.path) : undefined;
+};
+
+// Products chosen for this page, each with a note written for this place.
+const productItems = (location.products ?? []).flatMap((item) => {
+  const photo = photoFor(item.path);
+  return photo ? [{ path: item.path, title: photo.title, image: photo.image, alt: photo.alt, blurb: item.note }] : [];
+});
+
 const facts = location.facts?.length
   ? `<ul class="scb-intro-facts">${location.facts.map((fact) => `<li><strong>${esc(fact.value)}</strong>${esc(fact.label)}</li>`).join('')}</ul>`
   : '';
@@ -38,6 +73,19 @@ const sectionsHtml = location.sections.map((section, index) => `<section class="
 // Where the form sits varies by page so the forty pages do not share one skeleton.
 const formInHero = location.layout === 'form-in-hero';
 const formAfterFirst = location.layout === 'form-after-first-section';
+
+// Three of this page's products fill the hero, so every location opens on real boxes.
+const heroMosaic = productItems.length >= 3
+  ? `<div class="scb-hero-mosaic">${productItems.slice(0, 3).map((item, index) => `<a href="${esc(item.path)}" tabindex="-1" aria-hidden="true"><img src="${esc(item.image)}" alt="${esc(item.alt)}" width="300" height="300" loading="eager" decoding="async"${index === 0 ? ' fetchpriority="high"' : ''} /></a>`).join('')}</div>`
+  : '';
+
+const productsBlock = productItems.length
+  ? `<section class="scb-section scb-loc-products">
+      <h2>Boxes we recommend for ${esc(location.name)} businesses</h2>
+      <p class="scb-lede">Each one is made to order in your size, from $0.20 a box with a 100-box minimum and free shipping to any address in ${esc(location.name)}.</p>
+      ${productCards(productItems, 4)}
+    </section>`
+  : '';
 
 const firstSection = location.sections.length
   ? `<section class="scb-section"><h2>${esc(location.sections[0].h2)}</h2>${location.sections[0].html}</section>`
@@ -68,11 +116,22 @@ const kindOf = (path: string): string =>
 const others = LOCATIONS.filter((entry) => entry.slug !== location.slug);
 const sameState = others.filter((entry) => entry.kind === 'city' && entry.stateSlug === (location.kind === 'state' ? location.slug : location.stateSlug));
 const sameRegion = others.filter((entry) => entry.region === location.region && !sameState.includes(entry) && entry.kind === (location.kind === 'state' ? 'state' : 'city'));
-const nearbyLinks = [...sameState, ...sameRegion].slice(0, 6).map((entry) => ({ path: `/locations/${entry.slug}/`, label: entry.name, note: `${entry.eyebrow} · ${entry.region}` }));
-const nearby = nearbyLinks.length
+const nearbyCards = [...sameState, ...sameRegion].slice(0, 4).flatMap((entry) => {
+  const photo = entry.products?.[0] ? photoFor(entry.products[0].path) : undefined;
+  return [{
+    path: `/locations/${entry.slug}/`,
+    title: `Cardboard boxes in ${entry.name}`,
+    meta: `${entry.kind === 'state' ? 'State' : 'City'} · ${entry.region}`,
+    blurb: entry.summary,
+    image: photo?.image,
+    alt: photo ? `${photo.title}, a box often ordered for ${entry.name}` : undefined,
+  }];
+});
+const nearby = nearbyCards.length
   ? `<section class="scb-section scb-tinted">
       <h2>Other places we ship to</h2>
-      ${navCards([...nearbyLinks, { path: '/locations/', label: 'All 40 locations', note: 'Every state and city we ship to' }])}
+      <p class="scb-lede">Nearby states and cities, each with its own packaging guide. The <a href="/locations/">full list of 40 locations</a> covers the rest of the country.</p>
+      ${productCards(nearbyCards, 4)}
     </section>`
   : '';
 
@@ -81,11 +140,16 @@ const onward = `<section class="scb-section">
   <p>${hasStatePage
     ? `The <a href="/locations/${esc(location.stateSlug || "")}/">${esc(location.stateName || '')} page</a> covers what applies across the state rather than to ${esc(location.name)} specifically, and these are the products and guides ${esc(location.name)} customers open most.`
     : `${esc(location.summary)} These are the products and guides that answer them.`}</p>
-  ${navCards([...location.shop, ...location.guides].map((link) => ({ path: link.path, label: link.label, note: kindOf(link.path) })))}
+  ${productCards([...location.shop.filter((link) => !link.path.startsWith('/product/')), ...location.guides].map((link) => {
+    const guide = link.path.startsWith('/resources/') ? resourceBySlug.get(link.path.split('/').filter(Boolean).pop() ?? '') : undefined;
+    const guideProduct = guide?.shop.find((item) => item.path.startsWith('/product/'));
+    const photo = guideProduct ? photoFor(guideProduct.path) : link.path.startsWith('/product-category/') ? categoryPhoto(link.path) : photoFor(link.path);
+    return { path: link.path, title: link.label, meta: kindOf(link.path), blurb: guide?.summary, image: photo?.image, alt: photo?.alt };
+  }), 4)}
 </section>`;
 
 const cfgBlock = `<section class="scb-section scb-cfg-section">
-  <h2>Specify your boxes</h2>
+  <h2>Design your boxes</h2>
   <p class="scb-lede">Four steps to a brief we can price — structure and size, board, printing, and where to send the quote. Nothing is billed and no card is needed.</p>
   ${configurator({ prefix: 'lcfg', compact: true })}
 </section>`;
@@ -100,10 +164,11 @@ const contentHtml = `<div class="site-content">
         ${location.lede}
         ${facts}
       </div>
-      <div>${formInHero ? form : ''}</div>
+      <div>${formInHero ? form : heroMosaic}</div>
     </div>
   </div>
   ${body}
+  ${productsBlock}
   ${faqHtml(location.faqs, location.faqHeading)}
   ${onward}
   ${cfgBlock}
@@ -116,7 +181,7 @@ const snapshot = toSnapshot({
   path,
   title: location.title,
   description: location.description,
-  contentHtml,
+  contentHtml: upgradeImages(contentHtml),
   bodyClass: `scb-location scb-location-${location.kind}`,
   // No LocalBusiness schema: there is no branch, address or phone number in this
   // location, and claiming one would be a fabrication.

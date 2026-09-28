@@ -40,6 +40,11 @@ export interface LocationPage {
   sections: LocationSection[];
   faqs: Faq[];
   faqHeading: string;
+  /**
+   * Six to eight products shown as photo cards, each with a note written for this
+   * place. No two pages share more than three of them.
+   */
+  products: { path: string; note: string }[];
   shop: LocationLink[];
   guides: LocationLink[];
   /** One line for the hub card. */

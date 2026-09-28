@@ -7,42 +7,86 @@ export const jacksonville: LocationPage = {
   description: 'Cardboard packaging for Jacksonville businesses — export crates that skip timber treatment rules, humid-climate board specification and distribution volume.',
   h1: 'Cardboard Boxes for Jacksonville',
   eyebrow: 'City',
-  summary: 'Export packaging that avoids timber regulation, board specified for a humid climate, and distribution-scale ordering.',
-  lede: `<p>Jacksonville handles freight for a large slice of the Southeast, and it does it in a climate that is quietly hostile to corrugated board. Those two facts account for most of what we are asked here.</p>`,
+  summary: 'Boxes for the Puerto Rico sea lane, I-95 and I-10 distribution, vehicle parts, Navy relocations and storm-season stocking.',
+  lede: `<p>Jacksonville is where Interstate 95 meets the eastern end of Interstate 10, where CSX runs its railroad from, and where a great deal of the cargo bound for Puerto Rico goes to sea. Few cities put a single carton through so many different kinds of handling.</p>
+<p>The packaging questions we get from here follow those routes. A box might ride a trailer to Richmond, a container ship to San Juan, or a moving truck to a new duty station. Each trip breaks a different part of it.</p>`,
   layout: 'form-after-first-section',
   sections: [
     {
-      h2: 'Export freight without the timber paperwork',
-      html: `<p>Solid wood used in international packaging has to be heat treated and marked to ISPM 15 — a cost, a lead time and a compliance risk on every shipment. Corrugated is exempt.</p>
-<p>A <a href="/product/cardboard-heavy-duty-shipping-crates/">corrugated crate</a> carries several hundred pounds strapped to a pallet, weighs materially less than the timber equivalent, and recycles at the destination rather than becoming the receiver's disposal problem. Above a certain weight, or where the packaging must be reused for years, timber still wins — but that threshold is higher than most people assume.</p>`,
+      h2: 'Two interstates, two very different trips',
+      html: `<p>Distribution centers on the Westside and Northside ship in two directions at once. North on I-95, a trailer reaches the Carolinas and Virginia in a day. West on I-10, the same trailer crosses the Panhandle toward Mobile and New Orleans, through some of the hottest, wettest road miles in the country.</p>
+<p>The westbound load is the harder one. It spends longer in a closed trailer, it often picks up extra stops along the Gulf coast, and each stop means another forklift pass and a pallet that gets rebuilt by someone else.</p>
+<p>Some of that freight never touches a highway at all. With CSX headquartered in the city, a number of warehouses here are rail-served, and a boxcar load takes hard jolts every time the train couples or brakes. Loads that ride the rails need voids filled and pallets strapped tight, or the cartons at the ends of the car take the damage.</p>
+<p>That argues for designing the carton around the worst route rather than the average one. A box that survives the I-10 run will survive the I-95 run without a second specification. <a href="/resources/how-to-choose-a-shipping-box/">How to choose a shipping box</a> walks through matching board to the longest leg.</p>`,
     },
     {
-      h2: 'Specifying for a humid climate',
-      html: `<p>Corrugated absorbs atmospheric moisture and loses stacking strength as it does. In a port yard in August, held for days, that loss is large enough that a box specified for a dry warehouse is genuinely under-specified.</p>
+      h2: 'Shipping on the Puerto Rico lane',
+      html: `<p>Jacksonville is one of the main mainland gateways for Puerto Rico cargo, and a large share of it is consumer goods: appliances, furniture, grocery and retail stock. The trip is domestic, so there is no customs paperwork, but it is still a sea voyage in a steel box.</p>
+<p>Two things happen on that voyage. The container heats in the sun at the terminal, then cools at sea, and the moisture sealed inside condenses on the cargo. At the far end, the load is often broken down and re-handled for island distribution before it reaches a store.</p>
+<ol>
+  <li><strong>Seal the moisture problem first.</strong> A coated outer or a liner protects the board where condensation drips from the container roof.</li>
+  <li><strong>Specify for the second handling.</strong> Boxes re-stacked in San Juan need corner strength that survives a second pallet build.</li>
+  <li><strong>Print handling marks large.</strong> Orientation arrows and a gross weight save damage when crews work fast.</li>
+  <li><strong>Pack tight.</strong> Void space lets heavy goods shift when the ship rolls.</li>
+</ol>
+<p>Large household goods are the most common failure. <a href="/product/cardboard-appliance-packaging-boxes/">Corrugated appliance packaging boxes</a> with corner posts carry a washer or a range through both handlings.</p>`,
+    },
+    {
+      h2: 'Vehicles and the parts that follow them',
+      html: `<p>JAXPORT is one of the busiest vehicle-handling ports in the country. The cars arrive on their own wheels, but the parts, accessories and aftermarket stock that follow them move in cartons, and that trade supports a cluster of distributors around the port.</p>
+<p>Parts packaging fails in a predictable way. A finished surface rubs against the next part, or a heavy casting slides into a light one. Dividers fix both problems more cheaply than wrapping each piece.</p>
+${specTable('Common part types and what protects them', ['Part type', 'Box', 'Inside the box'], [
+  ['<strong>Trim and finished panels</strong>', 'Long single wall carton', 'Slotted dividers so faces never touch'],
+  ['<strong>Brake and suspension parts</strong>', 'Double wall, 48 ECT', 'Fitted base pad to spread the weight'],
+  ['<strong>Lighting assemblies</strong>', 'Single wall with lid', 'Die-cut cradle holding the lens off the wall'],
+  ['<strong>Mixed accessory kits</strong>', 'Mailer-style box', 'Cell partition, one item per cell'],
+])}
+<p>For mixed kits, <a href="/product/cardboard-divider-packaging/">cardboard divider packaging for parts</a> keeps each piece in its own cell through the whole distribution chain.</p>`,
+    },
+    {
+      h2: 'Navy families on the move',
+      html: `<p>Naval Station Mayport and NAS Jacksonville mean a steady flow of service members relocating on orders. Many families handle part of the move themselves, and the moving and storage businesses that serve them buy boxes year-round, with a peak in summer when most orders take effect.</p>
+<p>A military move is hard on a carton. Boxes are packed at one base, stored, and sometimes moved again months later. Board that stays in a storage unit through a Jacksonville summer softens, so the stack needs margin.</p>
 <ul>
-  <li><strong>Specify a grade up</strong> for anything held more than a few days outside climate control.</li>
-  <li><strong>Ask for a moisture-resistant coating</strong> where boxes sit outdoors or in a container yard.</li>
-  <li><strong>Stack lower rather than upgrading the board</strong> where you can. Board creeps under sustained load, and humidity accelerates it.</li>
+  <li><strong>Books and tools:</strong> small, double wall boxes so no single carton gets too heavy to lift.</li>
+  <li><strong>Kitchen goods:</strong> medium boxes with cell dividers for glassware.</li>
+  <li><strong>Bedding and clothing:</strong> large, light boxes that stack on top, never underneath.</li>
+  <li><strong>Long-term storage:</strong> lidded boxes that open and close without new tape each time.</li>
 </ul>
-<p><a href="/resources/corrugated-box-strength-guide/">The strength guide</a> covers how ECT figures translate into real stacking limits.</p>`,
+<p>For moving and storage businesses, <a href="/product/collapsible-cardboard-boxes/">collapsible cardboard boxes that fold flat</a> save floor space between busy months.</p>`,
     },
     {
-      h2: 'Distribution ordering',
-      html: `<p>For distribution operations the largest saving is usually consolidating the box range rather than negotiating a unit price. Four sizes that each cover about a quarter of shipments beat seven that each miss the volume break — and the packing bench gets faster too. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale ordering</a> shows where the breaks fall.</p>`,
+      h2: 'Buying before hurricane season',
+      html: `<p>The Atlantic hurricane season runs from June through November. Businesses here that depend on packaging have learned not to reorder in late August, when a storm track can close roads and delay freight for days.</p>
+<p>The better pattern is to stock ahead in spring and store the boxes flat, off the floor and away from exterior walls. Flat-packed board takes up little space and keeps its strength far better than assembled cartons sitting in a warm warehouse.</p>
+<p>Employers and property managers also buy boxes for storm kits: water, a flashlight, documents and basic medical supplies handed to staff or tenants. A printed kit box makes the contents obvious and keeps them together. <a href="/product/cardboard-first-aid-kit-boxes/">First aid kit boxes for storm kits</a> come printed with a contents list on the lid.</p>`,
+    },
+    {
+      h2: 'Records, finance and clinical shipping',
+      html: `<p>Several financial technology and title insurance companies are headquartered in Jacksonville, and the city also hosts a Mayo Clinic campus. Both produce packaging needs that are small in volume and strict in detail.</p>
+<p>Financial firms ship signed originals, closing packages and archived files. The requirements are a flat, rigid mailer that will not fold a document, and an archive box sized to a standard file so it stacks cleanly on shelving. Clinical and research shipping asks for clean white board, clear labeling panels and a structure that holds an inner container still.</p>
+<p>In both cases, the box is reordered in small, regular batches rather than one big run. Our minimum of 100 boxes suits that pattern, and the approved dieline stays on file so each batch matches the last.</p>`,
     },
   ],
   faqHeading: 'Jacksonville packaging questions',
   faqs: [
-    { q: 'Do corrugated crates need ISPM 15 treatment?', a: 'No. Heat treatment and marking apply to solid wood packaging. Corrugated is exempt, which removes a cost, a lead time and a compliance step from an export shipment.' },
-    { q: 'How much does port humidity cost in stacking strength?', a: 'Enough to plan around. Days held in humid conditions remove a substantial fraction of a box\'s stacking capacity, so export freight is normally specified a grade above the equivalent domestic shipment.' },
-    { q: 'Can you deliver into a forwarder rather than to us?', a: 'Yes, and for export work it saves a leg of domestic freight. Forwarders usually specify a delivery window and a labeling format; send both with the enquiry.' },
-    { q: 'What is the practical weight ceiling for a corrugated crate?', a: 'Several hundred pounds evenly distributed and strapped to a pallet. Concentrated loads need an insert that spreads the weight across the base rather than a heavier crate.' },
-    { q: 'How many box sizes should a distributor hold?', a: 'Usually three or four, each covering roughly a quarter of shipments. Beyond that, fragmented purchasing costs more than the closer fit saves.' },
-    { q: 'What does removing the timber paperwork actually save on a shipment?', a: 'A treatment step, a stamp and a certificate, plus the delay of arranging them. On a schedule where a container has a booked sailing, that process time is often worth more than the difference in material cost.' },
-    { q: 'How is a corrugated crate closed for ocean freight?', a: 'Strapped through the base rather than taped across the top, with the strapping bearing on the corner posts. Tape holds a lid shut; it does not carry load, and an ocean journey applies load from directions a road journey does not.' },
-    { q: 'Does a container\'s humidity affect boxes even in a dry destination?', a: 'Yes, because the humidity travels with the load. The air sealed in at departure condenses when the container cools at sea, regardless of the climate at either end. Desiccant and a coated board handle it together.' },
-    { q: 'What is a realistic weight ceiling for a corrugated export crate?', a: 'It depends on the load path rather than a single figure. A load spread across the base goes far higher than a concentrated one. Send the gross weight together with the contact area and we will specify against both rather than guess from the weight alone.' },
-    { q: 'Can you deliver to a port terminal rather than to a warehouse?', a: 'Yes, with the terminal reference and any booking window given at quote stage. Terminals receive differently from warehouses and a delivery arriving outside a window is turned away rather than held.' },
+    { q: 'Do boxes shipped to Puerto Rico need export paperwork?', a: 'No. Puerto Rico is domestic trade, so there is no customs export filing. The packaging still has to survive an ocean voyage, which is the part people underestimate.' },
+    { q: 'Why does cargo get wet inside a sealed container?', a: 'Warm air sealed in at the terminal cools at sea and releases its moisture as condensation. It drips from the roof onto the top layer of cartons. A coated outer or a liner protects them.' },
+    { q: 'Should one carton cover both I-95 and I-10 shipments?', a: 'Usually yes. Specify for the longer, hotter westbound run and the same box will handle the northbound trip. Two specifications add purchasing work without saving much.' },
+    { q: 'What box sizes do moving and storage companies near the bases stock?', a: 'Small, medium and large, plus a lidded storage box. Small double wall boxes carry books and tools, and large light boxes take bedding and clothing on top of the stack.' },
+    { q: 'When should a Jacksonville business stock up before storm season?', a: 'In spring, before June. Store the boxes flat, off the floor and away from outside walls. Flat board keeps its strength far better than assembled cartons.' },
+    { q: 'How are auto parts kept from damaging each other in one box?', a: 'With slotted dividers or a cell partition. Each part sits in its own space, so finished faces never rub and heavy pieces cannot slide into light ones.' },
+    { q: 'Can you print a contents list on a storm kit box?', a: 'Yes. Most kit boxes carry the contents and a check-by date on the lid. Digital printing keeps short runs of 100 to a few hundred affordable.' },
+    { q: 'How fast can a Jacksonville order arrive?', a: 'Production takes 7 to 10 business days after artwork approval, then free shipping anywhere in the US. Quotes usually come back within one business day.' },
+  ],
+  products: [
+    { path: '/product/cardboard-appliance-packaging-boxes/', note: 'Corner-posted cartons for washers, ranges and furniture riding the Puerto Rico sea lane, built to survive a second pallet build on the island.' },
+    { path: '/product/cardboard-divider-packaging/', note: 'Cell dividers for aftermarket auto parts distributors near the port, keeping finished trim and lenses from rubbing in transit.' },
+    { path: '/product/collapsible-cardboard-boxes/', note: 'Fold-flat moving boxes for storage and relocation businesses serving Navy families at Mayport and NAS Jacksonville.' },
+    { path: '/product/cardboard-storage-boxes/', note: 'Lidded boxes for household goods held in storage between duty stations, opening and closing without fresh tape each time.' },
+    { path: '/product/cardboard-first-aid-kit-boxes/', note: 'Printed kit boxes for employers and property managers assembling hurricane-season supply kits for staff and tenants.' },
+    { path: '/product/cardboard-document-mailers/', note: 'Rigid flat mailers for the city\'s title, banking and fintech firms sending signed originals that must not fold.' },
+    { path: '/product/triple-wall-corrugated-cardboard-boxes/', note: 'Triple wall cartons for dense freight on the hot westbound I-10 run, where extra stops mean extra handling.' },
   ],
   shop: [
     { path: '/product/cardboard-heavy-duty-shipping-crates/', label: 'Export crates' },
@@ -62,47 +106,92 @@ export const fortWorth: LocationPage = {
   description: 'Cardboard packaging for Fort Worth businesses — agricultural and feed packaging, aviation component boxes with fitted inserts, and bulk ordering.',
   h1: 'Cardboard Boxes for Fort Worth',
   eyebrow: 'City',
-  summary: 'Agricultural and feed packaging, aviation component boxes, and bulk ordering for seasonal demand.',
-  lede: `<p>Fort Worth's packaging demand runs from agricultural bulk at one end to aviation components at the other. They share one characteristic: both are usually heavier than the person specifying them expects.</p>`,
+  summary: 'Aerospace part boxes, western wear and hat packaging, Stock Show awards, Alliance freight and museum print shipping.',
+  lede: `<p>Fort Worth calls itself the place where the West begins, and its packaging reflects both halves of that. One order is for boot boxes and rodeo award cases. The next is for a precision part going to an aircraft line a few miles away.</p>
+<p>Those buyers want very different boxes. What they share is a low tolerance for a box that arrives looking like it lost a fight.</p>`,
   layout: 'form-at-end',
   sections: [
     {
-      h2: 'Feed, seed and seasonal bulk',
-      html: `<p>Agricultural packaging is bought seasonally in large single orders, which makes ordering rhythm as important as specification. Committing to an annual quantity gets the volume price; a call-off schedule means the boxes arrive before the season rather than sitting through months of humidity in a barn.</p>
-<p>For the boxes themselves, <a href="/product/cardboard-bulk-shipping-trays/">bulk shipping trays</a> cover most of the volume, stacking in layers without crushing what sits beneath.</p>
-<p>Where a load fills the footprint rather than sitting in layers, <a href="/product/cardboard-corrugated-pallet-boxes/">corrugated pallet boxes</a> carry it as one container instead.</p>
-<p>Hand holes are near-universal on this work and need positioning high on the side wall, away from the corner posts that carry the stack.</p>`,
+      h2: 'Aerospace parts and the paperwork that rides with them',
+      html: `<p>Military aircraft assembly and helicopter manufacturing anchor a wide supplier base across Tarrant County. Machine shops, finishers and distributors all ship parts into those lines, and the receiving docks are strict about what arrives.</p>
+<p>Aviation parts are often irregular, with fittings that stick out and finishes that cannot be scratched. Protrusions are where punctures happen, so the insert has to be built around the fittings, not just the outline of the part. Paperwork usually travels with the part, so a document pocket on the box is part of the design.</p>
+<ol>
+  <li><strong>Send a sample part or a drawing</strong> with the fittings marked.</li>
+  <li><strong>Approve a structural sample</strong> before any print is added.</li>
+  <li><strong>Run a drop and vibration check</strong> with a real part inside.</li>
+  <li><strong>Lock the dieline on file</strong> so every reorder matches the qualified box.</li>
+</ol>
+<p>For small parts that ship several to a carton, <a href="/product/cardboard-partitioned-insert-boxes/">partitioned insert boxes for small parts</a> give each piece its own cell.</p>`,
     },
     {
-      h2: 'Aviation and precision components',
-      html: `<p>Aviation parts are the demanding case: valuable, often irregular, frequently with protruding fittings, and shipped with documentation attached.</p>
-<p>The specification that works is a fitted insert rather than a heavier box. Protrusions are where punctures happen — flat faces rarely fail — so the insert has to account for the fittings specifically rather than just the bounding box. For traceability, approved dielines stay on file so every reorder is identical.</p>
-<p>Dense components concentrate weight into a small footprint, which is the opposite of what a general-purpose carton is built for. <a href="/product/cardboard-industrial-parts-packaging/">Industrial parts packaging</a> is graded for the load rather than the volume.</p>
-<p>How the cavities inside it are dimensioned decides whether the part arrives marked, and <a href="/resources/cardboard-box-inserts-guide/">the insert guide</a> works through that sizing.</p>`,
+      h2: 'Boots, hats and western wear',
+      html: `<p>Fort Worth has long been home to boot makers and western outfitters, and the Stockyards keep a steady trade in hats, belts and saddlery. These goods sell on presentation, and they ship to customers who expect them to arrive perfect.</p>
+<ul>
+  <li><strong>Boots</strong> need a box deep enough for the shaft to stand without bending, with a tissue wrap or a shaper inside.</li>
+  <li><strong>Felt and straw hats</strong> need a round box that holds the brim flat and keeps weight off the crown.</li>
+  <li><strong>Belts and buckles</strong> ship best coiled in a shallow lidded box with a card insert.</li>
+  <li><strong>Saddle pads and tack</strong> are bulky but light, so size the carton to the item to avoid paying to ship air.</li>
+</ul>
+<p>Hat damage is almost always a crushed crown. <a href="/product/round-cardboard-boxes/">Round cardboard boxes for hats</a> carry the load on the rim so the crown never takes the weight of the stack.</p>`,
     },
     {
-      h2: 'Getting the weight right',
-      html: `${specTable('What each weight band needs', ['Gross weight', 'Board', 'Closure'], [
-  ['Up to 30 lb', 'Single wall, 32 ECT', 'Taped regular slotted carton'],
-  ['30–65 lb', 'Double wall, 48 ECT', 'H-taped, reinforced handles if carried'],
-  ['65–120 lb', 'Triple wall, 90+ ECT', 'Full overlap base'],
-  ['Above 120 lb', 'Corrugated crate', 'Strapped to a pallet'],
+      h2: 'Stock Show season',
+      html: `<p>The Fort Worth Stock Show and Rodeo runs for several weeks from mid-January. Exhibitors, vendors and sponsors all need packaging at once: buckles and trophies for winners, retail boxes for vendor booths, and sponsor gift boxes for hospitality suites.</p>
+<p>The timing is the trap. Orders placed in early December run into the holiday slowdown, and anything approved after that lands close to opening day. Brief the job in November, approve artwork before Thanksgiving, and the boxes are on hand with time to pack.</p>
+<p>Award buckles and engraved pieces need a box that looks worthy of the win. <a href="/product/cardboard-presentation-boxes/">Presentation boxes for awards and buckles</a> hold the piece on a fitted insert so it shows well when the lid comes off.</p>`,
+    },
+    {
+      h2: 'Freight through Alliance',
+      html: `<p>BNSF Railway is headquartered in Fort Worth, and the Alliance area to the north combines an intermodal rail yard, an industrial airport and a large cluster of distribution centers. Freight leaving through Alliance often changes mode more than once.</p>
+<p>Each mode stresses a carton differently, so the specification should follow the toughest leg of the trip.</p>
+${specTable('What each freight mode asks of a box', ['Mode', 'Main stress', 'What to specify'], [
+  ['<strong>Intermodal rail</strong>', 'Long shocks from coupling and slack', 'Tight load, voids filled, strapped pallet'],
+  ['<strong>Truckload</strong>', 'Stack pressure over long runs', 'ECT sized to the full pallet height'],
+  ['<strong>Air cargo</strong>', 'Charged on dimensions', 'Box cut close to the product'],
+  ['<strong>Parcel from a DC</strong>', 'Drops and conveyor impacts', 'Fitted insert, strong corners'],
 ])}
-<p>The commonest error is specifying to the total weight when the load is concentrated. A dense part resting on one corner fails well below the box rating — an insert that spreads the load is the fix.</p>`,
+<p>For bulk loads that ride the rail yard, <a href="/product/cardboard-corrugated-pallet-boxes/">corrugated pallet boxes for intermodal loads</a> ship as one unit strapped to the pallet.</p>`,
+    },
+    {
+      h2: 'Museum shops and fine art prints',
+      html: `<p>The Cultural District puts several major art museums within walking distance of each other, and their shops, along with local galleries and print studios, ship prints and posters to buyers across the country.</p>
+<p>Prints fail in two ways. They crease when mailed flat in a thin envelope, and they crush when a tube is too light for the parcel network. A thick-walled tube with snug end caps avoids both, and the tube should be a little longer than the rolled print so the edges do not touch the caps.</p>
+<p>Framed pieces are another matter. They need a box with corner protectors and a rigid face panel, and they should be packed so the glass never carries weight. For rolled work, <a href="/product/cardboard-poster-shipping-tubes/">poster shipping tubes for print orders</a> come in lengths matched to common print sizes.</p>`,
+    },
+    {
+      h2: 'Feed stores and ranch supply',
+      html: `<p>Ranch supply stores across the county still sell feed supplements, mineral blocks, veterinary products and fencing hardware. These are heavy, dense items that often sit in a barn or an open-sided shed before use.</p>
+<p>Dense goods concentrate weight in a small footprint, which is the opposite of what a general carton expects. Hand holes help staff carry them, but they must sit high on the side panel and away from the corners, which carry the stack. Order the season's quantity at once for the price, and schedule delivery so the boxes arrive just before they are needed rather than sitting through a humid summer.</p>
+<p>Veterinary products and supplements add a labeling job to the strength job. Dose information and batch codes must stay readable after weeks in a dusty feed room, so a white printing panel on a kraft box is worth the small extra cost.</p>`,
+    },
+    {
+      h2: 'Airline supply and hangar spares',
+      html: `<p>American Airlines is headquartered in Fort Worth, and the airline and maintenance trade around the region moves a constant stream of spares, galley supplies and cabin items. Much of it ships between hangars and airports on tight turnaround times.</p>
+<p>Hangar packaging lives a hard life. A carton may be opened, checked and resealed several times before the part inside is fitted, and it may sit on a shelf in a hangar for months as a standby spare. That calls for a box that reopens cleanly, such as a lidded or tuck-front style, rather than one sealed with tape that tears the board.</p>
+<p>Clear labeling matters as much as strength. A printed panel for the part number, a serial number and an inspection stamp saves a technician from writing on the board, and it stays legible after repeated handling.</p>
+<p>Weight is the other variable. A carton of galley supplies is light and bulky, while a box of brake parts is small and dense. Specify each by how its load sits in the box rather than by total weight, because a concentrated load fails a carton well below its rating.</p>`,
     },
   ],
   faqHeading: 'Fort Worth packaging questions',
   faqs: [
-    { q: 'Where should hand holes go on a bulk agricultural box?', a: 'High on the side wall and away from the corners. Corner posts carry the stack, so cutting into them costs far more strength than cutting into a panel.' },
-    { q: 'How do I package a part with protruding fittings?', a: 'With an insert built around the fittings, not just around the bounding box. Protrusions are where punctures happen; flat faces rarely fail.' },
-    { q: 'Can I order a season\'s packaging in one run?', a: 'Yes, and it is usually cheapest. Commit to the annual quantity for the volume price and set a call-off schedule so boxes arrive before the season rather than months early.' },
-    { q: 'Why did a box fail below its rated weight?', a: 'Almost always because the load was concentrated rather than evenly distributed. Ratings assume even distribution; a dense part on one corner fails well under the figure.' },
-    { q: 'Do you keep dielines on file for traceable reorders?', a: 'Yes. Once approved, a structure stays on file so every reorder is identical and needs only a quantity.' },
-    { q: 'Where should hand holes go on a heavy agricultural sack box?', a: 'High on the side walls, away from the corners. The corner posts carry the stack, and a hole cut near them costs far more strength than the same hole placed centrally. The grade normally goes up one step to pay for whichever holes are needed.' },
-    { q: 'How is a part with protruding fittings packaged?', a: 'By building the insert around the fittings rather than the body. Protrusions concentrate the entire weight onto a small area of wall, which is why they puncture boxes that the flat faces would never trouble.' },
-    { q: 'Can a feed or seed supplier order one season at a time?', a: 'Yes, and it is the sensible way to buy here. The season\'s quantity sets the price and deliveries follow the schedule, so the shed is not full before the season starts.' },
-    { q: 'Why would a box fail below its stated weight rating?', a: 'Almost always because the load is concentrated rather than spread, or because the box was damp when it took the weight. The rating assumes an even load on dry board, and real shipments frequently satisfy neither condition.' },
-    { q: 'Are dielines kept on file for traceable reorders?', a: 'Yes. Every approved dieline is stored, and repeat runs are produced against the stored version. For precision components, that is what makes a second batch match the one that was qualified.' },
+    { q: 'How do I package a part with protruding fittings?', a: 'Build the insert around the fittings, not the outline of the part. Protrusions press the weight onto a small area of wall, and that is where punctures start.' },
+    { q: 'Do you keep dielines on file for traceable reorders?', a: 'Yes. Once a structure is approved it stays on file, so every repeat run matches the box that was qualified and a reorder only needs a quantity.' },
+    { q: 'What box keeps a cowboy hat from being crushed?', a: 'A round hat box that carries weight on its rim. The brim sits flat on the base and the crown never touches the lid.' },
+    { q: 'When should Stock Show packaging be ordered?', a: 'Brief it in November and approve artwork before Thanksgiving. That clears production before the holiday slowdown and puts boxes on hand well before mid-January.' },
+    { q: 'Why does intermodal freight damage boxes that trucks do not?', a: 'Rail cars bump and jolt as they couple and brake. Loose loads slide into each other, so fill voids, strap the pallet and keep the load tight.' },
+    { q: 'How long should a poster tube be?', a: 'A little longer than the rolled print, so the edges stay clear of the end caps. Choose a thick wall for anything going through the parcel network.' },
+    { q: 'Where should hand holes go on a heavy feed box?', a: 'High on the side panel and away from the corners. The corners carry the stack, so cutting there costs far more strength than cutting the middle of a panel.' },
+    { q: 'What does a small run of boot boxes cost?', a: 'Prices start at $0.20 a box, and the final figure depends on size, board, printing and quantity. The minimum is 100 boxes, with free shipping anywhere in the US.' },
+  ],
+  products: [
+    { path: '/product/cardboard-partitioned-insert-boxes/', note: 'Cell-divided cartons for Tarrant County machine shops shipping small finished aerospace parts that cannot be allowed to touch.' },
+    { path: '/product/round-cardboard-boxes/', note: 'Round hat boxes for western outfitters around the Stockyards, holding the brim flat and keeping weight off the crown.' },
+    { path: '/product/cardboard-shoe-boxes/', note: 'Tall boot boxes for Fort Worth boot makers and western retailers, deep enough for the shaft to stand straight.' },
+    { path: '/product/cardboard-presentation-boxes/', note: 'Fitted presentation cases for Stock Show and Rodeo award buckles, trophies and engraved sponsor gifts.' },
+    { path: '/product/cardboard-corrugated-pallet-boxes/', note: 'Bulk pallet boxes for distributors shipping through the Alliance intermodal yard, strapped and loaded as one unit.' },
+    { path: '/product/cardboard-poster-shipping-tubes/', note: 'Thick-walled tubes for Cultural District museum shops and print studios mailing rolled prints across the country.' },
+    { path: '/product/cardboard-drawing-roll-tubes/', note: 'Roll tubes for engineering drawings and technical documents moving between aerospace suppliers and assembly lines.' },
+    { path: '/product/cardboard-bulk-shipping-trays/', note: 'Low trays for ranch supply stores stacking dense feed supplements and mineral products without crushing the layer below.' },
   ],
   shop: [
     { path: '/product/cardboard-bulk-shipping-trays/', label: 'Bulk shipping trays' },
@@ -122,8 +211,9 @@ export const columbus: LocationPage = {
   description: 'Cardboard packaging for Columbus businesses — apparel fulfillment boxes, resealable mailers built for returns, and high-volume distribution ordering.',
   h1: 'Cardboard Boxes for Columbus',
   eyebrow: 'City',
-  summary: 'Apparel fulfillment, resealable mailers built around returns, and distribution ordering at real volume.',
-  lede: `<p>Columbus does an unusual amount of apparel fulfillment, and apparel has the highest return rate of any ecommerce category. That single fact should shape the packaging more than it usually does.</p>`,
+  summary: 'Test-market packaging runs, returns-ready apparel mailers, fragrance and candle boxes, campus moves and Rickenbacker freight.',
+  lede: `<p>Columbus has a long reputation as a test market. National chains try new products and new packaging here first, because the city's mix of ages, incomes and backgrounds looks a lot like the country as a whole.</p>
+<p>It is also home to some of the largest apparel, fragrance and footwear retailers in the US. That brings a lot of fulfillment, and apparel comes back more often than almost anything sold online. Both facts shape the boxes bought here.</p>`,
   layout: 'form-in-hero',
   facts: [
     { label: 'Minimum', value: '100 boxes' },
@@ -132,33 +222,86 @@ export const columbus: LocationPage = {
   ],
   sections: [
     {
-      h2: 'Designing packaging around returns',
-      html: `<p>A taped regular slotted carton cannot be resealed by a customer who has cut it open. They improvise, the parcel arrives back damaged, and it becomes a support conversation.</p>
-<p>A <a href="/product/cardboard-mailing-boxes/">mailer with a second adhesive strip</a> solves it entirely: the customer peels the second liner and reseals the same box. The unit cost premium over a taped carton is small, and in a category returning a meaningful share of orders it pays for itself in support time before it pays for itself in packaging.</p>
-<p>Two details matter. The second strip has to be far enough from the first that the flap still closes cleanly, and the return address panel should be printed rather than relying on a label the customer has to find.</p>`,
+      h2: 'Packaging for a test market',
+      html: `<p>A product trial needs packaging before anyone knows whether the product will last. Restaurant chains test menu items, retailers test new lines, and consumer brands test a new pack against the old one on the same shelf.</p>
+<p>That calls for short runs, several versions and fast changes. Digital printing is usually cheapest below about 500 units and needs no plates, so three designs of 200 each cost little more than one design of 600.</p>
+<ol>
+  <li><strong>Keep one structure</strong> and vary only the print, so the test measures the design, not the box.</li>
+  <li><strong>Print a small code</strong> on each version so returns and feedback can be traced.</li>
+  <li><strong>Order the smallest useful run</strong> of each, from 100 boxes.</li>
+  <li><strong>Move the winner to offset or flexo</strong> once volume passes about 500.</li>
+</ol>
+<p>The trade-offs between processes are set out in <a href="/resources/custom-box-printing-methods/">our guide to custom box printing methods</a>.</p>`,
+    },
+    {
+      h2: 'Designing apparel packaging around returns',
+      html: `<p>A taped carton cannot be resealed by a customer who has cut it open. They improvise with whatever tape they have, the parcel comes back damaged, and it turns into a support ticket.</p>
+<p>A <a href="/product/cardboard-mailing-boxes/">mailer with a second adhesive strip</a> solves that. The customer peels the second liner and closes the same box. The added cost is small, and in a category with frequent returns it pays for itself in support time alone.</p>
+<p>Two details matter. The second strip must sit far enough from the first that the flap still closes cleanly. The return address panel should be printed on the box, not left to a label the customer has to find.</p>`,
+    },
+    {
+      h2: 'Fragrance, candles and body care',
+      html: `<p>Some of the biggest names in home fragrance and body care are headquartered in Columbus, and a wide network of suppliers, designers and smaller brands has grown up around them. Their products share a set of packaging headaches.</p>
+<ul>
+  <li><strong>Glass jars</strong> need a partition or a die-cut cradle so they cannot knock together.</li>
+  <li><strong>Wax softens</strong> in a hot delivery van, so candles should sit upright with the lid held down.</li>
+  <li><strong>Pumps and sprays</strong> need a snug fit so the nozzle does not take the weight of a drop.</li>
+  <li><strong>Gift sets</strong> need an insert that holds several sizes in a fixed layout.</li>
+</ul>
+<p>Most of this category sells on a shelf as well as online, so the retail box and the shipping box are often the same box. <a href="/product/cardboard-candle-boxes/">Cardboard candle boxes with jar inserts</a> handle both jobs.</p>`,
     },
     {
       h2: 'Fulfillment box ladders',
-      html: `<p>At fulfillment volume the box ladder matters more than any individual box. Every additional size is a decision the packer makes, a SKU that misses a volume break, and shelf space in the pick area.</p>
-<p>Three or four sizes covering roughly a quarter of orders each is where most apparel operations land. Because carriers bill on dimensional weight, a shallow rectangle beats a cube for folded garments on both fit and freight. <a href="/resources/cardboard-box-sizes-guide/">The sizes guide</a> covers drawing the cut lines from real order data.</p>`,
+      html: `<p>At fulfillment volume, the set of box sizes matters more than any one box. Every extra size is a decision for the packer, another item that misses a volume break, and more shelf space in the pick area.</p>
+<p>Most apparel operations settle on three or four sizes. Because carriers bill on dimensional weight, a shallow rectangle beats a cube for folded garments on both fit and freight.</p>
+${specTable('A typical apparel box ladder', ['Size', 'What it carries', 'Share of orders to aim for'], [
+  ['<strong>Flat small</strong>', 'One folded top or accessory', 'About a quarter'],
+  ['<strong>Flat medium</strong>', 'Two or three garments', 'About a quarter'],
+  ['<strong>Deep medium</strong>', 'Shoes, outerwear, bundles', 'About a quarter'],
+  ['<strong>Large</strong>', 'Multi-item and heavy coats', 'The remainder'],
+])}
+<p>Draw the cut lines from real order data rather than guesswork. <a href="/resources/cardboard-box-sizes-guide/">The cardboard box sizes guide</a> shows how.</p>`,
     },
     {
-      h2: 'Buying at distribution scale',
-      html: `<p>Above roughly 10,000 units, board is bought at mill rates and scheduled call-off delivery becomes available — commit to the annual quantity, take it monthly. That matters in fulfillment, where pick-area space is genuinely scarce. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale ordering</a> covers the terms.</p>`,
+      h2: 'Burger chains and their test kitchens',
+      html: `<p>Two well-known burger chains are headquartered in the Columbus area, and the city's food scene tests new menu items constantly. A new sandwich or side often needs its own box, printed in a short run for a handful of stores.</p>
+<p>Food packaging for a trial has to work in a real kitchen from day one. It must fold fast during a rush, hold heat without going soggy, and carry the right information for the customer. The print can be simple, but the structure has to be right the first time.</p>
+<p>Vents are the detail that gets missed. A closed box traps steam, and steam turns a crisp product limp within minutes. Small vent holes on the lid let moisture out without letting heat escape too quickly.</p>
+<p>If the item goes national, the same structure moves to a long offset or flexo run with no redesign. That is the main reason to test in the final structure rather than a stock box.</p>`,
+    },
+    {
+      h2: 'Campus move-in and move-out',
+      html: `<p>Ohio State has one of the largest single campuses in the country, and the neighborhoods around it turn over in a rush every August and May. Apartment managers, storage businesses and student services buy boxes by the hundred ahead of both weeks.</p>
+<p>Student moves are short, hand-carried and often done without a cart. That makes a built-in handle and a modest size more useful than extra board strength. Boxes that fold flat also let a storage business hold stock through the quiet months. A printed checklist on the side helps a first-time mover pack in the right order.</p>
+<p>Orders for August should be placed by early July, since freight across the region gets busy late in summer. <a href="/product/cardboard-boxes-with-handle/">Cardboard boxes with carry handles</a> are the most requested style for campus moves.</p>`,
+    },
+    {
+      h2: 'Freight through Rickenbacker',
+      html: `<p>Rickenbacker, on the south side of the city, combines a cargo airport with a large rail intermodal terminal and a ring of distribution centers. Many Columbus fulfillment operations receive inbound stock through it and ship outbound parcels from buildings nearby.</p>
+<p>The mix of air cargo and rail means inbound stock arrives in very different condition. Air freight tends to arrive light and well protected, while containers off the rail terminal may have shifted over a long trip. Receiving teams often repack the rail stock into fresh cartons before it goes to the pick shelves.</p>
+<p>Pick-area space in those buildings is scarce. Above roughly 10,000 units a year, it pays to agree an annual quantity for the price and take delivery monthly, so boxes arrive as they are used. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale cardboard box ordering terms</a> cover how the scheduled deliveries work.</p>`,
     },
   ],
   faqHeading: 'Columbus fulfillment questions',
   faqs: [
-    { q: 'What makes a box resealable for returns?', a: 'A second adhesive strip on the closing flap, positioned far enough from the first that the flap still closes cleanly. The customer peels the liner and reseals the same box.' },
-    { q: 'Is a resealable mailer worth the extra cost?', a: 'In apparel, almost always. Return rates are high enough that the saving in support time and damaged return parcels outweighs the unit premium quickly.' },
-    { q: 'Why does apparel end up in shallow boxes?', a: 'Because a folded garment is flat and a cube is not. Matching the box to the shape removes empty volume, and since carriers bill on volume the saving repeats on every order rather than appearing once.' },
-    { q: 'How many box sizes should a fulfillment operation carry?', a: 'Three or four, each covering roughly a quarter of orders. Every extra size is a packer decision, a missed volume break and shelf space in the pick area.' },
-    { q: 'Can you deliver on a monthly schedule?', a: 'Yes, through scheduled call-off. Commit to an annual quantity for the volume price and take delivery monthly, which keeps pick-area space free.' },
-    { q: 'What makes a mailer genuinely resealable rather than merely reusable?', a: 'A second adhesive strip and a tear line placed so the box still closes after the first opening. Without the second strip a customer is taping it shut, which is the point at which most returns get packed badly.' },
-    { q: 'Does a returns-friendly box cost more overall?', a: 'Usually less. The strip and tear line add a few cents; a returns process that needs a second box adds a whole box plus the labor to pack it. The maths favors the strip in almost any operation with a real return rate.' },
-    { q: 'How many sizes should a fulfillment box ladder hold?', a: 'Enough that most shipments fill their box and few enough that no size runs in small quantities. A week of shipment dimensions shows both ends of that — the sizes shipping half empty, and the sizes barely used.' },
-    { q: 'Why does apparel end up in shallow boxes rather than cubes?', a: 'Because folded clothing is wide and flat, and a cube lets the stack shift and crease. A shallow box sized to the folded footprint also bands lower on dimensional weight, so it costs less to ship as well as arriving better.' },
-    { q: 'Can deliveries follow a monthly schedule rather than arriving at once?', a: 'Yes. Agree the annual quantity for the price and take delivery monthly. Tell us the pattern at quote stage, because the schedule is priced into the freight rather than the unit cost.' },
+    { q: 'What makes a mailer resealable for returns?', a: 'A second adhesive strip on the closing flap, placed far enough from the first that the flap still closes cleanly. The customer peels the liner and closes the same box.' },
+    { q: 'Is a returns-friendly mailer worth the extra cost?', a: 'In apparel, almost always. The strip adds a few cents, while a return that needs a new box adds a whole box plus the labor to pack it.' },
+    { q: 'Why does apparel ship in shallow boxes rather than cubes?', a: 'Folded clothing is wide and flat. A shallow box sized to the fold stops the stack shifting and sits lower on dimensional weight, so it ships for less.' },
+    { q: 'How do I run a packaging test with several designs?', a: 'Keep one box structure and vary only the print. Digital printing needs no plates, so several short runs of 100 or more cost little more than one run.' },
+    { q: 'How should candles be packed for hot delivery vans?', a: 'Upright, with the lid held down and the jar held still by a partition or cradle. Softened wax shifts if the jar can tilt.' },
+    { q: 'When should boxes for August move-in be ordered?', a: 'By early July. Production takes 7 to 10 business days after artwork approval, and regional freight gets busier as summer ends.' },
+    { q: 'Can deliveries follow a monthly schedule?', a: 'Yes. Agree an annual quantity for the volume price and take delivery monthly, which keeps pick-area space free. Tell us the pattern at quote stage.' },
+    { q: 'How many box sizes should a fulfillment operation carry?', a: 'Usually three or four, each covering a good share of orders. A few weeks of real order dimensions show which sizes earn their place.' },
+  ],
+  products: [
+    { path: '/product/cardboard-mailing-boxes/', note: 'Resealable mailers with a second adhesive strip for Columbus apparel brands, so customers can send returns back in the same box.' },
+    { path: '/product/cardboard-candle-boxes/', note: 'Jar-holding candle boxes for the home fragrance brands and suppliers clustered around the city\'s big fragrance retailers.' },
+    { path: '/product/cardboard-perfume-sleeve-boxes/', note: 'Printed sleeves for fine fragrance and body mist bottles that sell on a shelf and ship online in one pack.' },
+    { path: '/product/cardboard-soap-packaging/', note: 'Retail cartons for bar soap and body care lines being trialed in Columbus stores before a national launch.' },
+    { path: '/product/cardboard-shoe-boxes/', note: 'Footwear boxes for the city\'s shoe retailers and brands, sized for fulfillment ladders and fast returns processing.' },
+    { path: '/product/cardboard-burger-boxes/', note: 'Short-run burger boxes for quick-service chains testing new menu items and packaging designs in the Columbus market.' },
+    { path: '/product/cardboard-boxes-with-handle/', note: 'Handled boxes for apartment managers and storage firms around Ohio State during the August move-in and May move-out rush.' },
+    { path: '/product/cardboard-pop-display-boxes/', note: 'Point-of-purchase displays for brands running in-store product trials, printed in short runs for each test version.' },
   ],
   shop: [
     { path: '/product/cardboard-mailing-boxes/', label: 'Resealable mailers' },
@@ -178,40 +321,86 @@ export const charlotte: LocationPage = {
   description: 'Cardboard packaging for Charlotte businesses — corporate gift and welcome kit boxes, textile and apparel packaging, and regional distribution ordering.',
   h1: 'Cardboard Boxes for Charlotte',
   eyebrow: 'City',
-  summary: 'Corporate gifting and welcome kits, textile packaging, and regional distribution at sensible volumes.',
-  lede: `<p>Charlotte's concentration of corporate head offices produces a steady, distinctive demand: welcome kits, client gifts and event boxes, usually in the low hundreds, usually on a fixed date, and usually judged on how they look when opened.</p>`,
+  summary: 'Welcome kits and client gifts for head offices, bank records and awards, motorsport parts and merchandise, and big-box vendor cases.',
+  lede: `<p>Charlotte is one of the largest banking centers in the country, and the head offices clustered uptown produce a steady, distinctive demand: welcome kits, client gifts and event boxes, usually in the low hundreds, usually on a fixed date, and judged on how they look when opened.</p>
+<p>Around that sits a very different trade. The race shops north of the city ship parts and merchandise all year, and suppliers to national retailers based nearby need cases that meet strict receiving rules.</p>`,
   layout: 'form-after-first-section',
   sections: [
     {
-      h2: 'Corporate gifting and welcome kits',
-      html: `<p>A kit box is a presentation problem with a logistics problem attached. It has to hold several unlike items in a fixed arrangement, survive shipping, and look deliberate when the lid comes off.</p>
-<p>The insert does nearly all of that work. A die-cut corrugated insert with a cavity per item keeps the arrangement intact and is far cheaper than the foam alternative — and it recycles with the box, which corporate buyers increasingly ask about.</p>
-<p>For onboarding and employee kits, <a href="/product/cardboard-welcome-kit-boxes/">welcome kit boxes with fitted inserts</a> make every box open the same way.</p>
-<p>Client gifting asks the same structure to look more considered than it costs, which is what <a href="/product/cardboard-corporate-gift-packaging/">corporate gift packaging</a> is finished for.</p>
-<p>For quantities in the low hundreds, digital printing is the right process: no plate cost, and the artwork can be personalized or versioned without penalty.</p>`,
+      h2: 'Welcome kits and client gifts for head offices',
+      html: `<p>A kit box is a presentation problem with a shipping problem attached. It has to hold several unlike items in a fixed layout, survive a courier, and look deliberate when the lid comes off.</p>
+<p>The insert does most of that work. A die-cut insert with a cavity for each item keeps the layout intact and costs far less than foam. It also recycles with the box, which corporate buyers increasingly ask about.</p>
+<p>The finish sets the tone. A kraft outer with a single-ink logo reads as practical and modern, while a rigid box with a soft-touch wrap reads as a keepsake. Many firms use the first for new hires and the second for senior clients, with the same insert layout inside both.</p>
+<p>For quantities in the low hundreds, digital printing is the right process. There are no plates, and the artwork can be versioned by department or event without penalty. For onboarding programs, <a href="/product/cardboard-welcome-kit-boxes/">welcome kit boxes with fitted inserts</a> make every kit open the same way.</p>`,
     },
     {
-      h2: 'Textiles and apparel',
-      html: `<p>The region's textile heritage still shows in the volume of apparel packaging bought here. The recurring points are the same as anywhere: a shallow rectangle rather than a cube for folded goods, and a resealable closure if the goods sell direct to consumers.</p>
-<p>Where garments are shipped in bulk to retailers rather than to consumers, the specification shifts to stacking — Edge Crush Test rather than puncture resistance — and <a href="/product/cardboard-shelf-ready-packaging/">shelf-ready cases</a> if the retailer requires them.</p>`,
+      h2: 'Plan the gift date backward',
+      html: `<p>Most corporate gifting has a fixed date: a new hire's first day, a client event, a year-end thank-you. The box is the part that sets the lead time, so plan from the delivery date back.</p>
+<ol>
+  <li><strong>List the contents</strong> with the size and weight of each item.</li>
+  <li><strong>Agree the structure and insert</strong>, ideally with a plain sample in hand.</li>
+  <li><strong>Approve print artwork.</strong> Free design support helps if the brand team is busy.</li>
+  <li><strong>Allow 7 to 10 business days</strong> for production after approval.</li>
+  <li><strong>Leave time to pack.</strong> Assembling several hundred kits by hand takes days, not hours.</li>
+</ol>
+<p>Year-end gifting is the busiest window, so briefs sent in September land far more comfortably than briefs sent in November. <a href="/design-your-box/">Our online box design tool</a> lets a team mock up the outer before a call.</p>`,
     },
     {
-      h2: 'Regional distribution',
-      html: `<p>Charlotte's position makes it a natural distribution point for the Carolinas and beyond, which brings the usual consolidation opportunity: fewer box sizes, each bought at a better price. <a href="/resources/reduce-packaging-and-shipping-costs/">The cost guide</a> ranks the levers.</p>`,
+      h2: 'Banking records, awards and compliance',
+      html: `<p>Banks and financial firms uptown ship far more paper than their size suggests: signed agreements, archived files and recognition awards. Each has a specific need.</p>
+${specTable('What financial offices ship and how', ['Item', 'Packaging', 'Why'], [
+  ['<strong>Signed originals</strong>', 'Rigid flat mailer', 'Documents must not fold or crease'],
+  ['<strong>Archived files</strong>', 'Lidded records box', 'Stacks on standard shelving, reopens cleanly'],
+  ['<strong>Employee awards</strong>', 'Certificate holder or folder', 'Presents well at a ceremony'],
+  ['<strong>Branch materials</strong>', 'Printed mailer', 'Clear routing panel for internal mail'],
+])}
+<p>Compliance teams often want tamper-evident closures on anything that leaves the building with sensitive paper inside. A tear strip shows at a glance whether a box was opened. For recognition programs, <a href="/product/cardboard-certificate-holders/">cardboard certificate holders for awards</a> keep certificates flat and presentable.</p>`,
+    },
+    {
+      h2: 'Race shops and motorsport merchandise',
+      html: `<p>The NASCAR Hall of Fame sits in uptown Charlotte, the speedway is just up the road in Concord, and a large share of the sport's teams build cars in the Concord and Mooresville area. That makes the region a year-round center for racing parts and fan merchandise.</p>
+<ul>
+  <li><strong>Race parts</strong> move between shop and track every week, often in reusable cartons with fitted inserts.</li>
+  <li><strong>Die-cast collectibles</strong> sell on display, so a window box that shows the car matters as much as protection.</li>
+  <li><strong>Race weekend merchandise</strong> is a short run on a fixed date, with artwork that often arrives late.</li>
+  <li><strong>Sponsor kits</strong> go out to partners and hospitality guests, and they are judged like a corporate gift.</li>
+</ul>
+<p>Race parts are the tougher job. A shop may send the same set of components to the track and back dozens of times a season, so the carton needs a fitted insert, a lid that reopens without tearing, and a printed panel for part numbers. Board that survives that cycle for a full season costs less than replacing cheaper boxes every few weeks.</p>
+<p>Collectors keep the packaging, so a scuffed box lowers the value of what is inside. <a href="/product/cardboard-display-window-boxes/">Display window boxes for collectibles</a> hold the model in place behind a clear panel.</p>`,
+    },
+    {
+      h2: 'Field kits for energy and industrial companies',
+      html: `<p>Charlotte is also home to the head offices of a major electric utility and several large industrial and steel companies. Their field operations use a surprising amount of packaging, most of it for kits rather than products.</p>
+<p>Line crews, plant staff and contractors receive safety gear, first aid supplies and tool sets in standard kits. After a major storm, utilities stage extra crews quickly, often with help from other states, and every arriving worker needs the same kit at once. A printed box with a contents list makes a missing item obvious before the kit leaves the staging yard.</p>
+<p>These kits are stored for long periods and then used in a hurry, so the box must stay square in storage and open without a knife. A tuck lid or a tear strip works better than tape. Stock is usually ordered once and topped up in smaller batches, and the 100-box minimum makes those top-ups practical. <a href="/product/cardboard-ppe-packaging-boxes/">PPE packaging boxes for field crews</a> suit gloves, glasses and hearing protection.</p>`,
+    },
+    {
+      h2: 'Supplying big-box retail',
+      html: `<p>A national home improvement chain is headquartered in Mooresville, and many of its vendors, along with suppliers to other large retailers, are based in the Charlotte region. Selling into a big-box chain means meeting its receiving rules exactly.</p>
+<p>Those rules cover case size, label position, pallet pattern and sometimes a shelf-ready format that opens straight onto the shelf. Every chain's guide is different, and a shipment that misses it can be refused or charged back.</p>
+<p>Home improvement goods add their own problems. Hardware, fixtures and garden products are heavy for their size, and they are often stacked high in a warehouse aisle. The case must hold its shape at the bottom of that stack, and a shelf-ready tray must tear away cleanly without leaving ragged edges on a display. Send the retailer's packaging guide with the enquiry and we build to it. <a href="/product/cardboard-shelf-ready-packaging/">Shelf ready packaging for retail vendors</a> is the most common format on these jobs.</p>`,
     },
   ],
   faqHeading: 'Charlotte packaging questions',
   faqs: [
-    { q: 'What holds a multi-item gift kit in place?', a: 'A die-cut corrugated insert with a cavity per item. It keeps the arrangement intact through shipping, costs far less than foam, and recycles with the box.' },
-    { q: 'Can gift boxes be personalized per recipient?', a: 'With digital printing, yes — there is no plate, so each box in a run can differ. It is one of the few genuine advantages digital has over offset.' },
-    { q: 'What quantity suits a corporate gifting run?', a: 'Anything from 100 upwards. Digital printing makes low hundreds economic, which is where most corporate kit projects sit.' },
-    { q: 'How should bulk apparel ship to a retailer?', a: 'Specified against stacking rather than puncture — Edge Crush Test is the number — and in shelf-ready format if the retailer requires it. Send their spec sheet and we build to it.' },
-    { q: 'What is the lead time on a corporate kit?', a: 'Eight to ten business days from artwork approval, plus delivery. If the kit has to land on a specific day, tell us at quote stage and we will confirm the date before you commit rather than after.' },
-    { q: 'What holds a multi-item kit in place without foam?', a: 'A die-cut corrugated insert with a cavity per item. It costs less than foam, recycles with the box, and holds a fixed arrangement so every kit opens the same way — which matters more for a gift than the cushioning does.' },
-    { q: 'Can individual kits be personalized for each recipient?', a: 'The printed box cannot economically change per recipient, but the contents and an inserted card can. Where names must appear on the box, digital printing makes short variable runs possible at a cost that rises quickly with the number of variants.' },
-    { q: 'What quantity makes a corporate gifting run worthwhile?', a: 'From 100 upward. Below a few hundred the unit price is dominated by setup, so the practical question is usually whether one design across all recipients beats several smaller runs — and it usually does.' },
-    { q: 'What case information does a retail buyer expect on the outer?', a: 'A case count, a gross weight and a scannable code, positioned where that chain expects to find them. The content is near-universal and the placement is not, so send the receiving guide with your artwork rather than after the first delivery.' },
-    { q: 'Can a kit insert be changed without re-tooling the outer box?', a: 'Yes, and it is the cheaper way to vary a gifting program. The outer stays on one dieline while the insert is re-cut for each contents list, so a seasonal change costs an insert rather than a box.' },
+    { q: 'What holds a multi-item gift kit in place without foam?', a: 'A die-cut insert with a cavity for each item. It costs less than foam, recycles with the box, and keeps a fixed layout so every kit opens the same way.' },
+    { q: 'Can gift boxes change design by department or event?', a: 'Yes. Digital printing needs no plates, so several versions in one order cost little extra. Names on each box are possible but add cost with every variant.' },
+    { q: 'What quantity makes sense for a corporate gifting run?', a: 'From 100 boxes upward. Most corporate kit projects sit in the low hundreds, where digital printing is the most economical process.' },
+    { q: 'How early should year-end corporate gifts be briefed?', a: 'September is comfortable. Production takes 7 to 10 business days after artwork approval, and assembling hundreds of kits by hand adds days on top.' },
+    { q: 'Can a document box show whether it has been opened?', a: 'Yes. A tear strip closure breaks when the box is opened and cannot be resealed invisibly, which suits sensitive paper leaving an office.' },
+    { q: 'How are die-cast collectibles protected without hiding them?', a: 'With a window box and a fitted insert. The model is held still behind the clear panel, so it shows on display and does not move in transit.' },
+    { q: 'What case information does a retail buyer expect on the outer?', a: 'Usually a case count, a gross weight and a scannable code, placed where that chain specifies. Send the receiving guide with your artwork.' },
+    { q: 'Can a kit insert change without changing the outer box?', a: 'Yes, and it is the cheaper way to vary a gifting program. The outer stays on one dieline while the insert is re-cut for each contents list.' },
+  ],
+  products: [
+    { path: '/product/cardboard-welcome-kit-boxes/', note: 'Onboarding kit boxes with fitted inserts for the banks and head offices uptown that bring on new staff year-round.' },
+    { path: '/product/cardboard-corporate-gift-packaging/', note: 'Client gift boxes for Charlotte financial and professional firms, finished to look considered at year-end and after big deals.' },
+    { path: '/product/cardboard-luxury-magnet-boxes/', note: 'Magnetic-close rigid boxes for executive gifts and sponsor hospitality packs that recipients tend to keep.' },
+    { path: '/product/cardboard-certificate-holders/', note: 'Flat certificate holders for bank recognition programs, licensing milestones and employee award ceremonies.' },
+    { path: '/product/cardboard-display-window-boxes/', note: 'Window boxes for die-cast race cars and motorsport collectibles sold at the Hall of Fame, race weekends and online.' },
+    { path: '/product/cardboard-keychain-boxes/', note: 'Small printed boxes for race-team keychains, pins and fan souvenirs sold in short runs around race weekends.' },
+    { path: '/product/cardboard-ppe-packaging-boxes/', note: 'Printed PPE kit boxes for utility line crews and industrial field teams staged quickly after major storms.' },
+    { path: '/product/cardboard-shelf-ready-packaging/', note: 'Shelf-ready cases for regional vendors supplying big-box home improvement chains with strict receiving rules.' },
   ],
   shop: [
     { path: '/product/cardboard-welcome-kit-boxes/', label: 'Welcome kit boxes' },
@@ -231,42 +420,89 @@ export const indianapolis: LocationPage = {
   description: 'Cardboard packaging for Indianapolis businesses — boxes sized for air freight rate bands, pharmaceutical distribution cartons, and event and sports merchandise.',
   h1: 'Cardboard Boxes for Indianapolis',
   eyebrow: 'City',
-  summary: 'Boxes sized against air freight bands, pharmaceutical distribution cartons, and short-run event merchandise.',
-  lede: `<p>A large share of what leaves Indianapolis goes by air, and air freight punishes volume harder than any other mode. That makes box dimensions — not board grade — the decision that moves the bill.</p>`,
+  summary: 'Race-month merchandise, tabletop game boxes, convention freight, overnight hub sizing, logistics parks and sports awards.',
+  lede: `<p>Indianapolis runs on events and freight. May belongs to the 500, summer brings one of the biggest tabletop gaming conventions in the world, and the convention center downtown hosts trade shows most weeks of the year.</p>
+<p>Underneath that, the city is a freight crossroads, with four interstates meeting and a major overnight air hub at the airport. Many local packaging questions come down to hitting a date or hitting a freight band.</p>`,
   layout: 'form-at-end',
   sections: [
     {
-      h2: 'Why a dimension beats a discount here',
-      html: `<p>Air carriers charge on whichever is greater: the actual weight, or a volume figure derived from the box dimensions. For most of what leaves this city the volume figure wins, which means the box is billed for space rather than for contents.</p>
-<p>What follows from that is unintuitive. Negotiating five per cent off the box price moves almost nothing. Removing an inch from each dimension moves the freight bill on <em>every parcel, permanently</em> — and the freight bill is usually the larger number by a wide margin.</p>
-<p>Two things make that saving available. The first is that our boxes carry no premium for a non-standard size, because each one is cut to a dieline built for your measurements — so there is no reason to round up to a stock size. The second is that dimensional weight is calculated on external dimensions, which are larger than the internal ones you specify by roughly twice the board thickness on each axis, plus any tape overlap. Build to the band with that allowance and you sit inside it; forget it and you land just outside.</p>
-<p>Send us a week of shipment dimensions and your carrier's band table and we will design the ladder around both. <a href="/product/custom-size-cardboard-boxes/">Custom size boxes</a> cost no more for being non-standard, because every box is cut to its own dieline.</p>
-<p>The method behind that ladder — how many sizes are worth carrying, and where each one pays for itself — is set out in <a href="/resources/reduce-packaging-and-shipping-costs/">our guide to reducing packaging costs</a>.</p>`,
+      h2: 'Race month merchandise',
+      html: `<p>The Indianapolis 500 turns the whole of May into a selling season. Teams, sponsors, souvenir sellers and local shops all need packaged merchandise on hand before practice starts, and none of it can arrive after race day.</p>
+<p>Race merchandise is a short run with a fixed deadline and artwork that often changes late, when a driver or sponsor lineup is confirmed. Digital printing handles all three: no plate cost at 100 units, and files can change until close to production.</p>
+<ol>
+  <li><strong>Lock the box structure in March</strong>, even if the design is not final.</li>
+  <li><strong>Send final artwork in early April</strong> once lineups are known.</li>
+  <li><strong>Allow 7 to 10 business days</strong> for production, then shipping.</li>
+  <li><strong>Have stock on hand</strong> before the track opens for practice.</li>
+</ol>
+<p>Where several designs share one product, keep a single box and change only a printed <a href="/product/cardboard-sleeve-packaging/">cardboard sleeve for each design</a>.</p>`,
     },
     {
-      h2: 'Pharmaceutical distribution',
-      html: `<p>Distribution cartons for regulated products have to reproduce identically batch after batch. Offset lithography with a mixed spot ink does that; digital simulation drifts slightly between runs. A coated white board holds small regulated type better than kraft.</p>
-<p>Regulated cartons carry no tolerance for variation between runs, which is why <a href="/product/cardboard-pill-packaging-boxes/">pill packaging boxes</a> are produced against a dieline that stays on file once approved.</p>
-<p>Devices add a physical requirement on top of the print one, where an inner box is suspended inside an outer with a measured gap. <a href="/product/cardboard-medical-device-packaging/">Medical device packaging</a> is built to that arrangement.</p>`,
+      h2: 'Engineering shops in Speedway',
+      html: `<p>The town of Speedway, wrapped around the track, is home to race teams, chassis and engine specialists, and a long list of small engineering firms that grew out of the sport. They ship parts all year, not just in May.</p>
+<p>Racing parts are light, expensive and often carbon fiber or machined aluminum. Carbon edges chip if they touch a box wall, and machined faces mark easily. A die-cut insert that holds the part by its strongest points is the usual answer, with a printed label panel for the part and revision number.</p>
+<p>Many of these parts travel to races across the country and come home again in the same box. Reusable cartons with tuck lids last a season where taped boxes last a trip. Because runs are small, often a few hundred boxes per part family, digital printing and the 100-box minimum suit this work well.</p>`,
     },
     {
-      h2: 'Event and sports merchandise',
-      html: `<p>Event merchandise is a short run on a fixed date with artwork that arrives late. Digital printing handles all three: no plate cost at 100 units, and the file can change until close to production.</p>
-<p>Where several designs are needed, keeping one box structure and varying a printed <a href="/product/cardboard-sleeve-packaging/">sleeve</a> avoids retooling for every variant.</p>`,
+      h2: 'Tabletop game publishers',
+      html: `<p>Gen Con brings tens of thousands of gamers to downtown Indianapolis each summer, and a community of small game publishers, designers and retailers has grown up around it. Their packaging needs are unusual.</p>
+<ul>
+  <li><strong>Game boxes</strong> are usually rigid lid-and-base styles that must survive years on a shelf.</li>
+  <li><strong>Component trays</strong> keep cards, tokens and dice sorted so the game is ready to play.</li>
+  <li><strong>Card decks</strong> need tight tuck boxes that do not scuff the edges.</li>
+  <li><strong>Convention stock</strong> ships to the hall in master cartons and returns in the same ones.</li>
+</ul>
+<p>Small publishers often start with a run of a few hundred to test demand before a larger print. Our 100-box minimum lets a first edition ship at convention scale.</p>
+<p>Weight is easy to underestimate. A heavy strategy game with a thick board and metal coins can weigh several pounds, and a carton of six of them is a real load. Master cartons for convention stock should be double wall, sized so the games cannot slide, and light enough for one volunteer to carry across the hall. <a href="/product/cardboard-rigid-lid-base-boxes/">Rigid lid and base game boxes</a> are the standard format.</p>`,
+    },
+    {
+      h2: 'Shipping to a convention hall',
+      html: `<p>The Indiana Convention Center is connected to a string of downtown hotels and fills with trade shows through most of the year. Exhibitors ship booth materials, samples and giveaways in, then ship whatever is left back out.</p>
+${specTable('What exhibitors ship and how to pack it', ['Item', 'Box', 'Tip'], [
+  ['<strong>Printed literature</strong>', 'Small double wall', 'Keep each box under about 40 lb for hand carrying'],
+  ['<strong>Product samples</strong>', 'Carton with fitted insert', 'Design for repacking after the show'],
+  ['<strong>Giveaways</strong>', 'Printed promo box', 'Branded outside doubles as booth decor'],
+  ['<strong>Booth hardware</strong>', 'Heavy duty carton', 'Label every side with booth number'],
+])}
+<p>Most shows route freight through a contractor with its own labeling and delivery windows. Send those instructions with the enquiry and we print the details on the carton. <a href="/product/cardboard-promotional-packaging-boxes/">Promotional packaging boxes for exhibitors</a> suit booth giveaways.</p>`,
+    },
+    {
+      h2: 'Late cutoffs at the overnight hub',
+      html: `<p>FedEx runs one of its largest hubs at Indianapolis International Airport. For businesses nearby, that means late pickup cutoffs and next-morning delivery to much of the country. It also means shipping a lot by express services that charge on dimensional weight.</p>
+<p>On a light product, the carrier bills the space the box takes up rather than what it weighs. Cutting an inch from each side can move a parcel into a cheaper band on every shipment. Dimensional weight uses outside measurements, so allow for the board thickness when you set inside sizes.</p>
+<p>Our boxes cost no more for an odd size, because every box is cut to its own dieline. <a href="/product/custom-size-cardboard-boxes/">Custom size cardboard boxes</a> let a shipper match each product rather than round up to a stock size.</p>`,
+    },
+    {
+      h2: 'The logistics parks west and north of town',
+      html: `<p>Indiana's motto is the Crossroads of America, and it earns it here: I-65, I-69, I-70 and I-74 all meet at Indianapolis. Plainfield and Whitestown have filled with large distribution buildings, many run by third-party logistics firms for brands based elsewhere.</p>
+<p>When boxes are delivered into a third-party warehouse, the receiving rules belong to that operator. Labels, pallet height and case counts all need to match its guide, and a delivery that arrives outside its booked window can be turned away. Tell us the receiving details at quote stage.</p>
+<p>These buildings also push consolidation. Fewer box sizes, ordered in larger runs, save both pick space and cost. <a href="/resources/reduce-packaging-and-shipping-costs/">Ways to reduce packaging and shipping costs</a> ranks the options.</p>`,
+    },
+    {
+      h2: 'Awards and team kits for sports bodies',
+      html: `<p>The NCAA is headquartered in Indianapolis, along with several national governing bodies for Olympic sports. The city also hosts championship events regularly, which creates a steady demand for medals, pins, credentials and team welcome kits.</p>
+<p>Medals and pins are small and easily scratched, so they need a snug insert more than a strong box. Credentials and badges ship in batches sorted by team or event. A printed team name on each small box saves hours of sorting at the check-in desk. <a href="/product/cardboard-badge-packaging-boxes/">Badge and pin packaging boxes</a> keep each piece separate and presentable.</p>`,
     },
   ],
   faqHeading: 'Indianapolis packaging questions',
   faqs: [
-    { q: 'Is it worth redesigning a box just to change its dimensions?', a: 'On air freight, almost always. The saving lands on every parcel for as long as you ship that product, and a new dieline costs nothing — we build it as part of the order rather than charging for tooling.' },
-    { q: 'How much does an inch actually cost?', a: 'Trimming one inch from each axis of a 12 × 10 × 8 in box removes roughly a quarter of its volume. On a light product billed on dimensional weight, that is close to a quarter off the freight line for that parcel.' },
-    { q: 'Why offset rather than digital for regulated cartons?', a: 'Consistency between batches. A mixed spot ink reproduces exactly and small type stays sharp; digital simulates color in CMYK and drifts slightly run to run.' },
-    { q: 'How late can artwork arrive for an event run?', a: 'Later than most people assume, because digital printing has no plate stage. The 8–10 business day production window starts at artwork approval, so work backwards from your date and tell us the deadline at quote stage.' },
-    { q: 'How do I run several merchandise designs affordably?', a: 'Keep one box structure and vary a printed sleeve or a label. One dieline, one structural approval, artwork changing per design.' },
-    { q: 'Is redesigning a box worth it just to change dimensions?', a: 'If the change moves the shipment into a lower carrier band, almost always. The tooling is a one-off and the saving repeats on every unit shipped. If it does not cross a band, the redesign saves board area and little else.' },
-    { q: 'How is a box ladder tested before committing to it?', a: 'Against real shipment data rather than a catalog. A week of actual dimensions run against the carrier\'s band table shows which sizes pay for themselves. Guessing at the ladder is how operations end up with sizes nobody uses.' },
-    { q: 'Why does regulated print stay on offset rather than digital?', a: 'Because a batch code and a regulated symbol must read identically on every carton, and offset with a spot ink reproduces exactly where a digital simulation drifts slightly between runs.' },
-    { q: 'How late can artwork arrive for an event merchandise run?', a: 'Later than most people assume, provided the dieline is already cut. Structure is what takes the time; artwork can arrive close to the production slot. Send dimensions early even if the design is unresolved.' },
-    { q: 'What is the cheapest way to run several merchandise designs?', a: 'One dieline, several print runs — or a plain box with printed sleeves where the designs ship together. Both avoid paying tooling more than once, which is where multi-design runs usually overspend.' },
+    { q: 'When should Indy 500 merchandise packaging be ordered?', a: 'Lock the box structure in March and send final artwork in early April. That leaves production and shipping time before the track opens in May.' },
+    { q: 'How do I run several merchandise designs affordably?', a: 'Keep one box and vary a printed sleeve or label. One dieline and one structural approval, with only the artwork changing.' },
+    { q: 'Can a small game publisher order a first edition run?', a: 'Yes. The minimum is 100 boxes, so a first run of a few hundred to test demand before a larger print is realistic.' },
+    { q: 'How should boxes be labeled for a convention hall?', a: 'Follow the show contractor\'s instructions for booth number, company name and delivery window. Label every side, since cartons are stacked at random on the dock.' },
+    { q: 'Is it worth changing box dimensions to save on express freight?', a: 'If the change moves the parcel into a lower dimensional weight band, almost always. The saving repeats on every shipment and a new dieline costs nothing extra.' },
+    { q: 'Why do outside dimensions matter more than inside ones?', a: 'Carriers measure the outside of the box. The board adds thickness on every side, so set the inside size with that allowance or the parcel can land just over a band.' },
+    { q: 'Can you deliver to a third-party warehouse in Plainfield or Whitestown?', a: 'Yes. Send the warehouse receiving guide and any booking window at quote stage, since deliveries outside the window can be refused.' },
+    { q: 'What protects medals and pins in transit?', a: 'A snug insert that holds each piece apart. Small metal items scratch against each other long before the box itself is damaged.' },
+  ],
+  products: [
+    { path: '/product/cardboard-sleeve-packaging/', note: 'Printed sleeves for race-month merchandise, letting one box carry several driver and sponsor designs without new tooling.' },
+    { path: '/product/cardboard-rigid-lid-base-boxes/', note: 'Rigid lid-and-base boxes for independent tabletop game publishers preparing first editions for the summer convention.' },
+    { path: '/product/cardboard-multi-compartment-boxes/', note: 'Compartment boxes for game components, dice and card sets, keeping every piece sorted from the factory to the table.' },
+    { path: '/product/cardboard-promotional-packaging-boxes/', note: 'Branded giveaway boxes for trade show exhibitors at the downtown convention center, doubling as booth decoration.' },
+    { path: '/product/custom-size-cardboard-boxes/', note: 'Boxes cut to each product for shippers using the airport overnight hub, where dimensional weight sets the express bill.' },
+    { path: '/product/cardboard-badge-packaging-boxes/', note: 'Insert-lined boxes for medals, pins and credentials issued by the sports bodies and championship events based in the city.' },
+    { path: '/product/cardboard-event-favor-boxes/', note: 'Small printed favor boxes for race parties, hospitality suites and convention receptions throughout the event calendar.' },
   ],
   shop: [
     { path: '/product/custom-size-cardboard-boxes/', label: 'Custom size boxes' },

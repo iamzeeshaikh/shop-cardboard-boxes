@@ -8,40 +8,86 @@ export const philadelphia: LocationPage = {
   h1: 'Cardboard Boxes for Philadelphia',
   eyebrow: 'City',
   summary: 'Sandwich and food service packaging, pharmaceutical cartons, and a compact delivery footprint that rewards fit over strength.',
-  lede: `<p>Philadelphia's food service packaging problem is a shape problem. A hoagie is long, soft-sided and greasy, and none of those is well served by a square box. The city gets through an enormous quantity of packaging built for exactly that geometry.</p>`,
+  lede: `<p>Philadelphia's food service packaging problem is a shape problem. A hoagie is long, soft-sided and greasy, and a square box serves none of those well. The city gets through a great deal of packaging built around exactly that geometry.</p>
+<p>Past the lunch counter, the buyers change completely. Drug makers, hospital systems and universities all order boxes here, and so do bakeries selling pretzels by the flat. Many of those boxes end their trip on a rowhouse stoop.</p>`,
   layout: 'form-after-first-section',
   sections: [
     {
-      h2: 'Long-format food packaging',
-      html: `<p>Sandwich and wedge formats are specified around the product's length rather than its volume, which changes two things. The board has to resist bending along the long axis, and the closure has to hold a lid that has a lot of unsupported span in the middle.</p>
-<p>A shallow clamshell with a center score handles both, and a <a href="/product/cardboard-sandwich-wedge-boxes/">wedge box</a> solves it geometrically by making the long dimension structural. Grease resistance is mandatory — a water-based dispersion coating keeps the box recyclable in most streams, and a greaseproof liner outperforms it on heavily saturated items.</p>
-<p>A wrap or a hoagie sits against the board for hours rather than minutes, so the barrier matters more than the structure does. <a href="/product/cardboard-sandwich-boxes/">Sandwich boxes with grease-resistant board</a> are specified for that dwell time.</p>
-<p>Which coating suits which filling is a question of fat and moisture together, and <a href="/resources/food-packaging-box-guide/">the food packaging guide</a> sets the options out.</p>`,
+      h2: 'Hoagies, cheesesteaks and the long box',
+      html: `<p>Sandwich formats are specified around length rather than volume, and that changes two things. The board has to resist bending along the long axis. The closure has to hold a lid with a lot of unsupported span in the middle.</p>
+<p>A shallow clamshell with a center score handles both. A wedge box solves it another way, by making the long dimension part of the structure. <a href="/product/cardboard-sandwich-wedge-boxes/">Sandwich wedge boxes for long rolls</a> are the usual pick for delis that sell halves.</p>
+<p>A cheesesteak is harder than a cold hoagie. It arrives hot, it steams, and the fat is still liquid. The barrier has to cope with all three for the length of a delivery ride.</p>
+${specTable('Matching the barrier to the filling', ['Filling', 'Main threat', 'What works'], [
+  ['<strong>Cold cuts and provolone</strong>', 'Oil from dressing', 'Water-based dispersion coating'],
+  ['<strong>Cheesesteak with fried onions</strong>', 'Hot fat and steam', 'Greaseproof liner plus side vents'],
+  ['<strong>Roast pork with greens</strong>', 'Juice pooling in the base', 'Coated board with a raised tray'],
+  ['<strong>Breakfast rolls</strong>', 'Short dwell, light grease', 'Uncoated kraft is often enough'],
+])}
+<p>A dispersion coating keeps the box recyclable in most streams. A separate greaseproof liner outperforms it on heavily saturated items and lifts out cleanly before recycling.</p>`,
     },
     {
-      h2: 'Cartons that have to look identical every batch',
-      html: `<p>The pharmaceutical corridor around the city needs cartons that reproduce identically, batch after batch: regulated text at a fixed size, a barcode that scans first time, and a spot color that does not drift between runs.</p>
-<p>That means offset lithography and a consistent white board rather than digital and kraft, because a batch code has to read identically on the first carton and the last. <a href="/product/cardboard-pill-packaging-boxes/">Pill packaging boxes</a> are produced that way as standard.</p>
-<p>Why a bleached board is normally specified over recycled for this work comes down to how ink sits on the surface, which <a href="/resources/cardboard-packaging-materials/">the materials guide</a> explains.</p>`,
+      h2: 'Soft pretzels and Italian Market pastry',
+      html: `<p>The figure-eight soft pretzel is sold by the dozen and by the flat, often to offices and schools in the morning. Pretzels go stale fast and sweat if they are sealed warm. The box needs to breathe a little and stack flat on a car seat.</p>
+<p>Along the Italian Market on 9th Street, the pastry trade asks for something else. Cannoli, sfogliatelle and cookie trays are bought for gatherings, carried by hand and opened in front of guests.</p>
+<ul>
+  <li><strong>Pretzel flats</strong> want a wide, low tray with a vented lid, so steam leaves and the crust stays soft rather than wet.</li>
+  <li><strong>Filled pastry</strong> needs a lid tall enough to clear piped cream, with a window if the display is the sales pitch.</li>
+  <li><strong>Cookie trays</strong> are heavy for their size, so the base needs a folded rim to stop it bowing when lifted by one end.</li>
+  <li><strong>Holiday orders</strong> run in short, sharp peaks, which suits digital print runs from 100 boxes.</li>
+</ul>
+<p>For cream-filled items that must arrive upright, <a href="/product/cardboard-pastry-boxes/">pastry boxes with tall tuck lids</a> give the clearance without crushing the tops.</p>`,
     },
     {
-      h2: 'A compact delivery footprint',
-      html: `<p>Philadelphia delivery routes are short and dense, which means boxes are handled often rather than traveling far. Fit matters more than board grade — a product that can move will move on every one of those handling events.</p>
-<p>That usually points at a smaller box with an insert rather than a bigger box with filler, which is cheaper on the carrier bill as well.</p>`,
+      h2: 'Cartons for the pharmaceutical corridor',
+      html: `<p>The drug and vaccine makers around the city need cartons that reproduce identically, batch after batch. Regulated text sits at a fixed size. The barcode must scan on the first try, and the spot ink must not drift between runs.</p>
+<p>That rules out digital print on kraft for most of this work. Offset lithography on a consistent bleached board keeps a batch code crisp on the first carton and the last. A typical approval runs in this order:</p>
+<ol>
+  <li><strong>Lock the dieline</strong> against the blister card or bottle it has to hold, with tolerance for the filling line.</li>
+  <li><strong>Proof the regulated panel</strong> at full size, checking minimum type height and barcode quiet zones.</li>
+  <li><strong>Approve a press sheet</strong> for the spot ink, since a screen proof cannot confirm it.</li>
+  <li><strong>File the approved version</strong> so each reorder runs from the same artwork and board.</li>
+</ol>
+<p>Why bleached board is chosen over recycled comes down to how ink sits on the surface. <a href="/resources/cardboard-packaging-materials/">Our guide comparing board materials</a> explains the difference.</p>`,
+    },
+    {
+      h2: 'Hospitals and University City labs',
+      html: `<p>Philadelphia has several large teaching hospitals and a dense cluster of research labs around Penn and Drexel. Their packaging is less about print and more about order and cleanliness.</p>
+<p>Procedure kits, patient discharge packs and sample shipments all share one need. Each item has a fixed place, so a nurse or a lab tech sees at a glance that nothing is missing. A die-cut insert does that better than loose fill, and it does not shed fibers into a clean area.</p>
+<p>Labeling carries as much weight as structure. A kit box printed with its contents list and a lot number on the end panel can be picked from a shelf without opening it. Plain white board takes that print cleanly and looks right in a clinical setting.</p>
+<p>Fragile glassware and small instruments add shock to the list. A suspended inner box, or a fitted corrugated cradle, keeps them off the walls. <a href="/resources/packaging-fragile-products/">Packing fragile lab and medical items</a> covers the options in more depth.</p>`,
+    },
+    {
+      h2: 'Diplomas, drawings and campus mail',
+      html: `<p>With Penn, Temple, Drexel and a long list of smaller colleges, the city mails a lot of flat paper that must not bend. Diplomas, certificates and signed documents go out every spring, and a creased one is a complaint.</p>
+<p>A rigid document mailer with a stiff back panel solves the flat items. Architecture and engineering firms, of which there are many in Center City, have the opposite problem: large drawings that should be rolled rather than folded. <a href="/product/cardboard-drawing-roll-tubes/">Drawing roll tubes with end caps</a> carry plans and prints without a single fold.</p>
+<p>Both formats print well with a school crest or a firm's name. Short digital runs suit a single graduation season or one project handover.</p>`,
+    },
+    {
+      h2: 'Rowhouse stoops and short, dense routes',
+      html: `<p>Much of the city is rowhouses on narrow streets. Parcels are left on stoops, pushed through vestibule doors or stacked in a shared hallway. Routes are short, but each box is picked up and set down many times along the way.</p>
+<p>Fit matters more than board grade here. A product that can move inside the box will move on every one of those handling events. A smaller box with an insert beats a bigger box with filler, and it costs less on the carrier bill as well.</p>
+<p>Weather is the other factor. Humid summers soften board left outside, and winter brings slush on the steps. A single wall box with a moisture-resistant coating holds up on a stoop far better than an uncoated one. <a href="/resources/how-to-choose-a-shipping-box/">Choosing the right shipping box size</a> helps get the fit right first time.</p>`,
     },
   ],
   faqHeading: 'Philadelphia packaging questions',
   faqs: [
     { q: 'What packaging suits long sandwich formats?', a: 'A shallow clamshell with a center score, or a wedge box that makes the long dimension structural. The failure mode is bending along the long axis, not crushing.' },
-    { q: 'Which grease barrier should a sandwich shop use?', a: 'A water-based dispersion coating for most items — it resists fat and stays recyclable in most streams. For heavily saturated fillings, a greaseproof liner performs better and separates cleanly.' },
-    { q: 'Why offset printing for pharmaceutical cartons?', a: 'Consistency across batches. A mixed spot ink reproduces exactly and small regulated type stays sharp; digital simulates color in CMYK, which drifts slightly between runs.' },
-    { q: 'Does a short delivery route need less packaging?', a: 'Less crush protection, but not less fit. Short dense routes mean more handling events per mile, and a product that can move will move on every one of them.' },
-    { q: 'What is the minimum order?', a: '100 boxes. Digital printing carries no plate cost at that quantity, which makes a single-location run economic.' },
-    { q: 'Why does a long roll box need more than a longer carton?', a: 'Because span is the problem, not length. A hoagie box that flexes in the middle tips its contents; the fix is a partition or a scored rib rather than a heavier board. The same box in a shorter format would never need it.' },
-    { q: 'Does a window panel weaken a sandwich box?', a: 'It removes load-bearing board from the face it sits on, so a windowed lid takes less top load than a plain one. On a box that is carried rather than stacked this rarely matters. On a box that goes into a display fridge under others, it does.' },
-    { q: 'Can the same carton run on two different presses across a year?', a: 'It can, but the color will not match closely enough for a product range sitting together. Where consistency between batches is the requirement, the run stays on one process, and a spot ink rather than a build gives the best chance of matching.' },
-    { q: 'What lead time suits a Philadelphia restaurant group opening a site?', a: 'Production is normally 8–10 business days after artwork approval, plus transit. Opening dates move and printing does not, so ordering the first run against a confirmed date with a week of contingency is the practical approach.' },
-    { q: 'Does a compact delivery radius change the barrier requirement?', a: 'It reduces how long grease and steam have to work, so a lighter coating often suffices. It does not change the structural requirement, because the number of handling events on a dense route can be higher than on a long one.' },
+    { q: 'Which grease barrier should a sandwich shop use?', a: 'A water-based dispersion coating for most items, since it resists fat and stays recyclable in most streams. For heavily saturated fillings such as cheesesteaks, a greaseproof liner performs better and separates cleanly.' },
+    { q: 'Why offset printing for pharmaceutical cartons?', a: 'Consistency across batches. A mixed spot ink reproduces exactly and small regulated type stays sharp, while digital builds each shade from four process inks and can drift slightly between runs.' },
+    { q: 'How should a bakery pack soft pretzels?', a: 'In a wide, low tray with a vented lid. Sealing warm pretzels traps steam and makes the crust wet, while a little airflow keeps them soft without going soggy.' },
+    { q: 'Does a window panel weaken a pastry or sandwich box?', a: 'It removes load-bearing board from the face it sits on, so a windowed lid takes less top load than a plain one. On a box that is carried this rarely matters. On a box stacked in a display fridge, it does.' },
+    { q: 'What is the minimum order?', a: '100 boxes. Digital printing carries no plate cost at that quantity, which makes a single shop or a single graduation run economic.' },
+    { q: 'What lead time suits a restaurant group opening a new site?', a: 'Production is normally 7 to 10 business days after artwork approval, plus transit, and shipping is free anywhere in the US. Opening dates move and printing does not, so order the first run against a confirmed date with a week of contingency.' },
+    { q: 'Can diplomas ship without bending?', a: 'Yes. A rigid document mailer with a stiff back panel keeps them flat, and oversize certificates or drawings can go in a roll tube instead.' },
+  ],
+  products: [
+    { path: '/product/cardboard-sandwich-wedge-boxes/', note: 'Built for halved hoagies and long rolls, with the length of the box doing the structural work so the lid does not sag mid-span.' },
+    { path: '/product/cardboard-sandwich-boxes/', note: 'Grease-resistant clamshells for delis and cheesesteak counters, where fat and steam sit against the board for the whole delivery ride.' },
+    { path: '/product/cardboard-pastry-boxes/', note: 'Tall tuck lids that clear piped cannoli cream and sfogliatelle, for Italian Market bakeries selling trays for family gatherings.' },
+    { path: '/product/cardboard-snack-boxes/', note: 'Low vented boxes for soft pretzels and snack cakes sold by the dozen to offices, schools and morning meetings.' },
+    { path: '/product/cardboard-pill-packaging-boxes/', note: 'Offset-printed cartons on bleached board for drug makers in the region, holding regulated text and barcodes steady from batch to batch.' },
+    { path: '/product/cardboard-document-mailers/', note: 'Stiff-backed mailers for university registrars and law firms sending diplomas, certificates and signed papers that must arrive flat.' },
+    { path: '/product/cardboard-drawing-roll-tubes/', note: 'Capped tubes for architecture and engineering firms shipping large drawings and prints rolled, never folded.' },
   ],
   shop: [
     { path: '/product/cardboard-sandwich-boxes/', label: 'Sandwich boxes' },
@@ -62,7 +108,8 @@ export const sanAntonio: LocationPage = {
   h1: 'Cardboard Boxes for San Antonio',
   eyebrow: 'City',
   summary: 'High-volume catering, tourism and gift retail, and packaging bought at institutional food service scale.',
-  lede: `<p>San Antonio buys a lot of catering packaging, and catering packaging is judged on a different axis from restaurant packaging: portion count, stacking in a transport rack, and how fast a box can be assembled by someone who assembles two hundred of them.</p>`,
+  lede: `<p>San Antonio buys a lot of catering packaging, and catering packaging is judged on a different axis from restaurant packaging: portion count, stacking in a transport rack, and how fast a box can be assembled by someone who assembles two hundred of them.</p>
+<p>The city's calendar shapes the rest. Tamale orders peak in December, Fiesta fills April, and visitors to the River Walk buy gifts all year. Military bases and a large medical district add steady institutional demand underneath.</p>`,
   layout: 'form-in-hero',
   facts: [
     { label: 'Minimum', value: '100 boxes' },
@@ -79,30 +126,75 @@ export const sanAntonio: LocationPage = {
   <li><strong>Portion geometry.</strong> The box is sized around a portion count, and getting it wrong by one portion means either wasted space or a second box.</li>
 </ul>
 <p>Volume catering asks the box to hold weight and then stack while it is still warm. <a href="/product/cardboard-catering-trays/">Catering trays with reinforced bases</a> take that load without flexing through the middle.</p>
-<p>Individually portioned service is a different structure entirely, assembled fast and carried one per person, which is what <a href="/product/lunch-cardboard-boxes/">lunch boxes with fold-flat lids</a> are built for.</p>`,
+<p>Individually portioned service is a different structure, assembled fast and carried one per person. Boxed lunches for conferences and job sites use a fold-flat lid so a stack of them stays level on a folding table.</p>`,
     },
     {
-      h2: 'Tourism and gift retail',
-      html: `<p>Souvenir and gift retail here shares a constraint with Florida: much of what is sold gets packed into luggage. That rewards packaging that protects without bulk and survives being sat on.</p>
-<p>A folding carton with a fitted insert weighs less and travels flatter than a rigid box. A <a href="/product/cardboard-rigid-lid-base-boxes/">rigid lid and base box</a> reads as a gift and holds its shape but costs more and cannot be flattened. Which is right depends on whether the box is the gift or merely carries it.</p>`,
+      h2: 'Tamale season, by the dozen',
+      html: `<p>Every December, families across the city order tamales by the dozen for Christmas and New Year. Kitchens that sell a few hundred in a normal month suddenly sell thousands, and the packaging has to keep up.</p>
+<p>Tamales travel hot and wrapped in husks, so steam is the main problem. A sealed box turns the husks soggy and the masa sticky. A box with a small vent and a board that tolerates moisture keeps them firm for the drive home.</p>
+${specTable('Sizing a tamale order box', ['Order', 'Box style', 'Why it works'], [
+  ['<strong>Half dozen</strong>', 'Small tuck-top with vent', 'Fits one hand, keeps heat in'],
+  ['<strong>One dozen</strong>', 'Shallow tray with lid', 'Tamales lie in two rows without stacking'],
+  ['<strong>Several dozen</strong>', 'Handled carrier', 'Carried by one person to a family gathering'],
+  ['<strong>Masa and fillings</strong>', 'Coated food box', 'Resists oil from red chile pork'],
+])}
+<p>Order before Thanksgiving to be safe. <a href="/product/cardboard-thermal-food-boxes/">Thermal food boxes that hold heat</a> suit shops that deliver across town in cool December evenings.</p>`,
     },
     {
-      h2: 'Institutional ordering',
-      html: `<p>Schools, hospitals and military catering operations buy on annual contracts rather than ad hoc, which suits scheduled call-off delivery well: commit to the annual quantity for the volume price, take delivery to a schedule, and avoid storing a year of stock. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale ordering</a> covers the terms.</p>`,
+      h2: 'Fiesta and the festival calendar',
+      html: `<p>Fiesta San Antonio takes over the city in April, with parades, food booths and the tradition of collecting and trading Fiesta medals. Groups that make medals need small boxes to present and protect them. Food booths need trays that survive a crowd.</p>
+<p>Because the date never moves, the timeline can be planned backward. Working from a fixed opening day:</p>
+<ol>
+  <li><strong>Eight weeks out:</strong> send sizes and quantities so the dieline is ready early.</li>
+  <li><strong>Six weeks out:</strong> finalize artwork, including the year, which is the detail most often changed late.</li>
+  <li><strong>Four weeks out:</strong> approve the proof and release production of 7 to 10 business days.</li>
+  <li><strong>Two weeks out:</strong> receive stock, with free US shipping, and leave room for a reprint if anything is wrong.</li>
+</ol>
+<p>For medals, pins and small keepsakes, <a href="/product/cardboard-event-favor-boxes/">printed event favor boxes</a> hold the item upright and give the club name its own panel.</p>`,
+    },
+    {
+      h2: 'River Walk and Alamo gift retail',
+      html: `<p>Visitors to the Alamo and the River Walk buy souvenirs, candy and hot sauces, and most of it goes home in a suitcase. That rewards packaging that protects without bulk and survives being sat on.</p>
+<p>A folding carton with a fitted insert weighs less and travels flatter than a rigid box. A rigid box reads as a better gift and holds its shape, but it costs more and cannot be flattened. The right answer depends on whether the box is the gift or simply carries it.</p>
+<p>Small souvenirs are the easy win. A keychain or a magnet in a printed box looks like a finished gift rather than a loose trinket. <a href="/product/cardboard-keychain-boxes/">Keychain boxes with die-cut slots</a> hold the item in place so it does not rattle in the bag.</p>`,
+    },
+    {
+      h2: 'Bases, graduations and the medical district',
+      html: `<p>Joint Base San Antonio brings a steady flow of trainees, families and contractors. Basic training graduations at Lackland draw visitors every week, and families often buy gifts and care packages around them. Those orders favor sturdy, printable boxes that can be shipped on to another base.</p>
+<p>The South Texas Medical Center adds another kind of buyer. Hospitals, clinics and research groups order first aid kits, supply packs and patient take-home boxes on annual contracts rather than ad hoc.</p>
+<p>That suits scheduled call-off delivery: commit to the annual quantity for the volume price, take delivery to a schedule, and avoid storing a year of stock. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale cardboard box ordering terms</a> set out how the breaks work.</p>`,
+    },
+    {
+      h2: 'Panaderias and pan dulce',
+      html: `<p>The city has panaderias in almost every neighborhood, selling conchas, empanadas and cookies by the tray. Customers pick their own pastries with tongs, and the shop boxes them at the counter in seconds.</p>
+<p>That workflow favors a box that is already folded or folds in one movement, with a lid that closes over a domed concha without flattening its sugar topping. For weddings, quinceaneras and office orders, the same shops sell full trays, which need a stiffer base because a loaded tray is carried by two corners.</p>
+<p>A shop name printed on the lid turns every box that leaves the counter into a small advertisement. Digital print from 100 boxes keeps that affordable for a single bakery. A kraft board with one ink often looks more at home on a traditional counter than a glossy white box.</p>`,
+    },
+    {
+      h2: 'Heat on the loading dock',
+      html: `<p>South Texas summers are long and hot. Boxes stored in a trailer or an uncooled back room can sit well above indoor temperature for weeks. Hot-melt glue softens, and a lid that fit in March can pop open in August.</p>
+<p>Two changes help. A mechanical lock, such as a crash-lock base or a tuck with a locking tab, does not rely on glue at all. Storing flat stock off the floor and away from dock doors keeps the board dry during summer storms. <a href="/resources/food-packaging-box-guide/">The food packaging box guide</a> covers which closures suit hot food.</p>`,
     },
   ],
   faqHeading: 'San Antonio packaging questions',
   faqs: [
-    { q: 'What makes a good catering box?', a: 'Fast assembly, a lid that takes stacking weight without pressing into the food, and internal dimensions built around a portion count rather than a round number.' },
-    { q: 'Is a crash-lock base worth the extra cost?', a: 'At catering volumes, usually yes. It pops open in one motion instead of needing four folds, and the labor saving across a few hundred boxes per event recovers the unit premium quickly.' },
-    { q: 'Do you supply on annual institutional contracts?', a: 'Yes, through scheduled call-off delivery. You commit to the annual quantity for the volume price and take delivery on an agreed schedule rather than all at once.' },
-    { q: 'What gift packaging travels well in luggage?', a: 'A folding carton with a fitted insert — it protects without bulk and it does not mind being compressed. Rigid boxes look better but weigh more and cannot be flattened.' },
-    { q: 'Can boxes be printed with a venue or event name?', a: 'Yes, and digital printing makes short event runs economic at 100 units with no plate cost.' },
-    { q: 'What actually makes a catering box quick to assemble?', a: 'A crash-lock base, which arrives glued and opens into shape with one movement. A standard tuck base has to be folded and tucked, and over a few hundred boxes before service that difference is measured in staff hours rather than cents.' },
-    { q: 'How does a catering tray hold weight in a transport rack?', a: 'Through the corners, provided the lid does not deflect into the food below. A reinforced rim or a double-thickness edge takes the weight of the tray above without transferring it into the contents.' },
-    { q: 'Can institutional contracts be priced annually and drawn down monthly?', a: 'Yes. The annual quantity sets the unit price and the deliveries follow the schedule. This is the arrangement most institutional buyers use, and it is agreed at quote stage because the schedule affects freight rather than the box price.' },
-    { q: 'What gift packaging survives being packed in a suitcase?', a: 'A rigid box or a folding carton with a fitted insert — something that holds its shape when compressed between clothing. Sleeves and lightweight cartons arrive creased, and the crease is what the recipient sees before anything else.' },
-    { q: 'Can a venue or event name be added to an otherwise standard box?', a: 'Yes. Where the structure stays the same, adding a name is an artwork change rather than a tooling one, so it costs little. Running several names as separate short runs from one dieline is the usual way venues handle this.' },
+    { q: 'Is a crash-lock base worth the extra cost for catering?', a: 'At catering volumes, usually yes. It opens into shape with one movement instead of four folds, and across a few hundred boxes before service the time saved recovers the unit premium quickly.' },
+    { q: 'How does a catering tray hold weight in a transport rack?', a: 'Through the corners, provided the lid does not deflect into the food below. A reinforced rim or a double-thickness edge carries the tray above without pressing on the contents.' },
+    { q: 'What box keeps tamales from going soggy?', a: 'One with a small vent and a moisture-tolerant board. A fully sealed box traps steam, which softens the husks and makes the masa sticky before it reaches the table.' },
+    { q: 'When should Fiesta packaging be ordered?', a: 'About eight weeks ahead. That leaves time for artwork, proofing and 7 to 10 business days of production, with a margin for a reprint before the April date.' },
+    { q: 'Can institutional contracts be priced annually and delivered monthly?', a: 'Yes. The annual quantity sets the unit price and deliveries follow an agreed schedule, so a hospital or base supplier does not have to store a full year of boxes.' },
+    { q: 'What gift packaging survives being packed in a suitcase?', a: 'A folding carton with a fitted insert, or a rigid box if the budget allows. Both hold their shape between clothing, while thin sleeves arrive creased.' },
+    { q: 'Can a venue or event name be added to a standard box?', a: 'Yes. When the structure stays the same, a name is an artwork change rather than a tooling change, and digital print makes runs of 100 economic.' },
+    { q: 'How are boxes shipped to San Antonio?', a: 'Free anywhere in the US. Quotes usually come back within one business day, and prices start at $0.20 a box depending on size, board, print and quantity.' },
+  ],
+  products: [
+    { path: '/product/cardboard-catering-trays/', note: 'Reinforced trays for caterers feeding conferences, church halls and base events, stacked warm in racks without the lid sagging into the food.' },
+    { path: '/product/lunch-cardboard-boxes/', note: 'Fold-flat lunch boxes for boxed meals at job sites and hospital meetings, assembled fast and stacked level on a table.' },
+    { path: '/product/cardboard-thermal-food-boxes/', note: 'Heat-holding boxes for December tamale orders driven across town, vented so the husks stay firm on the way home.' },
+    { path: '/product/cardboard-event-favor-boxes/', note: 'Small printed boxes for Fiesta medals, pins and keepsakes, giving each club or court its own name panel.' },
+    { path: '/product/cardboard-keychain-boxes/', note: 'Die-cut souvenir boxes for River Walk and Alamo gift shops, so small trinkets travel home in a suitcase without rattling.' },
+    { path: '/product/cardboard-first-aid-kit-boxes/', note: 'Sturdy kit boxes for medical district suppliers and base contractors, with fixed compartments that show at a glance if anything is missing.' },
+    { path: '/product/cardboard-gift-hamper-boxes/', note: 'Large gift boxes for hot sauce, candy and pecan hampers sold to visitors and shipped on to family after graduations.' },
   ],
   shop: [
     { path: '/product/cardboard-catering-trays/', label: 'Catering trays' },
@@ -123,43 +215,89 @@ export const sanDiego: LocationPage = {
   h1: 'Cardboard Boxes for San Diego',
   eyebrow: 'City',
   summary: 'Craft beer carriers, biotech shipping, and cold chain packaging for a coastal food trade.',
-  lede: `<p>San Diego's packaging demand is dominated by two sectors that could not be less alike: craft brewing, where the box is part of the brand, and life sciences, where the box is part of a protocol.</p>`,
+  lede: `<p>San Diego orders boxes for two trades that could hardly be more different. Its breweries treat the carrier as part of the brand. Its biotech labs treat the shipper as part of a protocol.</p>
+<p>Around them sit a working harbor, avocado groves in the backcountry and factories just across the border. Each one brings its own packaging headache, and none of them is the same as Los Angeles.</p>`,
   layout: 'form-at-end',
   sections: [
     {
-      h2: 'Craft beer and beverage carriers',
-      html: `<p>Beverage packaging is a divider problem. Glass and aluminum survive compression well and impact badly, and the impact that damages them is container against container rather than container against wall.</p>
-<p>The arithmetic matters more than the board. Cell size is the container diameter plus two to three millimeters, and the divider walls themselves consume length inside the box — on a four-wide grid that is three internal walls of around 3 mm each. Leave that out and the grid does not fit.</p>
-${specTable('Configurations we quote most', ['Pack', 'Gross weight', 'Board'], [
-  ['4 cans', 'Around 4 lb', 'Single wall, handled'],
-  ['6 bottles', 'Around 20 lb', 'Single or double wall'],
-  ['12 bottles', 'Around 40 lb', 'Double wall'],
+      h2: 'Taproom to-go: carriers for a brewing city',
+      html: `<p>San Diego has one of the densest brewery scenes in the country, and much of the beer leaves taprooms in cans and crowlers. A carrier here is handed across a bar, swung from a hand and put straight into a car. It has to look good and it has to hold.</p>
+<p>Cans and glass cope well with top load and badly with knocks. Most breakage happens where two containers touch, not where a container meets the outer wall. Separating them is the whole job.</p>
+${specTable('Pack formats breweries ask about', ['Format', 'Approximate load', 'Build'], [
+  ['<strong>Four-pack of 16 oz cans</strong>', 'About 4 lb', 'Handled paperboard or single wall'],
+  ['<strong>Six bottles for gift sale</strong>', 'About 20 lb', 'Single or double wall with dividers'],
+  ['<strong>Twelve-bottle case</strong>', 'About 40 lb', 'Double wall, full-height partitions'],
+  ['<strong>Mixed taproom sampler</strong>', 'Varies', 'Adjustable insert for mixed heights'],
 ])}
-<p>Bottles break where they touch, so the divider carries more of the specification than the outer board does. <a href="/product/cardboard-boxes-for-bottles/">Bottle packaging with corrugated dividers</a> keeps each neck and base apart for the whole journey.</p>
-<p>Cell sizing is where a divider grid goes wrong, because the walls themselves consume length inside the box. <a href="/resources/cardboard-box-inserts-guide/">The divider sizing guide</a> works through that arithmetic.</p>`,
+<p>Taper matters when sizing cells. A can is a straight cylinder, while a bottle narrows at the shoulder and needs support at base and neck. Many breweries also run limited releases in bottles, so a single carrier often has to fit two formats across a year.</p>
+<p>Plan for that at the start. An insert that can be swapped while keeping the same outer box saves a second tooling cost. <a href="/product/cardboard-boxes-for-bottles/">Bottle boxes with corrugated partitions</a> keep each container in its own cell from taproom to fridge.</p>`,
     },
     {
-      h2: 'Biotech and laboratory packaging',
-      html: `<p>Life sciences shipping is specified against a protocol rather than a preference, and the requirement we hear most is repeatability. Approved dielines stay on file so a reorder matches exactly what was validated.</p>
-<p>For temperature-controlled material, an <a href="/product/cardboard-insulated-cold-boxes/">insulated box</a> with coolant sized to the route. For shock-sensitive instruments, an inner box suspended inside an outer — one of the few cases where foam genuinely earns its cost.</p>`,
+      h2: 'Torrey Pines and Sorrento Valley labs',
+      html: `<p>The mesa around Torrey Pines and Sorrento Valley is packed with biotech, diagnostics and device companies. Their shipping specifications are written into validated procedures, and a box that changes without notice can mean paperwork.</p>
+<p>The requirement we hear most is repeatability. Once a shipper passes testing, every later order has to match it. A repeat order usually works like this:</p>
+<ol>
+  <li><strong>We hold the approved dieline and board grade</strong> on file after the first validated run.</li>
+  <li><strong>You reorder by reference,</strong> giving only the quantity and delivery address.</li>
+  <li><strong>Any change is flagged before production,</strong> so your quality team decides whether it needs retesting.</li>
+</ol>
+<p>Diagnostic kits and small instruments often need a fitted cradle rather than loose fill, since particles are unwelcome in a lab. Cold-chain samples add a second layer: an insulated shipper inside a printed outer, with the coolant sized to the transit time rather than to a guess.</p>
+<p>Clear labeling on the outer also matters, since receiving docks at hospitals and labs sort by what they can read without opening. <a href="/product/cardboard-medical-device-packaging/">Medical device packaging with fitted inserts</a> holds each part in a fixed place.</p>`,
     },
     {
-      h2: 'Coastal food and cold chain',
-      html: `<p>Seafood and coastal food distribution runs into condensation rather than cold. Moisture forms as the box crosses temperature boundaries, and untreated board absorbs it and weakens. A moisture barrier is the baseline; see <a href="/product/cardboard-seafood-packaging-boxes/">seafood packaging boxes</a>.</p>`,
+      h2: 'Tuna, uni and the harbor trade',
+      html: `<p>San Diego was once a major tuna port, and the harbor still lands local fish, spiny lobster and sea urchin. Much of the catch goes to restaurants in hours, not days, packed with ice.</p>
+<p>That creates a specific kind of damage. Board fails from repeated wetting rather than one soaking.</p>
+<ul>
+  <li><strong>Melting ice</strong> pools in the base and wicks up the side walls.</li>
+  <li><strong>Salt air</strong> keeps stored flat stock slightly damp near the waterfront.</li>
+  <li><strong>Hosing down</strong> dock areas splashes the lower edges of stacked boxes.</li>
+  <li><strong>Moving in and out of a cooler</strong> forms condensation on every trip.</li>
+</ul>
+<p>Wet-strength board with a coating, plus a liner or drain tray for the ice, handles all four. <a href="/product/cardboard-seafood-packaging-boxes/">Seafood boxes with moisture-resistant board</a> are built for that cycle.</p>`,
+    },
+    {
+      h2: 'Cross-border manufacturing through Otay Mesa',
+      html: `<p>Factories in Tijuana make medical devices, electronics and auto parts, and much of that output crosses into San Diego at Otay Mesa. Parts often move north for final assembly or distribution, and back again for rework.</p>
+<p>Boxes on that route face something most do not: inspection. A carton may be opened, checked and resealed at the border. A box that only closes properly once, or depends on a tear strip, arrives looking tampered with.</p>
+<p>A reusable closure and clear part labeling help the box survive the check. <a href="/product/cardboard-industrial-parts-packaging/">Industrial parts packaging with partitions</a> keeps components sorted even after a customs officer has looked inside.</p>`,
+    },
+    {
+      h2: 'Avocados from the backcountry',
+      html: `<p>North and east of the city, San Diego County grows a large share of the nation's avocados, along with citrus and nursery plants. Growers and packers ship fruit that bruises easily and keeps ripening in the box.</p>
+<p>Fruit boxes need airflow, so ethylene and heat can escape, and they need to stack high on a pallet without the bottom layer crushing. Vent holes placed in line across stacked boxes keep the air moving. <a href="/product/cardboard-fruit-packaging-boxes/">Vented fruit packaging boxes for growers</a> are the usual starting point for farm stands and direct shippers.</p>
+<p>Growers who sell gift boxes of avocados or citrus online need something different again: a smaller printed box with a molded tray, so each fruit sits apart and arrives without bruises after several days in transit.</p>`,
+    },
+    {
+      h2: 'Golf clubs and surf gear in North County',
+      html: `<p>Carlsbad and the towns around it are home to several of the best-known golf equipment makers, and North County has a long surf and skate trade. Both ship long, awkward products that are costly to replace.</p>
+<p>Club heads, shafts and surfboard fins have one thing in common: a small part that takes all the damage when the box is dropped on its end. The fix is an end cap or insert that holds that part away from the box wall, not heavier board all over.</p>
+<p>These brands also sell through pro shops and surf shops, where the box sits on display. A printed outer earns its cost there, while shipments to customers can go in a plainer shipper.</p>`,
+    },
+    {
+      h2: 'Marine layer and coastal storage',
+      html: `<p>The coast rarely gets very hot or cold, but May and June bring the marine layer, and humidity stays high near the water. Corrugated takes on moisture from the air and loses stacking strength as it does.</p>
+<p>A box rated for dry conditions can sag in a garage in Ocean Beach or a unit near the harbor. Buying a grade with headroom, and keeping stock off concrete floors, matters more here than it would inland. <a href="/resources/corrugated-box-strength-guide/">The corrugated box strength guide</a> explains how humidity affects stacking ratings.</p>`,
     },
   ],
   faqHeading: 'San Diego packaging questions',
   faqs: [
-    { q: 'How do I size a divider grid for cans?', a: 'Cell size is the can diameter plus two to three millimeters, then add the divider walls — around 3 mm each — to the internal box dimensions. Omitting the wall thickness is the usual reason a grid does not fit.' },
-    { q: 'What board does a 12-bottle case need?', a: 'Double wall. Around 40 lb of glass concentrates on the base, and while the dividers stop breakage the board still has to carry the stack.' },
-    { q: 'Can you reproduce a validated laboratory specification?', a: 'Yes. Approved dielines stay on file, so a reorder is identical to what was validated and needs only a quantity.' },
-    { q: 'What is the specific risk in seafood packaging?', a: 'Condensation rather than cold. Moisture forms every time the box crosses a temperature boundary, and untreated board absorbs it. A moisture barrier is the baseline requirement.' },
-    { q: 'Can beverage carriers be printed?', a: 'Yes — flexo for bold flat artwork, litho lamination where photographic quality is needed. Both are quoted per unit at your actual volume.' },
-    { q: 'Does a carrier need a different grid for cans than for bottles?', a: 'Yes. A can is a straight cylinder, so the cell is diameter plus a couple of millimeters. A bottle tapers, so the cell must hold base and neck separately or the bottle rocks. A grid designed for one holds the other badly.' },
-    { q: 'What happens to a beverage case in a cold store?', a: 'It condenses, because anything brought in warm collects moisture. The grade has to be chosen for the damp state the box will actually carry the load in rather than the dry rating it arrives with.' },
-    { q: 'Can a laboratory specification be reproduced years later?', a: 'Yes, provided the dieline and specification are held on file — which is what we do as standard. The later run is produced against the stored version rather than re-specified from a description, which is where drift creeps in.' },
-    { q: 'What is the specific failure risk in coastal seafood packaging?', a: 'Repeated wetting rather than a single soaking. Salt air, melting ice and washdown all cycle the board through wet and dry, and each cycle costs strength that does not come back. Wet-strength board and a dispersion coating handle it.' },
-    { q: 'Can a beverage carrier be printed on the handle panel?', a: 'Yes, and it is the panel most often left blank. It is the face a customer looks at while carrying the pack from a taproom, and it prints in the same pass as everything else.' },
+    { q: 'How should a brewery size cells for a can carrier?', a: 'Measure the can, add a small clearance, then add the thickness of each divider wall to the inside of the box. Forgetting the wall thickness is the usual reason a grid will not fit.' },
+    { q: 'Does a bottle need a different insert from a can?', a: 'Yes. A can is straight, so the cell only needs clearance. A bottle narrows at the shoulder, so the insert has to support base and neck or the bottle rocks.' },
+    { q: 'Can a lab reorder exactly the box it validated?', a: 'Yes. The approved dieline and board grade are kept on file, so a reorder needs only the quantity, and any proposed change is flagged before production.' },
+    { q: 'What damages seafood boxes most?', a: 'Repeated wetting from ice melt, salt air and washdown. Each wet and dry cycle costs strength that does not come back, so wet-strength board and a coating are the baseline.' },
+    { q: 'How do boxes survive a border inspection?', a: 'With a closure that can be opened and closed again cleanly, and labels that show what is inside. A box that only seals once looks tampered with after a check.' },
+    { q: 'Why do fruit boxes have holes?', a: 'To let heat and ripening gas escape. Lining the vents up across a stacked pallet keeps air moving through every layer.' },
+    { q: 'Can a beer carrier be printed on every panel?', a: 'Yes, including the handle panel, which is the face people see while it is carried. Digital print suits runs from 100, and flexo or offset becomes cheaper from about 500.' },
+  ],
+  products: [
+    { path: '/product/cardboard-boxes-for-bottles/', note: 'Partitioned bottle boxes for breweries and bottle shops selling gift packs, with a cell for every bottle so glass never touches glass.' },
+    { path: '/product/cardboard-divider-packaging/', note: 'Custom divider grids for taproom samplers and mixed-height cans, sized to each container including the thickness of the walls.' },
+    { path: '/product/cardboard-liquor-gift-boxes/', note: 'Presentation boxes for anniversary releases and barrel-aged bottles that brewers and distillers sell as gifts.' },
+    { path: '/product/cardboard-medical-device-packaging/', note: 'Fitted packaging for diagnostics and device companies on the Torrey Pines mesa, built to a validated spec and reordered unchanged.' },
+    { path: '/product/cardboard-seafood-packaging-boxes/', note: 'Wet-strength boxes for harbor fish, lobster and sea urchin moving on ice to restaurants within hours.' },
+    { path: '/product/cardboard-industrial-parts-packaging/', note: 'Partitioned boxes for parts crossing at Otay Mesa, sorted to survive being opened and checked at the border.' },
+    { path: '/product/cardboard-fruit-packaging-boxes/', note: 'Vented boxes for backcountry avocado and citrus growers, letting ripening fruit breathe while stacked high on a pallet.' },
   ],
   shop: [
     { path: '/product/cardboard-boxes-for-bottles/', label: 'Bottle and can packaging' },
@@ -180,45 +318,86 @@ export const dallas: LocationPage = {
   h1: 'Cardboard Boxes for Dallas',
   eyebrow: 'City',
   summary: 'Retail display rollouts, corporate and promotional packaging, and distribution ordering at real volume.',
-  lede: `<p>Dallas has an unusual concentration of retail and consumer brand head offices, which means a lot of packaging here is specified centrally and rolled out to stores rather than bought for a single site. That changes the priorities entirely: consistency and lead time beat unit price.</p>`,
+  lede: `<p>Dallas has an unusual concentration of retail and consumer brand head offices, which means a lot of packaging here is specified centrally and rolled out to stores rather than bought for a single site. That changes the priorities entirely: consistency and lead time beat unit price.</p>
+<p>The same offices run large gifting programs, and the city hosts buyers from across the country at its wholesale markets. Packaging here is often judged by people who buy packaging for a living.</p>`,
   layout: 'form-after-first-section',
   sections: [
     {
       h2: 'Rolling out display packaging',
-      html: `<p>A rollout has failure modes a single order does not. The unit that works in a photograph collapses when a store colleague assembles it wrong. The color that looked right on screen varies between production batches. The delivery that was fine to one warehouse becomes forty deliveries to forty receiving bays.</p>
+      html: `<p>A rollout has failure modes a single order does not. The unit that works in a photograph collapses when a store associate builds it wrong. The shade that looked right on screen varies between production batches. The delivery that was fine to one warehouse becomes forty deliveries to forty receiving bays.</p>
 <p>Three things reduce the risk:</p>
 <ol>
   <li><strong>Approve a structural sample loaded to 30%,</strong> not empty. A unit that relies on the product for rigidity collapses exactly when it is working.</li>
-  <li><strong>Approve a printed proof, not a digital one.</strong> The digital proof confirms placement; only a printed one confirms color.</li>
-  <li><strong>Ship flat and keep the assembly to few steps.</strong> Every additional fold is a chance for a store colleague to build it differently.</li>
+  <li><strong>Approve a printed proof, not a digital one.</strong> The digital proof confirms placement; only a printed one confirms how the ink will look.</li>
+  <li><strong>Ship flat and keep assembly to a few steps.</strong> Every extra fold is a chance for someone to build it differently.</li>
 </ol>
-<p>A floor display has to arrive flat, assemble without tools and then hold its own weight for weeks under fluorescent light. <a href="/product/cardboard-pop-display-boxes/">POP display boxes</a> are engineered for that third part, which is where most fail.</p>
-<p>At the till the constraint is footprint rather than height, and the unit competes for a few square inches. <a href="/product/cardboard-counter-display-units/">Counter display units</a> are sized for it.</p>
-<p>Retailers specify both in formats that rarely match each other, and <a href="/resources/retail-packaging-guide/">the retail packaging guide</a> translates between them.</p>`,
+<p>A floor display has to arrive flat, go up without tools and then hold its own weight for weeks under store lighting. <a href="/product/cardboard-pop-display-boxes/">POP display boxes for store rollouts</a> are engineered for that third part, which is where most fail.</p>`,
     },
     {
-      h2: 'Corporate and promotional packaging',
-      html: `<p>Corporate gifting and employee kits are short runs on fixed dates, which suits digital printing — no plate cost at 100 units, and artwork that can change until late.</p>
-<p>For onboarding and employee kits, <a href="/product/cardboard-welcome-kit-boxes/">welcome kit boxes with fitted inserts</a> hold the contents in a fixed arrangement so every box opens the same way.</p>
-<p>Client gifting asks the same structure to look more expensive than it costs, which is what <a href="/product/cardboard-corporate-gift-packaging/">corporate gift packaging</a> is finished for.</p>`,
+      h2: 'Why displays sag in week three',
+      html: `<p>Corrugated creeps under sustained load. A unit strong enough to arrive intact can still lean after a few weeks of full shelves in a warm store. The grade must be chosen for the dwell time, not the truck ride.</p>
+<p>At the register the constraint is footprint rather than height. A counter unit competes for a few square inches and is knocked by every customer who reaches past it. Retailers also cap the height so staff can see over it. A wider base and a lower center of gravity matter more there than extra board.</p>
+<p>Keeping the whole rollout on one press run is the best way to keep every store matching. <a href="/product/cardboard-counter-display-units/">Counter display units sized for checkouts</a> are quoted for the full store count at once.</p>`,
     },
     {
-      h2: 'Distribution volume',
-      html: `<p>At distribution quantities the meaningful saving is structural: consolidating a sprawling box range so each remaining size earns a real volume price. Send a month of shipment dimensions and we will model the ladder rather than quote from a list. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale ordering</a> shows where the breaks fall.</p>`,
+      h2: 'Samples for Dallas Market Center buyers',
+      html: `<p>The Dallas Market Center hosts wholesale markets for gifts, home decor, apparel and toys several times a year. Brands that exhibit there need packaging that sells to a store buyer, not just to a shopper.</p>
+<ul>
+  <li><strong>Line sheets and samples</strong> travel in presentation boxes that open cleanly on a booth table.</li>
+  <li><strong>Retail-ready packs</strong> show buyers how the product will sit on their shelf.</li>
+  <li><strong>Case packs</strong> prove the brand can ship to a store in sensible quantities.</li>
+  <li><strong>Short digital runs</strong> let a brand test a new box at one market before committing.</li>
+</ul>
+<p>Market dates are fixed, so artwork should be approved with room for 7 to 10 business days of production and transit. <a href="/product/cardboard-presentation-boxes/">Presentation boxes for trade samples</a> give a booth a finished look at low quantities.</p>`,
+    },
+    {
+      h2: 'Corporate gifting from head offices',
+      html: `<p>Corporate gifting and employee kits are short runs on fixed dates, which suits digital printing: no plate cost at 100 units, and artwork that can change until late.</p>
+<p>Onboarding kits hold the contents in a fixed arrangement so every new hire opens the same thing. Client gifts ask the same structure to look more expensive than it is, usually through a printed interior, a magnetic closure or a soft-touch finish.</p>
+<p>Year-end gifting is the crunch point. Plan by early fall, since every office in the city wants its boxes in December. <a href="/product/cardboard-welcome-kit-boxes/">Welcome kit boxes with fitted inserts</a> handle both onboarding and client programs.</p>`,
+    },
+    {
+      h2: 'Restaurant chains run from Dallas',
+      html: `<p>A long list of restaurant brands keep their headquarters in the Dallas area, and their packaging is written once and used in hundreds of kitchens. A specification that is slightly wrong gets repeated everywhere.</p>
+<p>Chain packaging is judged on things a single restaurant rarely thinks about. The box must fold the same way for a new hire on day one. It must fit a standard delivery bag and a drive-through window. The logo has to match the signage in every market.</p>
+<p>The safest route is to test a box in a handful of units before approving it chain-wide. A small digital run for that pilot costs little, and changes made at that stage cost nothing at scale.</p>
+<p>Once approved, the spec should be locked and ordered on a schedule. Chains that let each region buy its own boxes end up with slightly different versions in every market, which undoes the point of a central spec.</p>`,
+    },
+    {
+      h2: 'State Fair season at Fair Park',
+      html: `<p>Each fall the State Fair of Texas runs for weeks at Fair Park, and its fried food is famous in its own right. Concession stands serve huge volumes of greasy, hot food to people who eat while walking.</p>
+<p>That calls for open trays and boats rather than closed boxes, with a grease-resistant coating and a folded edge that stays rigid in one hand. Stands that sell for weeks straight benefit from ordering one printed design in volume. Fall weather in North Texas can swing from hot afternoons to storms, so flat stock needs to be stored dry behind the stand rather than under the counter. <a href="/resources/food-packaging-box-guide/">Our food packaging box guide</a> covers coatings for fried food.</p>`,
+    },
+    {
+      h2: 'Distribution volume and box ladders',
+      html: `<p>At distribution quantities the real saving is structural. Most companies carry too many box sizes, and each one is bought in quantities too small to earn a good price. Consolidating the range lets each remaining size reach a better volume break.</p>
+${specTable('A consolidated box ladder', ['Tier', 'Role', 'What it replaces'], [
+  ['<strong>Small</strong>', 'Single items and accessories', 'Several near-identical small sizes'],
+  ['<strong>Medium</strong>', 'Most common order', 'Two or three medium sizes with filler'],
+  ['<strong>Large</strong>', 'Multi-item orders', 'Oversize boxes used only occasionally'],
+  ['<strong>Heavy</strong>', 'Dense or bulk goods', 'Double-boxing with two single wall boxes'],
+])}
+<p>Send a month of shipment dimensions and we will model the ladder rather than quote from a list. <a href="/product-category/wholesale-cardboard-boxes/">Wholesale cardboard box pricing breaks</a> show where the steps fall.</p>`,
     },
   ],
   faqHeading: 'Dallas packaging questions',
   faqs: [
-    { q: 'How do I stop a display unit collapsing in store?', a: 'Approve a structural sample loaded to about 30% of capacity. Units that rely on the product for rigidity stand up full and fail half empty, which is when they are actually selling.' },
-    { q: 'Should display units ship flat or assembled?', a: 'Flat, for anything at rollout volume — the freight saving is substantial. Keep the assembly to few steps, or supply part-assembled, so store colleagues build them consistently.' },
-    { q: 'How do I keep color consistent across a rollout?', a: 'Use offset or flexo with a mixed spot ink rather than digital, and approve a printed proof rather than a digital one. Digital color drifts slightly between batches.' },
-    { q: 'Can you deliver to multiple store receiving bays?', a: 'Yes. Give us all the addresses and any booking or labeling requirements at quote stage so the freight is priced correctly rather than adjusted afterwards.' },
-    { q: 'What lead time should a rollout allow?', a: 'Around seven weeks from brief to delivered stock with no round trips. Build in contingency for a first project with a new retailer — the structural approval and printed proof are the stages worth protecting.' },
-    { q: 'Why do display units collapse in store rather than in transit?', a: 'Because they hold weight for weeks under warm lights rather than for days in a truck. Corrugated creeps under sustained load, and a unit strong enough to arrive intact can still sag by week three. The grade is specified for the dwell, not the journey.' },
-    { q: 'Should a display ship flat or assembled to a store?', a: 'Flat, unless store staff cannot assemble it. Flat costs a fraction to freight and arrives square. Assembled units arrive creased at the folds from handling, and the freight volume on a full rollout is substantial.' },
-    { q: 'How is color kept consistent across a rollout of several hundred stores?', a: 'By running the whole rollout at once on one process, with a spot ink rather than a four-color build. Splitting a rollout across production dates is the most common cause of two stores looking different.' },
-    { q: 'Can deliveries go to individual store receiving bays?', a: 'Yes, though most rollouts go to a distribution center and are broken down there, which is cheaper. Where direct store delivery is needed, give us the addresses and any receiving windows at quote stage.' },
-    { q: 'What lead time does a multi-store rollout need?', a: 'Production of 8–10 business days, plus transit, plus time for a physical sample to be approved before the full run. It is the sample step that decides whether a rollout is comfortable or rushed.' },
+    { q: 'How do I stop a display unit collapsing in store?', a: 'Approve a structural sample loaded to about 30% of capacity, and choose a grade for weeks of sustained load. Units that rely on the product for rigidity stand up full and fail half empty.' },
+    { q: 'Should display units ship flat or assembled?', a: 'Flat, for anything at rollout volume, since freight costs far less and the units arrive square. Keep assembly to a few steps so store staff build them consistently.' },
+    { q: 'How is print kept consistent across hundreds of stores?', a: 'By running the whole rollout at once on one process, with a spot ink rather than a four-process build. Splitting a rollout across production dates is the most common reason two stores look different.' },
+    { q: 'Can deliveries go to individual store receiving bays?', a: 'Yes, though most rollouts go to a distribution center and are broken down there, which is cheaper. For direct store delivery, give us the addresses and receiving windows at quote stage.' },
+    { q: 'What lead time does a multi-store rollout need?', a: 'Production of 7 to 10 business days, plus transit, plus time to approve a physical sample. The sample step decides whether a rollout is comfortable or rushed.' },
+    { q: 'When should corporate year-end gifts be ordered?', a: 'By early fall. Artwork can change until late with digital print, but December demand is high everywhere, so a confirmed order in October leaves room for proofing.' },
+    { q: 'What packaging works for Market Center samples?', a: 'Presentation boxes that open cleanly on a booth table, plus a retail-ready version showing how the product sits on a shelf. Short digital runs make testing a new design cheap.' },
+  ],
+  products: [
+    { path: '/product/cardboard-pop-display-boxes/', note: 'Floor displays for brands rolling out to hundreds of stores from a Dallas head office, shipped flat and built without tools.' },
+    { path: '/product/cardboard-counter-display-units/', note: 'Compact checkout units that hold up to constant reaching and bumping, quoted for the full store count in one run.' },
+    { path: '/product/cardboard-retail-display-trays/', note: 'Shelf trays that let a store stock straight from the case, useful for brands pitching buyers at the wholesale markets.' },
+    { path: '/product/cardboard-presentation-boxes/', note: 'Clean-opening sample boxes for Dallas Market Center exhibitors showing new lines to store buyers on a booth table.' },
+    { path: '/product/cardboard-welcome-kit-boxes/', note: 'Onboarding kits for corporate headquarters, with fitted inserts so every new hire opens the same arrangement.' },
+    { path: '/product/cardboard-corporate-gift-packaging/', note: 'Client gift boxes with printed interiors for year-end programs, when every office in the city is ordering at once.' },
+    { path: '/product/cardboard-promotional-packaging-boxes/', note: 'Branded boxes for product launches, sales conferences and sponsor giveaways at big city events.' },
   ],
   shop: [
     { path: '/product-category/retail-and-display-packaging/', label: 'Retail and display packaging' },
@@ -239,7 +418,8 @@ export const austin: LocationPage = {
   h1: 'Cardboard Boxes for Austin',
   eyebrow: 'City',
   summary: 'Subscription and direct-to-consumer boxes, hardware packaging, and short-run food and event work.',
-  lede: `<p>Austin sends us more first orders than almost anywhere. A great many are direct-to-consumer brands ordering their first hundred boxes, and the advice at that stage is different from the advice at ten thousand.</p>`,
+  lede: `<p>Austin sends us a lot of first orders. Many come from direct-to-consumer brands ordering their first hundred boxes, and the advice at that stage is different from the advice at ten thousand.</p>
+<p>The rest of the city's demand follows its calendar and its industries: launch kits in March, festival merch in the fall, device boxes for hardware startups and chip suppliers, and trays for food trailers all year.</p>`,
   layout: 'form-in-hero',
   sections: [
     {
@@ -248,40 +428,77 @@ export const austin: LocationPage = {
 <ol>
   <li><strong>Digital printing is the right process at 100 units.</strong> No plate cost, and the artwork can change for the second run without wasting anything.</li>
   <li><strong>Put the budget on the inside.</strong> A printed inner face costs less than a second outside finish and is what customers photograph.</li>
-  <li><strong>Keep the structure simple.</strong> A mailer with a tuck-top does most of what a rigid box does, ships flat, and costs a fraction as much.</li>
+  <li><strong>Keep the structure simple.</strong> A mailer with a tuck-top does most of what a rigid box does, ships flat, and costs a fraction as much. Save rigid boxes for products above a price point where they are expected.</li>
   <li><strong>Do not commit to a year yet.</strong> Volume pricing is real, but a pallet of superseded boxes after a rebrand wipes out the saving.</li>
 </ol>
-<p>The mailer is the only part of the order the customer photographs, so it earns more attention than the shipper behind it. <a href="/product/cardboard-mailing-boxes/">Mailing boxes with a printed inner face</a> put the print where it is actually seen.</p>
-<p>Sizing, dimensional weight and the return journey all interact, and <a href="/resources/ecommerce-packaging-guide/">the ecommerce packaging guide</a> works through them together.</p>`,
+<p>Sizing, dimensional weight and returns all interact. <a href="/resources/ecommerce-packaging-guide/">The ecommerce packaging guide</a> works through them together.</p>`,
     },
     {
       h2: 'Subscription boxes',
-      html: `<p>A subscription box is opened every month and judged against the last one, which justifies a printed interior and a fitted insert in a way a one-off order does not.</p>
-<p>The structural decision that saves the most money is keeping the box fixed and varying only the print. One dieline, one structural approval, and each cycle changes artwork rather than tooling. <a href="/product/cardboard-sleeve-packaging/">Printed sleeves</a> over a plain box take that further.</p>`,
+      html: `<p>A subscription box is opened every month and judged against the last one. That justifies a printed interior and a fitted insert in a way a one-off order does not.</p>
+<p>The structural decision that saves the most money is keeping the box fixed and varying only the print. One dieline and one structural approval, and each cycle changes artwork rather than tooling. A fitted insert can also stay the same if the monthly items share a rough size, which keeps packing fast for a small team. <a href="/product/cardboard-sleeve-packaging/">Printed sleeves over a plain box</a> take that further, since a new sleeve costs far less than a new box.</p>`,
     },
     {
-      h2: 'Hardware and devices',
-      html: `<p>Austin's hardware companies need packaging that protects against shock rather than crush, and that presents well enough to be part of the product. A die-cut corrugated insert holding the device off every wall does the protection; a printed interior does the presentation.</p>
-<p><a href="/product/cardboard-computer-accessory-boxes/">Device packaging with a printed interior</a> handles both at once, which is why it costs less than treating them separately.</p>
-<p>Where the outer can stay plain, <a href="/product/cardboard-box-inserts/">fitted inserts cut to the device</a> carry the protection on their own.</p>`,
+      h2: 'Hardware, chips and connected devices',
+      html: `<p>Austin has a deep hardware base, from chip design and fabrication to consumer electronics startups. Their packaging must protect against shock rather than crush, and often it has to present well enough to be part of the product.</p>
+<p>A die-cut corrugated insert holding the device off every wall does the protection. A printed interior does the presentation. Handling both in one box costs less than treating them separately.</p>
+${specTable('Common device packaging choices', ['Product', 'Main risk', 'Typical build'], [
+  ['<strong>Router or smart home hub</strong>', 'Corner drops', 'Folding carton with a corrugated cradle'],
+  ['<strong>Dev board or sensor kit</strong>', 'Static and loose parts', 'Compartment insert with an anti-static bag'],
+  ['<strong>Wearable or earbuds</strong>', 'Scuffing, theft at retail', 'Rigid box with a molded pulp or board tray'],
+  ['<strong>Replacement parts</strong>', 'Mixed sizes', 'Plain mailer with a partitioned insert'],
+])}
+<p><a href="/product/cardboard-wifi-device-boxes/">Wi-Fi and smart device boxes</a> are a common starting point for connected hardware.</p>`,
     },
     {
-      h2: 'Food trucks and events',
-      html: `<p>Short runs, fixed dates and grease. Digital printing covers the run length, a water-based dispersion coating covers the grease while staying recyclable, and vents high on the side walls stop steam softening the box before it reaches the customer.</p>`,
+      h2: 'SXSW launch and PR kits',
+      html: `<p>Every March, South by Southwest brings brands, startups and press to the city at once. Plenty of companies time a launch for that week and send kits to journalists, investors and creators.</p>
+<p>A good launch kit has a few traits in common:</p>
+<ul>
+  <li><strong>It opens in a clear order,</strong> so the story unfolds the way the brand intends.</li>
+  <li><strong>It fits a hotel room or a venue table,</strong> not a warehouse shelf.</li>
+  <li><strong>It survives a courier,</strong> because many kits are hand-delivered around downtown in a rush.</li>
+  <li><strong>It is ready early,</strong> since the date is fixed and artwork approvals slip.</li>
+</ul>
+<p>Work back from the festival date and allow 7 to 10 business days of production plus transit. <a href="/product/cardboard-pr-kit-boxes/">PR kit boxes with custom inserts</a> hold a mix of items in a set sequence.</p>`,
+    },
+    {
+      h2: 'Records, merch and the music calendar',
+      html: `<p>The live music trade here runs on merch tables, and Austin City Limits Festival in the fall adds a surge of band and brand products. CDs, vinyl, posters and small goods all need packaging that ships to fans after a show.</p>
+<p>Discs need snug sleeves and rigid mailers so they do not crack. Bundles of a record, a shirt and a print work best in a flat mailer with a printed inside panel, since fans often film the unboxing. <a href="/product/cardboard-cd-dvd-packaging-boxes/">CD and DVD packaging boxes</a> suit short runs for a single tour or release.</p>
+<p>Posters and prints go in tubes or in rigid flat mailers, depending on whether the artist wants them rolled. Signed items deserve a stiff board on both sides.</p>`,
+    },
+    {
+      h2: 'Natural food and wellness brands',
+      html: `<p>Austin has a strong natural food and wellness scene, and many small brands here start at farmers markets before moving onto grocery shelves. Snacks, coffee, supplements and body care are the common categories.</p>
+<p>The jump to grocery changes the packaging brief. A retailer wants a case that opens into a shelf tray, a barcode that scans and a unit carton that survives being stocked by staff in a hurry. Recycled and kraft board often suit these brands, because the look matches what the product promises.</p>
+<p>It pays to design the retail carton and the shipping case together. A case sized to hold a round number of units, and to open cleanly on the shelf, keeps the store's stocking time low, which buyers notice. Brands that plan for this early avoid repacking their whole first grocery order by hand.</p>`,
+    },
+    {
+      h2: 'Food trailers and barbecue',
+      html: `<p>Austin food trailers serve from tight windows with little storage. Many trailers park in the same lot for years, while others move between breweries and events. Boxes must be compact when flat, quick to fold and able to handle grease and steam on short runs for pop-ups and events.</p>
+<p>Barbecue adds weight. Brisket sold by the pound, with sides, pushes a thin clamshell past its limit. A water-based dispersion coating deals with the fat while staying recyclable, and vents high on the side walls stop steam from softening the box before it reaches the table. <a href="/product/cardboard-takeout-box/">Takeout boxes with grease-resistant coating</a> hold up to a full plate.</p>
+<p>A trailer name printed on the lid costs little on a digital run and follows the food to offices and parks across town. Keep one size for mains and one for sides to save space in the window.</p>`,
     },
   ],
   faqHeading: 'Austin packaging questions',
   faqs: [
-    { q: 'What should a brand order for its first packaging run?', a: '100 units, digitally printed, in a simple mailer structure with a printed inner face. It is economic, it looks considerably better than an unprinted box, and nothing is wasted when the artwork changes.' },
-    { q: 'Should I commit to a year of boxes to get the price?', a: 'Not on a first order. Volume pricing is real, but a pallet of superseded boxes after a rebrand costs more than the saving. Commit once the artwork and the size are settled.' },
-    { q: 'How do I run a subscription box cheaply across cycles?', a: 'Keep one dieline and vary only the print, or use a plain box with printed sleeves. One structural approval and one tooling cost, with artwork changing per cycle.' },
-    { q: 'What packaging suits a hardware device?', a: 'A die-cut corrugated insert that keeps the device off every wall, in a box with a printed interior. Geometry does the protecting; the print does the presentation.' },
-    { q: 'Can you turn around packaging for a specific event date?', a: 'Production runs 8–10 business days from artwork approval. Tell us the date at quote stage and we will confirm it before you commit.' },
-    { q: 'What should a first packaging run actually include?', a: 'One structure, in the smallest quantity that lets you see it in the hand and photograph it. At 100 units the unit price is high and the total is small, which is the right trade for a first run. Commit to volume after the design has survived a real shipment.' },
-    { q: 'How does a subscription box stay cheap across monthly cycles?', a: 'By keeping one dieline and changing only the print, or by using a plain box with printed sleeves. The tooling is the fixed cost; artwork is the variable one. Redesigning the structure each cycle is what makes subscription packaging expensive.' },
-    { q: 'What does a hardware device need that a general box does not?', a: 'An insert built to the device outline including any protrusions, and a printed interior if the unboxing is part of the product. The corrugated carries the shock; the insert decides whether the device ever touches a wall.' },
-    { q: 'Can packaging be produced to a specific launch or event date?', a: 'Yes, working back from the date through transit and 8–10 business days of production. Send dimensions before the artwork is settled so the dieline can be cut in parallel — that is usually where the time is found.' },
-    { q: 'Is it worth committing to a year of boxes for the price?', a: 'If the design is settled, yes, and call-off delivery means you do not store them. If the design is still moving, no — the saving rarely covers the cost of obsolete stock after a rebrand.' },
+    { q: 'What should a brand order for its first packaging run?', a: '100 units, digitally printed, in a simple mailer structure with a printed inner face. It is economic, it looks far better than a plain box, and nothing is wasted when the artwork changes.' },
+    { q: 'Is it worth committing to a year of boxes for the price?', a: 'If the design is settled, yes, and call-off delivery means you do not store them. If the design is still moving, no, since the saving rarely covers obsolete stock after a rebrand.' },
+    { q: 'How does a subscription box stay cheap across monthly cycles?', a: 'By keeping one dieline and changing only the print, or by using a plain box with printed sleeves. Redesigning the structure each cycle is what makes subscription packaging expensive.' },
+    { q: 'What does a hardware device need that a general box does not?', a: 'An insert built to the device outline, including any ports or protrusions, and a printed interior if unboxing is part of the product. The insert decides whether the device ever touches a wall.' },
+    { q: 'Can packaging be produced for a launch during SXSW?', a: 'Yes, working back from the date through transit and 7 to 10 business days of production. Send dimensions before the artwork is final so the dieline can be made in parallel.' },
+    { q: 'What box stops brisket from soaking through?', a: 'A coated board with a dispersion barrier, sized so the meat is not crammed against the lid. Side vents let steam out so the box stays firm.' },
+    { q: 'Do you ship to Austin for free?', a: 'Yes, shipping is free anywhere in the US. Quotes usually come back within one business day, and design support is free.' },
+  ],
+  products: [
+    { path: '/product/cardboard-sleeve-packaging/', note: 'Printed sleeves for subscription brands that keep one plain box and change only the artwork each month.' },
+    { path: '/product/cardboard-computer-accessory-boxes/', note: 'Device boxes with fitted inserts for hardware startups shipping keyboards, hubs and cables straight to customers.' },
+    { path: '/product/cardboard-wifi-device-boxes/', note: 'Cradled cartons for routers, sensors and smart home gear coming out of connected hardware companies across the city.' },
+    { path: '/product/cardboard-gadget-kit-boxes/', note: 'Compartment boxes for dev kits and maker bundles with many small parts that must stay sorted in transit.' },
+    { path: '/product/cardboard-pr-kit-boxes/', note: 'Launch kits for brands timing a reveal to SXSW week, opening in a set order for press and creators.' },
+    { path: '/product/cardboard-influencer-send-out-boxes/', note: 'Unboxing-ready mailers for DTC brands seeding products with creators, printed inside because that is what gets filmed.' },
+    { path: '/product/cardboard-cd-dvd-packaging-boxes/', note: 'Snug disc packaging for bands and labels selling on tour and around festival season, in runs as short as 100.' },
   ],
   shop: [
     { path: '/product/cardboard-mailing-boxes/', label: 'Mailing boxes' },
