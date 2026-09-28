@@ -3,8 +3,8 @@ import { specTable } from '../../../lib/seo/blocks';
 
 export const jacksonville: LocationPage = {
   slug: 'jacksonville', kind: 'city', name: 'Jacksonville', stateName: 'Florida', stateSlug: 'florida', region: 'Southeast',
-  title: 'Cardboard Boxes in Jacksonville | Port Freight & Distribution',
-  description: 'Cardboard packaging for Jacksonville businesses — export crates that skip timber treatment rules, humid-climate board specification and distribution volume.',
+  title: 'Cardboard Boxes in Jacksonville | Port Freight & Navy Moves',
+  description: 'Cardboard packaging for Jacksonville businesses — the Puerto Rico sea lane, I-95 and I-10 distribution, vehicle parts, Navy moves and storm season.',
   h1: 'Cardboard Boxes for Jacksonville',
   eyebrow: 'City',
   summary: 'Boxes for the Puerto Rico sea lane, I-95 and I-10 distribution, vehicle parts, Navy relocations and storm-season stocking.',
@@ -102,8 +102,8 @@ ${specTable('Common part types and what protects them', ['Part type', 'Box', 'In
 
 export const fortWorth: LocationPage = {
   slug: 'fort-worth', kind: 'city', name: 'Fort Worth', stateName: 'Texas', stateSlug: 'texas', region: 'Southwest',
-  title: 'Cardboard Boxes in Fort Worth | Agriculture & Aviation Parts',
-  description: 'Cardboard packaging for Fort Worth businesses — agricultural and feed packaging, aviation component boxes with fitted inserts, and bulk ordering.',
+  title: 'Cardboard Boxes in Fort Worth | Aerospace & Western Wear',
+  description: 'Cardboard packaging for Fort Worth businesses — aerospace part boxes, boot and hat packaging, Stock Show awards, Alliance freight and museum prints.',
   h1: 'Cardboard Boxes for Fort Worth',
   eyebrow: 'City',
   summary: 'Aerospace part boxes, western wear and hat packaging, Stock Show awards, Alliance freight and museum print shipping.',
@@ -316,8 +316,8 @@ ${specTable('A typical apparel box ladder', ['Size', 'What it carries', 'Share o
 
 export const charlotte: LocationPage = {
   slug: 'charlotte', kind: 'city', name: 'Charlotte', stateName: 'North Carolina', stateSlug: 'north-carolina', region: 'Southeast',
-  title: 'Cardboard Boxes in Charlotte | Corporate Gifting & Textiles',
-  description: 'Cardboard packaging for Charlotte businesses — corporate gift and welcome kit boxes, textile and apparel packaging, and regional distribution ordering.',
+  title: 'Cardboard Boxes in Charlotte | Corporate Gifts & Motorsport',
+  description: 'Cardboard packaging for Charlotte businesses — welcome kit and client gift boxes, bank records and awards, motorsport merchandise and big-box retail cases.',
   h1: 'Cardboard Boxes for Charlotte',
   eyebrow: 'City',
   summary: 'Welcome kits and client gifts for head offices, bank records and awards, motorsport parts and merchandise, and big-box vendor cases.',
@@ -414,8 +414,8 @@ ${specTable('What financial offices ship and how', ['Item', 'Packaging', 'Why'],
 
 export const indianapolis: LocationPage = {
   slug: 'indianapolis', kind: 'city', name: 'Indianapolis', stateName: 'Indiana', stateSlug: 'indiana', region: 'Midwest',
-  title: 'Cardboard Boxes in Indianapolis | Air Freight & Pharma',
-  description: 'Cardboard packaging for Indianapolis businesses — boxes sized for air freight rate bands, pharmaceutical distribution cartons, and event and sports merchandise.',
+  title: 'Cardboard Boxes in Indianapolis | Race Merch, Games & Events',
+  description: 'Cardboard packaging for Indianapolis businesses — race-month merchandise, tabletop game boxes, convention freight, overnight hub sizing and sports awards.',
   h1: 'Cardboard Boxes for Indianapolis',
   eyebrow: 'City',
   summary: 'Race-month merchandise, tabletop game boxes, convention freight, overnight hub sizing, logistics parks and sports awards.',

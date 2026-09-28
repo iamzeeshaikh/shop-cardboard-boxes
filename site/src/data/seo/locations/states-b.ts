@@ -322,7 +322,7 @@ ${specTable('Export carton checklist', ['Check', 'Why it matters', 'What to spec
 export const northCarolina: LocationPage = {
   slug: 'north-carolina', kind: 'state', name: 'North Carolina', region: 'Southeast',
   title: 'Cardboard Boxes in North Carolina | Furniture & Biotech',
-  description: 'Cardboard packaging for North Carolina businesses — oversized furniture cartons, medical and laboratory packaging, and textile and apparel boxes.',
+  description: 'Cardboard packaging for North Carolina businesses — oversized furniture cartons, medical and laboratory packaging, and seasonal farm and holiday boxes.',
   h1: 'Cardboard Boxes for North Carolina',
   eyebrow: 'Southeast',
   summary: 'Oversized furniture cartons, laboratory and medical packaging, and seasonal boxes for sweet potatoes, Fraser firs and craft drinks.',
