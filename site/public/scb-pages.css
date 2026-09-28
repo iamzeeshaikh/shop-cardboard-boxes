@@ -630,3 +630,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible,
 .scb-location .scb-thumbcard img { aspect-ratio: 4 / 3; }
 .scb-location .scb-thumbcard p { line-height: 1.55; color: var(--scb-body); }
 @media (max-width: 860px) { .scb-hero-mosaic { aspect-ratio: 16 / 10; margin-top: 8px; } }
+.scb-ind { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 18px 0 4px; }
+.scb-ind-label { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--scb-ink); }
+.scb-ind-chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.scb-ind-chips li { margin: 0; padding: 6px 13px; border-radius: 999px; background: var(--scb-blue-tint); border: 1px solid #ddcfae; color: var(--scb-ink); font-size: 13.5px; font-weight: 600; }
+.scb-loc-top-heading { margin: 40px 0 0; font-size: 20px; }
+.scb-location .scb-thumbcard .scb-card-meta { color: #8a6d2b; }

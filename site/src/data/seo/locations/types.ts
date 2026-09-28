@@ -16,6 +16,19 @@ export interface LocationSection {
  * local warehouse, office, phone number, delivery fleet or pickup point, and they
  * carry no LocalBusiness schema, because none of those things exist.
  */
+/**
+ * Industries a location's recommended boxes are grouped under. A fixed list, so the
+ * chips read consistently from page to page.
+ */
+export const INDUSTRIES = [
+  'Bakery & desserts', 'Snacks & confectionery', 'Restaurants & takeout', 'Specialty food',
+  'Wine, beer & spirits', 'Coffee & tea', 'Beauty & cosmetics', 'Health & wellness',
+  'Jewelry & accessories', 'Electronics & tech', 'Apparel & footwear', 'Gifts & souvenirs',
+  'Events & weddings', 'Candles & home fragrance', 'Subscriptions & ecommerce',
+  'Corporate & promotional', 'Music & entertainment', 'Retail stores',
+] as const;
+export type Industry = typeof INDUSTRIES[number];
+
 export interface LocationPage {
   slug: string;
   kind: 'state' | 'city';
@@ -44,7 +57,7 @@ export interface LocationPage {
    * Six to eight products shown as photo cards, each with a note written for this
    * place. No two pages share more than three of them.
    */
-  products: { path: string; note: string }[];
+  products: { path: string; note: string; industry: Industry }[];
   shop: LocationLink[];
   guides: LocationLink[];
   /** One line for the hub card. */

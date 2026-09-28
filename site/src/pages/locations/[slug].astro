@@ -58,10 +58,31 @@ const categoryPhoto = (categoryPath: string) => {
   return first ? photoFor(first.path) : undefined;
 };
 
-// Products chosen for this page, each with a note written for this place.
+// Small boxes chosen for this page, each tagged with the industry it serves there.
 const productItems = (location.products ?? []).flatMap((item) => {
   const photo = photoFor(item.path);
-  return photo ? [{ path: item.path, title: photo.title, image: photo.image, alt: photo.alt, blurb: item.note }] : [];
+  return photo ? [{ path: item.path, title: photo.title, image: photo.image, alt: photo.alt, blurb: item.note, meta: item.industry }] : [];
+});
+// The industries this place's picks are grouped under, in the order the page ranks them.
+const industries = [...new Set((location.products ?? []).map((item) => item.industry))];
+
+/**
+ * The site's most-clicked small boxes in Search Console. Small formats sell in the
+ * largest quantities, so every location page carries them alongside its own picks.
+ */
+const TOP_SMALL_BOXES: { path: string; blurb: string }[] = [
+  { path: '/product/single-cardboard-boxes/', blurb: 'Single shipping boxes for one product per order.' },
+  { path: '/product/round-cardboard-boxes/', blurb: 'Round boxes with lids for gifts, candles and hats.' },
+  { path: '/product/cardboard-shoe-boxes/', blurb: 'Lidded shoe boxes that stack on a shelf.' },
+  { path: '/product/cardboard-boxes-for-bottles/', blurb: 'Bottle boxes with cells that keep glass apart.' },
+  { path: '/product/pink-cardboard-boxes/', blurb: 'Pink mailers and gift boxes for brands that want color.' },
+  { path: '/product/cardboard-bakery-boxes/', blurb: 'Food-grade bakery boxes for cakes and pastries.' },
+  { path: '/product/4x4-cardboard-boxes/', blurb: '4 x 4 inch boxes for small items and samples.' },
+  { path: '/product/tiny-cardboard-boxes/', blurb: 'Tiny boxes for jewelry, samples and accessories.' },
+];
+const topItems = TOP_SMALL_BOXES.flatMap((item) => {
+  const photo = photoFor(item.path);
+  return photo ? [{ path: item.path, title: photo.title, image: photo.image, alt: photo.alt, blurb: item.blurb, meta: 'Most popular' }] : [];
 });
 
 const facts = location.facts?.length
@@ -82,8 +103,14 @@ const heroMosaic = productItems.length >= 3
 const productsBlock = productItems.length
   ? `<section class="scb-section scb-loc-products">
       <h2>Boxes we recommend for ${esc(location.name)} businesses</h2>
-      <p class="scb-lede">Each one is made to order in your size, from $0.20 a box with a 100-box minimum and free shipping to any address in ${esc(location.name)}.</p>
+      <p class="scb-lede">Small boxes, made to order in your size, from $0.20 a box with a 100-box minimum and free shipping to any address in ${esc(location.name)}.</p>
+      <div class="scb-ind">
+        <span class="scb-ind-label">Top industries in ${esc(location.name)}</span>
+        <ul class="scb-ind-chips">${industries.map((industry) => `<li>${esc(industry)}</li>`).join('')}</ul>
+      </div>
       ${productCards(productItems, 4)}
+      <h3 class="scb-loc-top-heading">Our most popular small boxes</h3>
+      ${productCards(topItems, 4)}
     </section>`
   : '';
 
