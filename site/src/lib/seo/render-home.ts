@@ -2,7 +2,7 @@ import searchIndex from '../../../public/product-search.json';
 import { getSnapshot } from '../snapshots';
 import type { Snapshot } from '../snapshots';
 import { enhance } from './enhance';
-import { productCards, linkRow } from './blocks';
+import { productCards, linkRow, specTable } from './blocks';
 import { upgradeImages, webpFor } from './images';
 import { esc } from './util';
 import { CATEGORY_NAV } from '../../data/seo/categories';
@@ -100,6 +100,52 @@ const SHELVES: { title: string; blurb: string; category: { path: string; label: 
   },
 ];
 
+/**
+ * Buying guide for the buyer terms the homepage is shown for but rarely clicked:
+ * "boxes", "boxes for sale", "cheap shipping boxes", "how much are cardboard boxes".
+ * Small boxes lead, because they are what customers order most. The one link in the
+ * section points "corrugated boxes" at its product page, which the homepage had been
+ * outranking. Price and minimum are the ones every product page already states.
+ */
+const BUY_ROWS: [string, string, string, string][] = [
+  ['Cheap shipping boxes', 'Single cardboard boxes', 'Single wall', 'One product per order'],
+  ['Small parcels', '4 x 4 and small cardboard boxes', 'E or B flute', 'Samples, accessories and small items'],
+  ['Gifts and retail', 'Round boxes with lids', 'Paperboard or rigid board', 'Candles, hats and gift sets'],
+  ['Shoes and apparel', 'Shoe boxes', 'Paperboard or E flute', 'Footwear that stacks on a shelf'],
+  ['Bottles and jars', 'Bottle boxes with cells', 'Corrugated with dividers', 'Glass bottles and jars'],
+  ['Bakery and food', 'Bakery boxes', 'Food-grade paperboard', 'Cakes, pastries and cookies'],
+  ['Heavy or bulky goods', 'Corrugated boxes', 'Double or triple wall', 'Parts, tools and bulk shipments'],
+];
+
+function buyingGuideHtml(): string {
+  return `<section class="scb-section scb-home-buy">
+      <h2>Cardboard boxes for sale, from $0.20 a box</h2>
+      <p class="scb-lede">Every box is made to order in the size you need. Prices start at $0.20 a box. The minimum order is 100 boxes, and shipping inside the US is free.</p>
+      ${specTable('Which box to order for the job', ['What you need', 'Box to order', 'Board', 'Typical use'], BUY_ROWS.map((row) => row.map(esc)))}
+      <p>Small boxes are what most customers order, because they ship cheaply and sell in large quantities. For heavier loads, <a href="/product/corrugated-cardboard-boxes/">corrugated boxes in double or triple wall</a> carry the weight without a bigger footprint.</p>
+    </section>
+    <section class="scb-section scb-tinted">
+      <h2>How much are cardboard boxes?</h2>
+      <p>Plain boxes start at $0.20 each, and the price per box falls as the order grows. Four things set the final price:</p>
+      <ul>
+        <li><strong>Size.</strong> A bigger box uses more board.</li>
+        <li><strong>Board grade.</strong> Double and triple wall cost more than single wall.</li>
+        <li><strong>Printing.</strong> Plain boxes cost least. Digital print suits runs under about 500 boxes. Offset and flexo pay off above that.</li>
+        <li><strong>Quantity.</strong> Setup is spread across the whole run, so 1,000 boxes cost less each than 100.</li>
+      </ul>
+      <p>Send us the size and quantity and we will price it exactly. No card is needed.</p>
+    </section>
+    <section class="scb-section">
+      <h2>How to order boxes in four steps</h2>
+      <ol>
+        <li>Pick a box style from the table above or from the full catalog.</li>
+        <li>Send the inside length, width and height in inches, plus the quantity.</li>
+        <li>Get a quote with board options and a lead time, usually within one business day.</li>
+        <li>Approve the proof. Boxes ship free inside the US in 7–10 business days.</li>
+      </ol>
+    </section>`;
+}
+
 // The flat grid occupies one Elementor container. Its markers are stable, so the
 // replacement is anchored to them rather than to a byte offset.
 const GRID_START = '<div class="elementor-element elementor-element-0e7dbd7';
@@ -128,6 +174,7 @@ function shelfHtml(): string {
   }).join('');
 
   return `<div class="scb-home-shelves">
+    ${buyingGuideHtml()}
     <section class="scb-section scb-tinted">
       <h2>Shop by collection</h2>
       <p class="scb-lede">Ten collections covering every box we make. Each one opens with buying guidance for that kind of packaging, not just a grid.</p>
@@ -165,9 +212,15 @@ export function renderHome(): Snapshot {
 
   const start = enhanced.contentHtml.indexOf(GRID_START);
   const end = enhanced.contentHtml.indexOf(GRID_AFTER);
-  const html = start >= 0 && end > start
+  const withShelves = start >= 0 && end > start
     ? enhanced.contentHtml.slice(0, start) + shelfHtml() + enhanced.contentHtml.slice(end)
     : enhanced.contentHtml + shelfHtml();
+  // The recovered H1 named no search term. It now says what the page sells, in the
+  // words people search with. The title and meta description are unchanged.
+  const html = withShelves.replace(
+    '>Strong, Sustainable Cardboard Boxes for Every Need</h1>',
+    '>Cardboard Boxes for Sale, Made to Your Size</h1>',
+  );
 
   // The hero image is the largest contentful paint on the homepage.
   const hero = /<img\b[^>]*\ssrc="(\/wp-content\/uploads\/[^"]+)"/.exec(html);

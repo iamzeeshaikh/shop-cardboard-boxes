@@ -306,6 +306,15 @@ ${specTable('The levers, ranked', ['Lever', 'Where the saving comes from', 'Risk
   ['Lower board grade', 'Board and inbound freight', 'High — damage costs more'],
 ])}
 <p>If you want this applied to your own numbers, send us a month of order dimensions and your carrier rate card. <a href="/product-category/wholesale-cardboard-boxes/">Volume pricing</a> is quoted against the ladder that comes out of it rather than against a standard list.</p>`,
+  faqHeading: 'Cost questions',
+  faqs: [
+    { q: 'What is the biggest way to cut shipping costs?', a: 'Right-size the box. Carriers bill on dimensional weight, so empty space is charged as if it were weight, and a smaller box often saves more than any change to the board.' },
+    { q: 'How many box sizes should I stock?', a: 'Three or four covers most product ranges. Fewer sizes ordered together reach better price breaks and keep the packing bench simple.' },
+    { q: 'Should shipping boxes be printed?', a: 'Often not. A printed transit box is recycled soon after it arrives; branded tape, a label or a printed inner box gives most of the effect for less.' },
+    { q: 'Does ordering more boxes at once lower the price?', a: 'Yes. Setup costs are spread over the whole run, so the price per box falls as quantity rises. Plan around an annual volume if your sizes and artwork are stable.' },
+    { q: 'Is a cheaper board grade worth it?', a: 'Only after the box fits well and damage is under control. Dropping a grade on a box that already fails in transit usually costs more in returns than it saves.' },
+    { q: 'Do mailer boxes save money?', a: 'They can. A self-closing mailer packs faster than a taped carton and removes the tape, although it costs a little more per unit.' },
+  ],
   shop: [
     { path: '/product-category/wholesale-cardboard-boxes/', label: 'Wholesale and bulk pricing' },
     { path: '/product/custom-size-cardboard-boxes/', label: 'Custom size boxes' },

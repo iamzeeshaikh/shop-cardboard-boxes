@@ -5,6 +5,7 @@ import { shopRoot, shopPageDescription } from '../../data/seo/shop';
 import { META_OVERRIDES } from '../../data/seo/meta-overrides';
 import { PRODUCT_EXTRAS, RESOURCE_LINKS_BY_CATEGORY } from '../../data/seo/product-extras';
 import { PAGE_INTROS } from '../../data/seo/page-intros';
+import { PAGE_FAQS } from '../../data/seo/page-faqs';
 import { LOCATIONS } from '../../data/seo/locations';
 import { usSpellingHtml, usSpellingText } from './us-spelling';
 import { extractProductFaqs } from './extract';
@@ -266,6 +267,14 @@ function enhanceGeneric(snapshot: Snapshot): Snapshot {
     }${intro.h1 ? `<h1>${esc(intro.h1)}</h1>` : ''}${intro.lede ?? ''}</div><div></div></div></div>`;
     html = header + html + (intro.after ? `<div class="scb-append">${intro.after}</div>` : '');
     jsonLd.push(breadcrumbJsonLd(intro.crumbs));
+  }
+
+  // A visible FAQ section and its FAQPage schema, built from the same list so the two
+  // cannot disagree.
+  const pageFaqs = PAGE_FAQS[snapshot.path];
+  if (pageFaqs) {
+    html += `<div class="scb-append">${faqHtml(pageFaqs.faqs, pageFaqs.heading)}</div>`;
+    jsonLd.push(faqJsonLd(pageFaqs.faqs, snapshot.path));
   }
 
   return {

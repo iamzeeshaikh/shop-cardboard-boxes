@@ -177,6 +177,15 @@ ${specTable('Flute profiles at a glance', ['Flute', 'Height', 'Cushioning', 'Pri
 <h2>Choosing quickly</h2>
 <p>Most decisions collapse to three cases. A shipping box that will be stacked: C flute single wall, or BC double wall if it is heavy. A retail carton that has to look good: E flute. A small premium box: F flute. Anything genuinely fragile and unstacked: A flute.</p>
 <p>If you are specifying a box rather than reading for interest, the practical route is to tell us the product weight, the box size and whether it stacks — <a href="/product-category/cardboard-boxes-by-material-strength/">the board strength collection</a> is organized around exactly that.</p>`,
+  faqHeading: 'Flute questions',
+  faqs: [
+    { q: 'What is a flute in cardboard?', a: 'The wavy layer between the flat liners of corrugated board. Its height decides how much the board cushions, how high it stacks and how well it prints.' },
+    { q: 'Which flute is best for shipping boxes?', a: 'C flute is the general-purpose shipping flute and the usual default for single wall boxes. B flute suits retail-facing shipping boxes that also need good print.' },
+    { q: 'Which flute is best for small boxes?', a: 'E or F flute. Below about 4 inches on any side, taller flutes crack at the fold, so a fine flute is usually necessary rather than optional.' },
+    { q: 'What does BC flute mean?', a: 'A double wall board with a B flute outer and a C flute inner. It combines a printable surface with cushioning and suits heavier or palletized freight.' },
+    { q: 'Why do flute lines show through my print?', a: 'Large areas of solid color can reveal the flutes underneath, which is called washboarding. A finer flute or a laminated print sheet reduces it.' },
+    { q: 'Does a taller flute always mean a stronger box?', a: 'Not always. Taller flutes cushion and stack better, but a well-fitted box in a finer flute can outperform a loose box in a taller one.' },
+  ],
   shop: [
     { path: '/product/corrugated-cardboard-boxes/', label: 'Corrugated cardboard boxes' },
     { path: '/product/double-wall-cardboard-boxes/', label: 'Double wall boxes' },
@@ -314,6 +323,15 @@ ${specTable('Structures compared', ['Style', 'Ships flat', 'Needs tape', 'Relati
   ['Two-piece tray and lid', 'Yes', 'No', 'Medium', 'Indefinitely'],
   ['Rigid box', 'No', 'No', 'Highest', 'Indefinitely'],
 ])}`,
+  faqHeading: 'Box style questions',
+  faqs: [
+    { q: 'What is the cheapest box style?', a: 'The regular slotted carton. It is cut from a single blank, ships flat and uses board efficiently, which makes it the lowest cost per unit for shipping.' },
+    { q: 'What is the difference between a mailer and a regular slotted carton?', a: 'A mailer has a hinged lid that tucks into the front wall, so it closes without tape and has a printable inside. A regular slotted carton has four flaps that meet and must be taped.' },
+    { q: 'Which box style is used for retail cartons?', a: 'The tuck-end carton, usually in thin paperboard. It is the standard for cosmetics, food and supplements because it prints well and closes neatly on a shelf.' },
+    { q: 'What is a crash-lock base?', a: 'A pre-glued base that locks into place when the carton is opened out. It saves packing time at volume, costs slightly more per unit and cannot be flattened again.' },
+    { q: 'Why do rigid boxes cost more?', a: 'They are not folded. A chipboard frame is assembled and wrapped in printed paper, which takes more material and labor, and they ship made up rather than flat.' },
+    { q: 'Which style suits a subscription box?', a: 'Usually a mailer. It packs in one motion, needs no tape and gives a printable inside face for the unboxing.' },
+  ],
   shop: [
     { path: '/product-category/cardboard-boxes-for-specific-uses/', label: 'Boxes for specific uses' },
     { path: '/product/cardboard-mailing-boxes/', label: 'Mailing boxes' },

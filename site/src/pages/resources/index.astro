@@ -2,11 +2,19 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { toSnapshot } from '../../lib/seo/chrome';
 import { RESOURCES, RESOURCE_TOPICS } from '../../data/seo/resources';
-import { breadcrumbHtml, breadcrumbJsonLd, esc, abs } from '../../lib/seo/util';
+import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from '../../lib/seo/util';
 import { cta, linkRow } from '../../lib/seo/blocks';
 import type { Resource } from '../../data/seo/resources';
 
 const crumbs = [{ name: 'Home', path: '/' }, { name: 'Packaging guides', path: '/resources/' }];
+
+const HUB_FAQS = [
+  { q: 'Which guide should I read first?', a: 'Start with box sizes, then board strength, then how to choose a shipping box. Those three answer most first questions about specifying packaging.' },
+  { q: 'Who writes these guides?', a: 'The people who quote these boxes every day. Each guide shows the date it was last reviewed.' },
+  { q: 'Are the guides free to use?', a: 'Yes. They are free to read and there is nothing to sign up for.' },
+  { q: 'Can you recommend a box for my product?', a: 'Yes. Send the product dimensions and roughly what you ship, and we reply with a box, a board grade and a quote, usually within one business day.' },
+  { q: 'Do the guides cover small retail boxes as well as shipping boxes?', a: 'Yes. They cover folding cartons, mailers and rigid boxes as well as corrugated shipping boxes, including board choice and printing for each.' },
+];
 
 const TOPIC_BLURB: Record<string, string> = {
   Specification: 'Getting the dimensions, structure and closure right before anything is printed.',
@@ -66,6 +74,7 @@ const contentHtml = `<div class="site-content">
       { path: '/products/', label: 'All 186 box styles' },
     ])}
   </section>
+  ${faqHtml(HUB_FAQS, 'About these guides')}
   ${cta('Still not sure what to specify?', 'Send the product dimensions and roughly what you ship. We will recommend a box, a board grade and a quantity that makes sense — before you commit to anything.', [{ path: '/contact-us/', label: 'Ask a packaging specialist' }, { path: '/design-your-box/', label: 'Design your box', kind: 'ghost' }])}
 </div>`;
 
@@ -77,6 +86,7 @@ const snapshot = toSnapshot({
   bodyClass: 'scb-resource-hub',
   jsonLd: [
     breadcrumbJsonLd(crumbs),
+    faqJsonLd(HUB_FAQS, '/resources/'),
     JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',

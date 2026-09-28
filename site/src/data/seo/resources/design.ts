@@ -55,6 +55,15 @@ ${specTable('Board materials compared', ['Material', 'Structure', 'Print', 'Recy
   <li><strong>Soft touch</strong> — a textured film with a distinctive velvety feel, used almost exclusively on premium packaging.</li>
 </ul>
 <p><a href="/resources/recyclable-cardboard-packaging/">The recyclability guide</a> covers which of these survive a paper stream and which do not.</p>`,
+  faqHeading: 'Material questions',
+  faqs: [
+    { q: 'What is the difference between cardboard and corrugated board?', a: 'Cardboard is an everyday word covering several materials. Corrugated board has a fluted layer between two liners and is what shipping boxes are made from.' },
+    { q: 'What is SBS board used for?', a: 'SBS is a bleached board that is white all the way through. It is used for premium folding cartons such as cosmetics, pharmaceutical packs and confectionery because it prints very well.' },
+    { q: 'Why do colors look muted on kraft board?', a: 'The brown base shifts every ink printed on it. Many brands like the natural look; for accurate color you need a white liner or a white board.' },
+    { q: 'What is chipboard used for?', a: 'Chipboard, also called grayboard, is dense recycled board used as the structure of rigid boxes. It is wrapped in printed paper rather than printed directly.' },
+    { q: 'Is coated recycled board a good choice for retail cartons?', a: 'Often, yes. It gives most of the print quality of SBS at a lower cost and with recycled content, with a slightly grayer base.' },
+    { q: 'Which material is best for small product boxes?', a: 'Paperboard such as SBS, kraft or coated recycled board for retail cartons, and E or F flute corrugated where the box also has to ship.' },
+  ],
   shop: [
     { path: '/product/cardboard-recycled-kraft-boxes/', label: 'Recycled kraft boxes' },
     { path: '/product/white-cardboard-boxes/', label: 'White cardboard boxes' },
