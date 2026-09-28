@@ -127,5 +127,11 @@ export function repairContent(path: string, html: string): string {
     result = result.replace(/<\/main>/i, '</div>');
   }
 
+  // The contact page invited visitors to an office. There is no office open to visitors
+  // (see the locations pages), so the address is offered for mail only.
+  if (path === '/contact-us/') {
+    result = result.replace('Visit our office or mail us at the address above.', 'Mail us at the address above.');
+  }
+
   return result;
 }
