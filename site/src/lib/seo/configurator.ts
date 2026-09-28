@@ -24,14 +24,14 @@ export const MATERIALS: Option[] = [
   { value: 'corrugated-kraft', name: 'Kraft corrugated', note: 'Brown, strong, high recycled content. The shipping default.' },
   { value: 'corrugated-white', name: 'White corrugated', note: 'White outer liner for better print, same structure.' },
   { value: 'sbs', name: 'SBS folding board', note: 'Bleached white through the board. Best print surface, food-safe grades.' },
-  { value: 'recycled', name: 'Recycled board', note: 'High recycled content, slightly greyer base, good print with a coated top.' },
+  { value: 'recycled', name: 'Recycled board', note: 'High recycled content, slightly grayer base, good print with a coated top.' },
   { value: 'rigid-chipboard', name: 'Rigid chipboard', note: 'Structural frame for rigid boxes, wrapped in printed paper.' },
   { value: 'food-grade', name: 'Food-grade board', note: 'Food-contact board with food-safe inks. Coating chosen separately.' },
 ];
 
 export const BOARDS: Option[] = [
   { value: 'single-32', name: 'Single wall · 32 ECT', note: 'Up to about 20 lb. Parcel network, retail, general ecommerce.' },
-  { value: 'double-48', name: 'Double wall · 48 ECT', note: '30–65 lb, or anything palletised and stacked.' },
+  { value: 'double-48', name: 'Double wall · 48 ECT', note: '30–65 lb, or anything palletized and stacked.' },
   { value: 'triple-90', name: 'Triple wall · 90+ ECT', note: '65 lb and above. Machinery, industrial, export.' },
   { value: 'folding', name: 'Folding carton board', note: 'Thin board for retail cartons rather than corrugated.' },
   { value: 'advise', name: 'Recommend one for me', note: 'Tell us the weight in the notes and we will specify it.' },
@@ -47,9 +47,9 @@ export const QUANTITIES: Option[] = [
 
 export const PRINTING: Option[] = [
   { value: 'none', name: 'Unprinted', note: 'Plain kraft or white. Cheapest, and right for most transit outers.' },
-  { value: 'digital', name: 'Digital, full colour', note: 'No plate cost. Best below about 500 units.' },
+  { value: 'digital', name: 'Digital, full color', note: 'No plate cost. Best below about 500 units.' },
   { value: 'offset', name: 'Offset litho', note: 'Photographic quality and exact Pantone matching. From 500 units.' },
-  { value: 'flexo', name: 'Flexo, 1–2 colours', note: 'Direct onto corrugated. Bold flat artwork, from 500 units.' },
+  { value: 'flexo', name: 'Flexo, 1–2 colors', note: 'Direct onto corrugated. Bold flat artwork, from 500 units.' },
   { value: 'inside-out', name: 'Printed inside and out', note: 'Printed interior — the part customers actually photograph.' },
 ];
 
@@ -76,7 +76,7 @@ export const COMPACT_STEP_NAMES = ['Style & size', 'Specification', 'Print & art
 
 /**
  * A small line drawing per box style. The words alone made six near-identical
- * cards; the shape is what a buyer actually recognises. Drawn on one isometric
+ * cards; the shape is what a buyer actually recognizes. Drawn on one isometric
  * grid so the six read as a set, and in board tones rather than the blue-grey
  * the sketch used to borrow from nothing on this site.
  */
@@ -111,12 +111,12 @@ const dimensionFields = (p: string) => `<div class="scb-cfg-fields">
   <div class="scb-cfg-field"><label for="${p}-l">Length</label><input id="${p}-l" name="length_value" type="text" inputmode="decimal" data-required data-kind="number" data-required-message="Enter the internal length." /><span class="scb-cfg-error" role="alert"></span></div>
   <div class="scb-cfg-field"><label for="${p}-w">Width</label><input id="${p}-w" name="width_value" type="text" inputmode="decimal" /><span class="scb-cfg-hint">Leave blank for a round box.</span></div>
   <div class="scb-cfg-field"><label for="${p}-h">Height</label><input id="${p}-h" name="height_value" type="text" inputmode="decimal" data-required data-kind="number" data-required-message="Enter the internal height." /><span class="scb-cfg-error" role="alert"></span></div>
-  <div class="scb-cfg-field"><label for="${p}-unit">Units</label><select id="${p}-unit" name="dimension_unit"><option value="in">Inches</option><option value="mm">Millimetres</option><option value="cm">Centimetres</option></select></div>
+  <div class="scb-cfg-field"><label for="${p}-unit">Units</label><select id="${p}-unit" name="dimension_unit"><option value="in">Inches</option><option value="mm">Millimeters</option><option value="cm">Centimeters</option></select></div>
 </div>`;
 
 const quantityField = (p: string) => `<div class="scb-cfg-fields" style="margin-top:14px"><div class="scb-cfg-field scb-cfg-full"><label for="${p}-qty">Your quantity, if different</label><input id="${p}-qty" name="quantity_custom" type="text" inputmode="numeric" placeholder="e.g. 3,500" /></div></div>`;
 
-const colourField = (p: string) => `<div class="scb-cfg-fields" style="margin-top:14px"><div class="scb-cfg-field scb-cfg-full"><label for="${p}-colour">Brand colours</label><input id="${p}-colour" name="colour_note" type="text" placeholder="e.g. Pantone 2955 C and warm grey" /><span class="scb-cfg-hint">Naming a Pantone helps us tell you whether offset is worth it.</span></div></div>`;
+const colourField = (p: string) => `<div class="scb-cfg-fields" style="margin-top:14px"><div class="scb-cfg-field scb-cfg-full"><label for="${p}-colour">Brand colors</label><input id="${p}-colour" name="colour_note" type="text" placeholder="e.g. Pantone 2955 C and warm gray" /><span class="scb-cfg-hint">Naming a Pantone helps us tell you whether offset is worth it.</span></div></div>`;
 
 const artworkField = (p: string) => `<div class="scb-cfg-fields" style="margin-top:14px"><div class="scb-cfg-field scb-cfg-full"><label for="${p}-file">Upload artwork (optional)</label><input id="${p}-file" name="artwork_file" type="file" accept=".pdf,.ai,.eps,.png,.jpg,.jpeg,.svg" /><span class="scb-cfg-hint">Up to 15 MB — PDF, AI, EPS, PNG, JPG or SVG.</span></div></div>`;
 
@@ -197,7 +197,7 @@ export function configurator({ productName = '', productUrl = '', prefix = 'cfg'
     `<section class="scb-cfg-step"><span class="scb-cfg-stepno">Step 4 of 11</span><h2>Board strength</h2><p>Board grade follows from gross weight and whether the boxes stack. If you are unsure, choose the last option and tell us the weight at the notes step.</p>${group('board_strength', BOARDS, p)}${nav(true, true)}</section>`,
     `<section class="scb-cfg-step"><span class="scb-cfg-stepno">Step 5 of 11</span><h2>Quantity</h2><p>Unit price falls in steps rather than smoothly, because setup costs spread across the run. These are the steps worth planning around.</p>${group('quantity', QUANTITIES, p)}${quantityField(p)}${nav(true, true)}</section>`,
     `<section class="scb-cfg-step"><span class="scb-cfg-stepno">Step 6 of 11</span><h2>Printing</h2><p>Below about 500 units digital is nearly always cheapest. Above it, offset or flexo take over. A printed interior is the option most people underrate.</p>${group('printing', PRINTING, p)}${nav(true, true)}</section>`,
-    `<section class="scb-cfg-step"><span class="scb-cfg-stepno">Step 7 of 11</span><h2>Finish and colour</h2><p>Pick one hero finish and let the rest of the box stay quiet. Laminations complicate recycling, so we will flag the trade-off if it matters to you.</p>${group('finish', FINISHES, p)}${colourField(p)}${nav(true, true)}</section>`,
+    `<section class="scb-cfg-step"><span class="scb-cfg-stepno">Step 7 of 11</span><h2>Finish and color</h2><p>Pick one hero finish and let the rest of the box stay quiet. Laminations complicate recycling, so we will flag the trade-off if it matters to you.</p>${group('finish', FINISHES, p)}${colourField(p)}${nav(true, true)}</section>`,
     `<section class="scb-cfg-step"><span class="scb-cfg-stepno">Step 8 of 11</span><h2>Artwork</h2><p>Dieline preparation, artwork setup and a print-ready proof are included with every order. Tell us where you are and we will pick it up from there.</p>${group('artwork_status', ARTWORK, p)}${artworkField(p)}${nav(true, true)}</section>`,
     `<section class="scb-cfg-step"><span class="scb-cfg-stepno">Step 9 of 11</span><h2>Anything else we should know</h2><p>Product weight, a launch date, an existing box you want matched, a retailer specification — anything here saves a round of questions.</p>${notesField(p)}${nav(true, true)}</section>`,
     `<section class="scb-cfg-step"><span class="scb-cfg-stepno">Step 10 of 11</span><h2>Where should we send the quote?</h2><p>A packaging specialist replies with pricing, board options and a lead time — usually within one working day.</p>${contactFields(p)}${nav(true, true)}</section>`,

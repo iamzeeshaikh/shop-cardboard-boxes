@@ -16,7 +16,7 @@ export const ecommerce: Resource = {
 <p class="scb-lede">Ecommerce packaging has to satisfy three audiences that want different things. The carrier wants small and robust. The packing bench wants fast. The customer wants an experience. Most of the craft is in not letting one of them win outright.</p>
 
 <h2>Start with a week of real orders</h2>
-<p>Not the catalogue — the orders. Export a week of shipments with dimensions and weights. Almost every range clusters far more tightly than the product list suggests, and the cluster is what your box ladder should serve.</p>
+<p>Not the catalog — the orders. Export a week of shipments with dimensions and weights. Almost every range clusters far more tightly than the product list suggests, and the cluster is what your box ladder should serve.</p>
 <p>Sort by largest single dimension, because that is what forces a box size. Then draw three or four cut lines so each box covers roughly a quarter of orders. <a href="/resources/cardboard-box-sizes-guide/">The sizes guide</a> works through this in more detail.</p>
 
 <h2>Control dimensional weight before anything else</h2>
@@ -128,7 +128,7 @@ ${specTable('Grease barrier options', ['Barrier', 'Resists', 'Recycles', 'Typica
     { q: 'Where should vents go on a hot food box?', a: 'High on the side walls rather than in the lid. That lets steam escape without dumping heat straight out of the top, and it keeps condensation off the food.' },
     { q: 'How long does an insulated box hold temperature?', a: 'A cold box with an appropriate coolant typically holds a chilled range through a two to three day window. Performance depends on coolant mass and ambient temperature, so the coolant is sized to your route.' },
     { q: 'Are your food boxes microwave or oven safe?', a: 'Plain uncoated board tolerates short microwave reheating. PE-coated board is not oven safe. If reheating in packaging is part of your service, say so at quote stage so a rated board is specified rather than assumed.' },
-    { q: 'Can I print full colour on food packaging?', a: 'Yes, with food-safe inks. On coated board the quality matches standard retail packaging. On uncoated kraft the colours sit back noticeably, which many bakery brands choose deliberately.' },
+    { q: 'Can I print full color on food packaging?', a: 'Yes, with food-safe inks. On coated board the quality matches standard retail packaging. On uncoated kraft the colors sit back noticeably, which many bakery brands choose deliberately.' },
     { q: 'Do ventilated boxes stack as well as plain ones?', a: 'No. Every die cut removes load-bearing board, so a vented produce box needs a higher board grade than a plain box of the same size to reach the same stacking performance.' },
     { q: 'Are compostable food boxes available?', a: 'Uncoated food-grade board and water-based coatings are broadly compostable in industrial facilities. Home-compostable claims depend on the coating and the local scheme, so we describe what the material is rather than making a blanket claim.' },
   ],
@@ -156,7 +156,7 @@ export const retail: Resource = {
   updated: '2026-08-27',
   readingMinutes: 7,
   body: `
-<p class="scb-lede">Retail packaging is judged twice: once by a buyer looking at labour and fixture fit, and once by a shopper who gives it about three seconds. The two judgements pull in different directions, and the spec sheet usually decides which one wins.</p>
+<p class="scb-lede">Retail packaging is judged twice: once by a buyer looking at labor and fixture fit, and once by a shopper who gives it about three seconds. The two judgements pull in different directions, and the spec sheet usually decides which one wins.</p>
 
 <h2>What the retailer specifies</h2>
 <p>For anything shelf-ready, the requirements normally arrive fixed. Expect to be given:</p>
@@ -171,7 +171,7 @@ export const retail: Resource = {
 <p>Send us the spec sheet and we build to it. Guessing at these is the most common cause of a rejected first sample.</p>
 
 <h2>Why shelf-ready exists</h2>
-<p>It is a labour argument. A case that opens into a display in one movement replaces unpacking twelve units individually and arranging them. Multiply across a store estate and it is a substantial operating saving, which is why buyers ask for it and why they are unwilling to negotiate the spec.</p>
+<p>It is a labor argument. A case that opens into a display in one movement replaces unpacking twelve units individually and arranging them. Multiply across a store estate and it is a substantial operating saving, which is why buyers ask for it and why they are unwilling to negotiate the spec.</p>
 <p>See <a href="/product/cardboard-shelf-ready-packaging/">shelf-ready packaging</a>.</p>
 
 <h2>Display units</h2>
@@ -184,7 +184,7 @@ ${specTable('Display formats', ['Format', 'Where it lives', 'Typical run', 'Life
 <div class="scb-callout"><p><strong>The failure nobody tests for:</strong> a counter unit that will not stay upright once it is half empty. If the structure relies on the product for rigidity, it collapses exactly when it is working. Ask for a sample and load it to 30%.</p></div>
 
 <h2>Printing for a shelf</h2>
-<p>Corrugated is not a smooth surface, and fluting shows through solid colour. Direct flexo printing is cheaper and suits bold, flat artwork. Litho lamination — printing a paper sheet offset and bonding it to the board — costs more and gives photographic quality. For a national retailer, litho lamination is usually the expectation rather than an upgrade.</p>
+<p>Corrugated is not a smooth surface, and fluting shows through solid color. Direct flexo printing is cheaper and suits bold, flat artwork. Litho lamination — printing a paper sheet offset and bonding it to the board — costs more and gives photographic quality. For a national retailer, litho lamination is usually the expectation rather than an upgrade.</p>
 <p><a href="/resources/custom-box-printing-methods/">The printing guide</a> covers where the crossover falls.</p>
 
 <h2>A realistic timeline</h2>
@@ -192,7 +192,7 @@ ${specTable('Display formats', ['Format', 'Where it lives', 'Typical run', 'Life
   <li><strong>Weeks 1–2 — brief and structure.</strong> Retailer spec in, dieline built, structural sample produced and shipped.</li>
   <li><strong>Week 3 — structural approval.</strong> Sample loaded, opened, put on the actual fixture if possible.</li>
   <li><strong>Weeks 3–4 — artwork.</strong> Design to the approved dieline, barcode placed and verified.</li>
-  <li><strong>Week 5 — printed proof.</strong> The only reliable colour check. Skipping this is where launches go wrong.</li>
+  <li><strong>Week 5 — printed proof.</strong> The only reliable color check. Skipping this is where launches go wrong.</li>
   <li><strong>Weeks 6–7 — production and delivery.</strong> 8–10 business days from artwork approval.</li>
 </ol>
 <p>Roughly seven weeks from brief to delivered stock, assuming no round trips. Build in two weeks of contingency for a first launch with a new retailer, because there almost always is one.</p>
@@ -203,7 +203,7 @@ ${specTable('Display formats', ['Format', 'Where it lives', 'Typical run', 'Life
     { q: 'What does a retailer usually specify for shelf-ready packaging?', a: 'Case count, external case dimensions, tray height after opening, perforation position and type, front panel print area, and barcode placement and magnification. Most large retailers publish a spec sheet.' },
     { q: 'How long does a counter display unit need to last?', a: 'Most promotional units are specified for a four to eight week cycle. Beyond that the board scuffs and the unit stops selling. For a full season, specify a heavier flute and a laminated surface.' },
     { q: 'Can display units be assembled in store?', a: 'Yes, and for volume rollouts it is the sensible default because flat-packing cuts freight substantially. Complex units can be supplied part-assembled to reduce the steps a store colleague follows.' },
-    { q: 'Is litho lamination necessary?', a: 'If the artwork is photographic or a brand colour must be exact, yes. If the design is bold flat colour and simple type, direct flexo looks nearly as good for noticeably less.' },
+    { q: 'Is litho lamination necessary?', a: 'If the artwork is photographic or a brand color must be exact, yes. If the design is bold flat color and simple type, direct flexo looks nearly as good for noticeably less.' },
     { q: 'What is a euro slot?', a: 'The keyhole-shaped die cut that lets a pack hang on a peg hook. It needs reinforcement — an unreinforced slot tears within days of handling.' },
     { q: 'How far ahead should I start a retail packaging project?', a: 'Around seven weeks from brief to delivered stock with no round trips, so plan nine for a first launch with a new retailer. The structural approval and the printed proof are the two stages worth protecting.' },
   ],
@@ -254,7 +254,7 @@ ${specTable('Coatings and finishes against paper recycling', ['Finish', 'Effect 
   ['<strong>Matte / gloss lamination</strong>', 'Film must separate; often rejected', 'Matte varnish'],
   ['<strong>Soft touch film</strong>', 'Same problem, harder to separate', 'Uncoated textured board'],
   ['<strong>PE coating</strong>', 'Significantly reduces recyclability', 'Dispersion coating where the food allows'],
-  ['<strong>Foil stamping</strong>', 'Small areas tolerated; large areas not', 'Metallic ink or metallised board'],
+  ['<strong>Foil stamping</strong>', 'Small areas tolerated; large areas not', 'Metallic ink or metallized board'],
   ['<strong>Plastic windows</strong>', 'Should be removable by the consumer', 'Open die-cut aperture'],
 ])}
 
@@ -270,7 +270,7 @@ ${specTable('Coatings and finishes against paper recycling', ['Finish', 'Effect 
 <h2>What we can supply</h2>
 <p><a href="/product/cardboard-recycled-kraft-boxes/">Recycled kraft boxes</a> use high recycled content with no coating. <a href="/product/cardboard-eco-friendly-compostable-boxes/">Compostable boxes</a> use uncoated food-grade board and water-based coatings suitable for industrial composting. Most of our standard corrugated range is recyclable as supplied, because plain board with water-based ink is the default rather than an upgrade.</p>`,
   faqs: [
-    { q: 'Is laminated packaging recyclable?', a: 'Usually not straightforwardly. The plastic film has to separate from the fibre, and many facilities reject laminated board. If recyclability is a firm requirement, a water-based matte varnish gives a similar restrained look and stays in the paper stream.' },
+    { q: 'Is laminated packaging recyclable?', a: 'Usually not straightforwardly. The plastic film has to separate from the fiber, and many facilities reject laminated board. If recyclability is a firm requirement, a water-based matte varnish gives a similar restrained look and stays in the paper stream.' },
     { q: 'Does recycled board perform as well as virgin?', a: 'For strength, yes — modern recycled liners reach the same ECT grades. What changes is surface brightness and print sharpness. A recycled inner with a virgin outer liner is a common compromise.' },
     { q: 'What is the difference between compostable and biodegradable?', a: 'Compostable is testable against a named standard within a defined timeframe. Biodegradable without a standard or timeframe means very little, because nearly everything biodegrades eventually.' },
     { q: 'Can food packaging be both grease resistant and recyclable?', a: 'Often, with a water-based dispersion coating, which most paper streams accept. A PE coating gives stronger resistance and significantly reduces recyclability.' },

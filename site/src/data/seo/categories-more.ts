@@ -10,7 +10,7 @@ export const specificUses: CategoryContent = {
   description: 'Cardboard boxes built around a job: storage, shoe boxes, lidded boxes, handled carriers, window boxes, postal cartons, sleeves and counter displays.',
   crumbs: [HOME, SHOP, { name: 'Boxes for specific uses', path: '/product-category/cardboard-boxes-for-specific-uses/' }],
   intro: `<p class="scb-lede">Everything in this collection was designed around a task rather than a shape. A shoe box has to stack in a stockroom and reopen a hundred times. A handled carrier has to survive being swung. A window box has to show the product without letting it move.</p>
-<p>It is the most practical part of the catalogue, and the one where a five-minute conversation usually beats browsing. If your job is on the list below, the matching product page has the detail.</p>`,
+<p>It is the most practical part of the catalog, and the one where a five-minute conversation usually beats browsing. If your job is on the list below, the matching product page has the detail.</p>`,
   quote: {
     heading: 'Describe the job, not the box',
     note: 'Tell us what the box has to survive — a stockroom, a courier, a shop shelf, a customer opening it weekly — and we will spec it.',
@@ -49,7 +49,7 @@ export const specificUses: CategoryContent = {
 
 <section class="scb-section">
   <h2>Related collections</h2>
-  <p>Several of the boxes here also appear in more specialised collections, where the surrounding products are more closely matched.</p>
+  <p>Several of the boxes here also appear in more specialized collections, where the surrounding products are more closely matched.</p>
   ${linkRow([
     { path: '/product-category/retail-and-display-packaging/', label: 'Retail and display packaging' },
     { path: '/product-category/cardboard-shipping-boxes/', label: 'Shipping and mailing boxes' },
@@ -63,7 +63,7 @@ export const specificUses: CategoryContent = {
   faqs: [
     { q: 'Which boxes here survive repeated opening?', a: 'Anything with a separate lift-off lid or a hinged clamshell. Storage boxes, shoe boxes and presentation boxes are all built for repeated access. Tuck-end cartons will start to tear at the flap after a handful of cycles.' },
     { q: 'How much weight can a handled box carry?', a: 'It depends far more on how the handle is reinforced than on the board grade. A die-cut handle in plain single wall starts to tear at around 8–10 lb. With a reinforcing patch or a rope handle, the same box comfortably carries 20 lb or more.' },
-    { q: 'Can a window box still be shipped on its own?', a: 'It can, but the aperture is a weak point and the film scuffs. For anything travelling on a parcel network we usually recommend the window box as the retail pack and a plain outer for transit.' },
+    { q: 'Can a window box still be shipped on its own?', a: 'It can, but the aperture is a weak point and the film scuffs. For anything traveling on a parcel network we usually recommend the window box as the retail pack and a plain outer for transit.' },
     { q: 'Do you supply the window film, or is it an open cut-out?', a: 'Both are available. Clear PET film is standard and keeps dust out; an open die-cut aperture is cheaper, fully recyclable and common on bakery and produce boxes where airflow is wanted.' },
     { q: 'What is the difference between a postal box and a mailing box?', a: 'In practice they overlap. Postal boxes are usually sized to postal service dimension bands to keep the rate down. Mailing boxes are more often self-sealing crash-lock formats chosen for speed of packing. We size either to your carrier\'s bands on request.' },
     { q: 'Can sleeves be ordered separately from the inner tray?', a: 'Yes, and it is often the cheaper route. A plain inner tray in a single size with several printed sleeve versions lets you run seasonal or multi-SKU artwork without reprinting the structural part.' },
@@ -76,7 +76,7 @@ export const cosmeticGift: CategoryContent = {
   title: 'Cosmetic & Gift Cardboard Boxes | Custom Printed, Wholesale',
   description: 'Rigid, magnetic and printed cardboard boxes for cosmetics, skincare, gifting and PR kits. Foil, spot UV and soft-touch finishes with free design support.',
   crumbs: [HOME, SHOP, { name: 'Cosmetic and gift boxes', path: '/product-category/cosmetic-and-gift-cardboard-boxes/' }],
-  intro: `<p class="scb-lede">This is the part of the catalogue where the box is part of the product. A serum carton, a hamper, a PR send-out — the packaging is the first thing anyone photographs, and it does a job the product cannot do for itself.</p>
+  intro: `<p class="scb-lede">This is the part of the catalog where the box is part of the product. A serum carton, a hamper, a PR send-out — the packaging is the first thing anyone photographs, and it does a job the product cannot do for itself.</p>
 <p>Which means the specification conversation is different here. Board grade still matters, but finish, weight in the hand and how the lid releases matter more.</p>`,
   quote: {
     heading: 'Start a gift packaging brief',
@@ -91,10 +91,10 @@ export const cosmeticGift: CategoryContent = {
   ${specTable('Finishes available across the gift and cosmetic range', ['Finish', 'Feel', 'Cost impact', 'Reads as'], [
     ['<strong>Matte lamination</strong>', 'Smooth, non-reflective', 'Low', 'Considered, modern, clean'],
     ['<strong>Soft touch</strong>', 'Velvety, slightly grippy', 'Medium', 'Premium skincare and fragrance'],
-    ['<strong>Gloss lamination</strong>', 'Reflective, wipeable', 'Low', 'Bright, colourful, mass retail'],
+    ['<strong>Gloss lamination</strong>', 'Reflective, wipeable', 'Low', 'Bright, colorful, mass retail'],
     ['<strong>Spot UV</strong>', 'Raised gloss over matte', 'Medium', 'Detail and craft — best on a logo only'],
     ['<strong>Foil stamping</strong>', 'Metallic, pressed', 'Higher', 'Luxury and celebration'],
-    ['<strong>Embossing</strong>', 'Raised, tactile', 'Higher', 'Heritage and quality without colour'],
+    ['<strong>Embossing</strong>', 'Raised, tactile', 'Higher', 'Heritage and quality without color'],
   ])}
   <p>Finishes are specified per surface, so a matte outer with an uncoated printed interior is entirely normal and often the most satisfying combination to open. <a href="/resources/custom-box-printing-methods/">The printing methods guide</a> covers what each process can and cannot hold.</p>
 </section>
@@ -105,7 +105,7 @@ export const cosmeticGift: CategoryContent = {
     { path: '/product/cardboard-luxury-magnet-boxes/', title: 'Magnetic closure boxes', blurb: 'A rigid box with concealed magnets in the flap. The closing action is most of what people mean by "premium packaging". Ships assembled.' },
     { path: '/product/cardboard-gift-hamper-boxes/', title: 'Hamper boxes', blurb: 'Larger rigid or corrugated boxes with inserts that hold several items in a fixed arrangement, so the arrangement survives the journey.' },
     { path: '/product/cardboard-pop-up-gift-boxes/', title: 'Pop-up gift boxes', blurb: 'Flat-packed structures that spring into shape. Cheaper to store and ship than a rigid box while still opening with some theatre.' },
-    { path: '/product/cardboard-heart-shaped-boxes/', title: 'Heart-shaped boxes', blurb: 'Seasonal confectionery and gifting. A wrapped rigid construction, usually with a lift-off lid and a moulded or die-cut insert.' },
+    { path: '/product/cardboard-heart-shaped-boxes/', title: 'Heart-shaped boxes', blurb: 'Seasonal confectionery and gifting. A wrapped rigid construction, usually with a lift-off lid and a molded or die-cut insert.' },
     { path: '/product/cardboard-flower-boxes/', title: 'Flower and bouquet boxes', blurb: 'Tall cylindrical or hat-box structures with a moisture-resistant liner, sized around a wrapped stem arrangement.' },
     { path: '/product/cardboard-pr-kit-boxes/', title: 'PR and influencer boxes', blurb: 'Send-out kits built for a single photographed moment: a printed inner, a fitted insert and usually a card or booklet slot.' },
   ])}
@@ -132,10 +132,10 @@ export const cosmeticGift: CategoryContent = {
   ctaBody: 'Share the product, the price point and whether artwork exists. We will suggest structures and finishes that fit the shelf you are aiming for.',
   faqs: [
     { q: 'What is the difference between a rigid box and a folding carton?', a: 'A folding carton is cut and creased from one sheet of board and folds flat. A rigid box is built on a thick chipboard frame and wrapped in printed paper, so it holds its shape permanently. Rigid feels considerably more substantial and costs several times more per unit.' },
-    { q: 'Can you match a specific Pantone for our brand colour?', a: 'Yes. PMS spot colours are matched on offset and flexo runs. On digital printing we simulate the Pantone in CMYK, which gets close but is not an exact match — for a signature brand colour, offset is the safer route.' },
+    { q: 'Can you match a specific Pantone for our brand color?', a: 'Yes. PMS spot colors are matched on offset and flexo runs. On digital printing we simulate the Pantone in CMYK, which gets close but is not an exact match — for a signature brand color, offset is the safer route.' },
     { q: 'Do magnetic boxes ship flat?', a: 'No. The rigid frame cannot fold, so they arrive assembled. Budget for more inbound freight volume than a folding carton of the same finished size.' },
     { q: 'Is soft touch lamination recyclable?', a: 'Standard soft touch films complicate recycling. If recyclability is a firm requirement, an uncoated or water-based matte varnish gives a similar restrained look while keeping the box in the paper stream. We will flag the trade-off at quote stage.' },
-    { q: 'What insert options work for a multi-item gift set?', a: 'Die-cut corrugated inserts are the most economical and the most recyclable. Moulded pulp suits curved products. Foam gives the tightest hold for fragile glass. Our <a href="/resources/cardboard-box-inserts-guide/">insert guide</a> compares them on cost and protection.' },
+    { q: 'What insert options work for a multi-item gift set?', a: 'Die-cut corrugated inserts are the most economical and the most recyclable. Molded pulp suits curved products. Foam gives the tightest hold for fragile glass. Our <a href="/resources/cardboard-box-inserts-guide/">insert guide</a> compares them on cost and protection.' },
     { q: 'Can we print the inside of the box as well as the outside?', a: 'Yes, and for gift and PR packaging it is one of the highest-impact decisions available. A printed interior costs noticeably less than a second finish on the outside and is what people actually photograph.' },
     { q: 'What quantity do we need for a foil-stamped box?', a: 'Foil carries a die cost, so it starts to make sense from around 500 units. Below that, a metallic digital print or a metallic board gives a similar effect without the tooling.' },
     { q: 'How small can a cosmetic carton be?', a: 'Small enough for a single 10 ml serum vial. Below about 1 × 1 × 3 in the limits become the folding and gluing equipment rather than the design, and we would usually suggest a sleeve or a rigid mini box instead.' },
@@ -148,7 +148,7 @@ export const foodRelated: CategoryContent = {
   title: 'Food Packaging Boxes | Bakery, Pizza, Takeaway & Produce',
   description: 'Food-grade cardboard boxes for bakery, pizza, takeaway, catering, produce and frozen goods. Grease-resistant coatings, vented options and food-safe inks.',
   crumbs: [HOME, SHOP, { name: 'Food-related cardboard boxes', path: '/product-category/food-related-cardboard-boxes/' }],
-  intro: `<p class="scb-lede">Food packaging has to solve problems the rest of the catalogue never meets: grease bleeding through board, steam turning a lid soggy, a cold chain that has to hold for three days, and inks that must never migrate into what is being eaten.</p>
+  intro: `<p class="scb-lede">Food packaging has to solve problems the rest of the catalog never meets: grease bleeding through board, steam turning a lid soggy, a cold chain that has to hold for three days, and inks that must never migrate into what is being eaten.</p>
 <p>Everything in this collection is specified on food-grade board with food-safe inks as standard. What varies is the barrier, the ventilation and the temperature range — and those are the three questions worth answering before anything else.</p>`,
   quote: {
     heading: 'Tell us what goes inside',
@@ -197,13 +197,13 @@ export const foodRelated: CategoryContent = {
   faqHeading: 'Food packaging questions',
   ctaHeading: 'Tell us what goes inside',
   ctaBody: 'Hot, cold, greasy, frozen or fresh — each changes the board and the coating. Describe the food and we will specify it properly.',
-  faqIntro: 'Food packaging carries obligations the rest of the catalogue does not. These are the points customers check most often.',
+  faqIntro: 'Food packaging carries obligations the rest of the catalog does not. These are the points customers check most often.',
   faqs: [
     { q: 'Are your food boxes made with food-grade board and inks?', a: 'Yes. Food-contact orders are produced on food-grade board with food-safe inks as standard, and the specification is stated on the quote so it is documented rather than assumed.' },
     { q: 'Which coating should I choose for fried food?', a: 'A water-based dispersion coating handles most fried items and keeps the box recyclable in the majority of paper streams. For heavily saturated items such as chips in their own oil, a greaseproof liner performs better and separates cleanly for recycling.' },
     { q: 'Do hot food boxes need vents?', a: 'Almost always. Without vents, steam condenses on the inside of the lid, drips back onto the food and softens the board. Vent placement matters as much as vent count — high on the side walls works better than in the lid.' },
     { q: 'How long will an insulated cold box hold temperature?', a: 'A cold box with an insulating liner and an appropriate coolant typically holds a chilled range through a two to three day shipping window. The performance depends on coolant mass and ambient temperature, so we size the coolant to your route rather than to the box.' },
-    { q: 'Can I print full colour on a food box?', a: 'Yes, using food-safe inks. On coated boards print quality is close to standard retail packaging. On uncoated kraft the colours sit back noticeably, which many bakery and artisan brands choose deliberately.' },
+    { q: 'Can I print full color on a food box?', a: 'Yes, using food-safe inks. On coated boards print quality is close to standard retail packaging. On uncoated kraft the colors sit back noticeably, which many bakery and artisan brands choose deliberately.' },
     { q: 'Are these boxes microwave or oven safe?', a: 'Plain uncoated board is generally microwave tolerant for short reheating. PE-coated board is not oven safe. If reheating in packaging is part of your service, tell us at quote stage so we specify a board rated for it rather than assuming.' },
     { q: 'Do you supply produce boxes with hand holes?', a: 'Yes. Hand holes are standard on produce and catering formats and are usually die-cut to double as ventilation, which is why they sit high on the side wall rather than in the middle.' },
     { q: 'What is the minimum order for food packaging?', a: 'Digitally printed food boxes start at 100 units. Coated and vented formats that need a custom die are more economic from 500 units upwards, and most food service customers order in the low thousands.' },
@@ -215,7 +215,7 @@ export const foodRelated: CategoryContent = {
 export const specificItems: CategoryContent = {
   path: '/product-category/packaging-for-specific-items/',
   title: 'Packaging for Specific Items | Bottle & Paper Box Packaging',
-  description: 'Cardboard packaging built around a named product — bottle carriers with fitted dividers and plain paper boxes. Custom-fitted alternatives across the catalogue.',
+  description: 'Cardboard packaging built around a named product — bottle carriers with fitted dividers and plain paper boxes. Custom-fitted alternatives across the catalog.',
   crumbs: [HOME, SHOP, { name: 'Packaging for specific items', path: '/product-category/packaging-for-specific-items/' }],
   intro: `<p class="scb-lede">A small, deliberately narrow collection: packaging designed around one named product rather than a size band or a board grade. Two products sit here, and both are fitted rather than general purpose.</p>`,
   quote: {
@@ -232,11 +232,11 @@ export const specificItems: CategoryContent = {
 </section>
 
 <section class="scb-section scb-tinted">
-  <h2>Fitted packaging elsewhere in the catalogue</h2>
+  <h2>Fitted packaging elsewhere in the catalog</h2>
   <p>Most product-specific packaging lives in the collections built around its category rather than here. If you arrived looking for packaging for a particular item, these are the likely destinations.</p>
   ${linkCards([
     { path: '/product/cardboard-partitioned-insert-boxes/', title: 'Partitioned insert boxes', blurb: 'Grid inserts that turn one outer into a set of protected cells — glassware, jars, cosmetics sets and multipacks.' },
-    { path: '/product/cardboard-box-inserts/', title: 'Box inserts', blurb: 'Die-cut corrugated, moulded pulp and foam inserts specified from your product dimensions.' },
+    { path: '/product/cardboard-box-inserts/', title: 'Box inserts', blurb: 'Die-cut corrugated, molded pulp and foam inserts specified from your product dimensions.' },
     { path: '/product/cardboard-juice-bottle-carriers/', title: 'Juice bottle carriers', blurb: 'Handled carriers for multi-bottle takeaway and delivery, with dividers sized to the bottle diameter.' },
     { path: '/product/cardboard-milk-bottle-holders/', title: 'Milk bottle holders', blurb: 'Rigid holders sized to standard bottle footprints for doorstep and grocery delivery.' },
     { path: '/product/cardboard-paper-boxes/', title: 'Plain paper boxes', blurb: 'Unprinted paperboard boxes used as a neutral inner pack or for resellers applying their own branding.' },

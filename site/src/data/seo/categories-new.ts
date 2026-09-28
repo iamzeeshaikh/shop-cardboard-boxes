@@ -7,7 +7,7 @@ const SHOP = { name: 'All cardboard boxes', path: '/products/' };
 /**
  * Three collections that did not exist on the WordPress site. Each was added because
  * Search Console showed real demand with no page holding it, and because a set of
- * products already in the catalogue answers that demand. Colour, corrugated, lidded
+ * products already in the catalog answers that demand. Color, corrugated, lidded
  * and size-specific collections were considered and rejected: an established product
  * page already ranks for each of those, and a new archive would have competed with it.
  */
@@ -20,7 +20,7 @@ export const shipping: CategoryContent = {
   authored: {
     h1: 'Cardboard Shipping and Mailing Boxes',
     eyebrow: 'Transit packaging',
-    lede: 'Boxes chosen for the journey rather than the shelf — parcel mailers, postal cartons, palletised outers and heavy-duty crates, in board grades matched to the weight going inside.',
+    lede: 'Boxes chosen for the journey rather than the shelf — parcel mailers, postal cartons, palletized outers and heavy-duty crates, in board grades matched to the weight going inside.',
     facts: [
       { label: 'From', value: '$0.30 / piece' },
       { label: 'Minimum order', value: '100 boxes' },
@@ -34,14 +34,14 @@ export const shipping: CategoryContent = {
   quote: {
     heading: 'Get shipping box pricing',
     note: 'Give us the product weight, the box size and roughly how many you send a month. We will price the board grade that actually suits the route.',
-    boxTypes: ['Parcel / ecommerce box', 'Mailer or postal box', 'Single shipping box', 'Palletised outer', 'Heavy-duty crate', 'Poster or tube'],
+    boxTypes: ['Parcel / ecommerce box', 'Mailer or postal box', 'Single shipping box', 'Palletized outer', 'Heavy-duty crate', 'Poster or tube'],
     buttonLabel: 'Request shipping box pricing',
   },
   sections: `
 <section class="scb-section">
   <h2>Which shipping format fits your operation</h2>
   ${linkCards([
-    { path: '/product/custom-cardboard-shipping-boxes/', title: 'Custom shipping boxes', blurb: 'Regular slotted cartons cut to your internal dimensions. The default for ecommerce fulfilment where box size drives freight cost.' },
+    { path: '/product/custom-cardboard-shipping-boxes/', title: 'Custom shipping boxes', blurb: 'Regular slotted cartons cut to your internal dimensions. The default for ecommerce fulfillment where box size drives freight cost.' },
     { path: '/product/cardboard-mailing-boxes/', title: 'Mailing boxes', blurb: 'Crash-lock and self-sealing formats that pack in one motion. Faster on a packing bench than a taped carton, and no tape cost.' },
     { path: '/product/single-cardboard-boxes/', title: 'Single boxes', blurb: 'Individual boxes for occasional senders and one-off shipments, rather than a pallet of one size you will never finish.' },
     { path: '/product/cardboard-postal-boxes/', title: 'Postal boxes', blurb: 'Sized against postal service dimension bands so a parcel stays in the cheaper rate rather than tipping into the next one.' },
@@ -66,7 +66,7 @@ export const shipping: CategoryContent = {
   <p>Two thirds of shipping enquiries arrive asking for "strong boxes". This is the shorter version of that conversation.</p>
   <ul>
     <li><strong>Under 20 lb, parcel network.</strong> 32 ECT <a href="/product/single-wall-cardboard-boxes/">single wall</a> is enough, and anything heavier is money spent on freight weight you do not need.</li>
-    <li><strong>20–65 lb, or palletised.</strong> 48 ECT <a href="/product/double-wall-cardboard-boxes/">double wall</a>. Stacking is what breaks boxes on a pallet, and this is where the extra layer earns its cost.</li>
+    <li><strong>20–65 lb, or palletized.</strong> 48 ECT <a href="/product/double-wall-cardboard-boxes/">double wall</a>. Stacking is what breaks boxes on a pallet, and this is where the extra layer earns its cost.</li>
     <li><strong>Above 65 lb, or industrial.</strong> <a href="/product/triple-wall-corrugated-cardboard-boxes/">Triple wall</a> or a <a href="/product/cardboard-heavy-duty-shipping-crates/">heavy-duty crate</a>. At this weight the alternative is a timber crate, and corrugated is lighter and cheaper to dispose of.</li>
     <li><strong>Temperature controlled.</strong> <a href="/product/cardboard-insulated-cold-boxes/">Insulated cold boxes</a>, sized around the coolant as well as the product.</li>
   </ul>
@@ -87,7 +87,7 @@ export const shipping: CategoryContent = {
     { q: 'Do you make boxes sized to a specific carrier rate band?', a: 'Yes. Tell us the carrier and the band you are aiming for and we will build the dieline so the external dimensions sit inside it, allowing for board thickness and any tape overlap.' },
     { q: 'Should shipping boxes be printed?', a: 'For most operations, no. A printed transit box costs more and is recycled within minutes of arrival. A plain box with a printed label or a branded tape gives most of the brand effect for a fraction of the cost. Retail-facing boxes are a different question.' },
     { q: 'What is the difference between an RSC and a mailer box?', a: 'A regular slotted carton has flaps that meet in the middle and needs tape. A mailer has a hinged lid and a tuck or crash-lock closure and needs none. Mailers pack faster and look better on arrival; RSCs are cheaper per unit and stronger for heavy loads.' },
-    { q: 'Can boxes be delivered directly to a third-party fulfilment centre?', a: 'Yes. Give us the receiving address, any booking reference and the pallet or carton labelling the site requires, and the shipment goes straight there.' },
+    { q: 'Can boxes be delivered directly to a third-party fulfillment center?', a: 'Yes. Give us the receiving address, any booking reference and the pallet or carton labeling the site requires, and the shipment goes straight there.' },
     { q: 'How many boxes fit on a pallet?', a: 'Flat-packed, several hundred to a few thousand depending on size and board. We confirm the pallet count and shipment dimensions on every quote so you can plan receiving and storage before you order.' },
     { q: 'Do you supply void fill or tape as well?', a: 'Our range is the boxes themselves. Where a box is tight enough to need no void fill we will say so, because a fitted box plus an insert is usually cheaper than a loose box plus filler.' },
     { q: 'What lead time applies to shipping boxes?', a: 'Production and delivery run 8–10 business days. Plain unprinted stock in common sizes is the fastest; custom dielines and printed boxes sit at the longer end.' },
@@ -122,7 +122,7 @@ export const retailDisplay: CategoryContent = {
   sections: `
 <section class="scb-section scb-tinted">
   <h2>Shelf-ready packaging, and why buyers ask for it</h2>
-  <p>Shelf-ready packaging is a transit case designed to become the shelf presentation. A perforated tear strip removes the top and front, and what remains is a printed tray the staff member pushes straight onto the fixture. The retailer's interest is labour: a case that goes out in one movement instead of unpacking twelve units individually.</p>
+  <p>Shelf-ready packaging is a transit case designed to become the shelf presentation. A perforated tear strip removes the top and front, and what remains is a printed tray the staff member pushes straight onto the fixture. The retailer's interest is labor: a case that goes out in one movement instead of unpacking twelve units individually.</p>
   <p>The specification usually comes from the retailer rather than from you — case count, tray height, front panel print area and the position of the perforation are all typically fixed. Send us the spec sheet and we will build to it. <a href="/product/cardboard-shelf-ready-packaging/">Shelf-ready packaging</a> is the starting point, and <a href="/resources/retail-packaging-guide/">the retail packaging guide</a> covers how the requirements are usually written.</p>
 </section>
 
@@ -140,7 +140,7 @@ export const retailDisplay: CategoryContent = {
 
 <section class="scb-section">
   <h2>Printing for retail</h2>
-  <p>Corrugated board is not a smooth surface, and fluting shows through under solid colour. There are two ways round it. Direct flexo printing on the corrugated liner is cheaper and suits bold, simple artwork. Litho lamination — printing a paper sheet offset and bonding it to the board — costs more and gives you photographic quality. For anything that will sit in a national retailer, litho lamination is usually the expectation.</p>
+  <p>Corrugated board is not a smooth surface, and fluting shows through under solid color. There are two ways round it. Direct flexo printing on the corrugated liner is cheaper and suits bold, simple artwork. Litho lamination — printing a paper sheet offset and bonding it to the board — costs more and gives you photographic quality. For anything that will sit in a national retailer, litho lamination is usually the expectation.</p>
   <p>Where the product itself carries the branding, a plain outer with <a href="/product/cardboard-sleeve-packaging/">printed sleeve packaging</a> or a <a href="/product/cardboard-sticker-packaging-boxes/">sticker-applied finish</a> keeps versioning cheap across a range.</p>
   ${linkRow([
     { path: '/product-category/cosmetic-and-gift-cardboard-boxes/', label: 'Cosmetic and gift boxes' },
@@ -156,7 +156,7 @@ export const retailDisplay: CategoryContent = {
     { q: 'What does a retailer usually specify for shelf-ready packaging?', a: 'Case count, external case dimensions to fit the fixture, tray height after opening, the position and type of perforation, and the printable area on the front face. Most large retailers publish a spec sheet — send it over and we build to it.' },
     { q: 'How long does a counter display unit need to last?', a: 'Most promotional counter units are specified for a four to eight week cycle. Beyond that the board scuffs and the unit stops selling. If you need it to last a season, ask for a heavier flute and a laminated surface.' },
     { q: 'Can display units ship flat and be assembled in store?', a: 'Yes, and for anything shipped in volume it is the sensible default. Flat-packed units with a clear assembly sequence cut freight substantially. Complex units can be supplied part-assembled to reduce the steps a store colleague has to follow.' },
-    { q: 'Is litho lamination worth the extra cost?', a: 'If the artwork is photographic or your brand colour has to be exact, yes. If the design is bold, flat colour and simple type, direct flexo printing looks nearly as good for noticeably less.' },
+    { q: 'Is litho lamination worth the extra cost?', a: 'If the artwork is photographic or your brand color has to be exact, yes. If the design is bold, flat color and simple type, direct flexo printing looks nearly as good for noticeably less.' },
     { q: 'What is a euro slot and do I need one?', a: 'A euro slot is the keyhole-shaped die cut that lets a pack hang on a peg hook. You need it if the product will be merchandised on a peg wall. It needs reinforcement — an unreinforced slot tears within days of handling.' },
     { q: 'Can one structure carry several product variants?', a: 'Yes. A single dieline with versioned print is the standard approach across a range. Keeping the structure fixed means one tooling cost and one approval cycle, with only the artwork changing per variant.' },
     { q: 'Do you produce the retailer\'s barcode and compliance panel?', a: 'We print what you supply. Send the barcode at the correct magnification along with any compliance text, and it is placed on the dieline in the position the retailer requires.' },
@@ -172,7 +172,7 @@ export const wholesale: CategoryContent = {
   authored: {
     h1: 'Wholesale Cardboard Boxes in Bulk',
     eyebrow: 'Volume ordering',
-    lede: 'The commodity end of the catalogue, priced for quantity: plain and printed corrugated boxes bought by the pallet, with scheduled deliveries for businesses that would rather not store six months of stock at once.',
+    lede: 'The commodity end of the catalog, priced for quantity: plain and printed corrugated boxes bought by the pallet, with scheduled deliveries for businesses that would rather not store six months of stock at once.',
     facts: [
       { label: 'From', value: '$0.30 / piece' },
       { label: 'Minimum order', value: '100 boxes' },
@@ -195,7 +195,7 @@ export const wholesale: CategoryContent = {
   <p>Unit price falls in steps rather than smoothly, because the fixed costs — dieline, plates, machine setup — are spread across the run. The steps below are where the change is large enough to be worth planning around.</p>
   ${specTable('What changes at each volume', ['Quantity', 'What changes', 'Best suited to'], [
     ['<strong>100–499</strong>', 'Digital printing only; setup is a visible share of the price', 'Launches, samples, seasonal one-offs'],
-    ['<strong>500–2,499</strong>', 'Offset and flexo become viable; plate cost starts to amortise', 'Small brands with steady sales'],
+    ['<strong>500–2,499</strong>', 'Offset and flexo become viable; plate cost starts to amortize', 'Small brands with steady sales'],
     ['<strong>2,500–9,999</strong>', 'Setup costs largely disappear into the run', 'Established ecommerce and food service'],
     ['<strong>10,000–49,999</strong>', 'Board is bought at mill rates; call-off scheduling available', 'Retail supply and multi-site operations'],
     ['<strong>50,000+</strong>', 'Dedicated production scheduling and stock holding', 'National distribution'],
@@ -214,7 +214,7 @@ export const wholesale: CategoryContent = {
   <h2>What is bought in bulk most often</h2>
   <ul>
     <li><strong>Plain corrugated.</strong> <a href="/product/corrugated-cardboard-boxes/">Corrugated cardboard boxes</a> and <a href="/product/brown-cardboard-boxes/">brown kraft boxes</a> in two or three sizes cover the majority of transit needs and are the cheapest thing to hold in volume.</li>
-    <li><strong>Unbranded stock.</strong> <a href="/product/blank-cardboard-boxes/">Blank boxes</a> for resellers and fulfilment operations that apply their own labels on despatch.</li>
+    <li><strong>Unbranded stock.</strong> <a href="/product/blank-cardboard-boxes/">Blank boxes</a> for resellers and fulfillment operations that apply their own labels on despatch.</li>
     <li><strong>Size ladders.</strong> <a href="/product/small-cardboard-boxes/">Small</a>, <a href="/product/medium-cardboard-boxes/">medium</a> and <a href="/product/large-cardboard-boxes/">large</a> ordered together, which is usually cheaper than three separate orders across a year.</li>
     <li><strong>Pallet formats.</strong> <a href="/product/cardboard-corrugated-pallet-boxes/">Pallet boxes</a> and <a href="/product/cardboard-bulk-shipping-trays/">bulk shipping trays</a> for warehouse and industrial handling.</li>
   </ul>
@@ -236,7 +236,7 @@ export const wholesale: CategoryContent = {
     { q: 'Can you hold stock for us?', a: 'For scheduled call-off orders, yes. Ad-hoc storage outside an agreed schedule is not something we offer, because unallocated stock ties up production capacity.' },
     { q: 'What are the payment terms on a large order?', a: 'Terms are agreed per account. Larger and repeat orders are commonly structured as a deposit with the balance before despatch. Talk to us before ordering rather than after and we will set it up.' },
     { q: 'Do bulk prices include delivery?', a: 'Shipping across the United States is included. For multi-drop delivery to several sites, tell us the addresses at quote stage so the freight is priced correctly rather than adjusted afterwards.' },
-    { q: 'Can we get a sample before a large commitment?', a: 'Yes, and on a large order you should. A plain structural sample confirms the fit; a printed sample confirms the colour. Both are far cheaper than discovering a problem on a pallet of ten thousand.' },
+    { q: 'Can we get a sample before a large commitment?', a: 'Yes, and on a large order you should. A plain structural sample confirms the fit; a printed sample confirms the color. Both are far cheaper than discovering a problem on a pallet of ten thousand.' },
     { q: 'What happens if we need to change the artwork mid-contract?', a: 'For unproduced quantities on a call-off schedule, artwork can be revised before the next production batch. Boxes already produced cannot be changed, which is why we recommend committing to shorter batches when a rebrand may be coming.' },
   ],
 };

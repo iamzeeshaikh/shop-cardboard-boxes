@@ -26,8 +26,8 @@ export const seattle: LocationPage = {
     {
       h2: 'Coffee retail cartons',
       html: `<p>Coffee packaging is a print job rather than a structural one — a coffee shelf is a wall of competing brown, and differentiation is visual. Where roasters do hit a structural question it is usually the degassing valve, which sits in the bag rather than the carton; the carton simply needs to accommodate it without pressing against it.</p>
-<p>Kraft board suits the unbleached aesthetic many roasters want, at the cost of muted print colour; a coated white board gives accurate colour and loses the raw look. <a href="/product/cardboard-coffee-packaging-boxes/">Coffee packaging boxes</a> are produced on either, and the choice is aesthetic before it is technical.</p>
-<p>How much colour each substrate actually holds is easier to judge from a comparison than a description, and <a href="/resources/cardboard-packaging-materials/">the materials guide</a> sets them against each other.</p>`,
+<p>Kraft board suits the unbleached aesthetic many roasters want, at the cost of muted print color; a coated white board gives accurate color and loses the raw look. <a href="/product/cardboard-coffee-packaging-boxes/">Coffee packaging boxes</a> are produced on either, and the choice is aesthetic before it is technical.</p>
+<p>How much color each substrate actually holds is easier to judge from a comparison than a description, and <a href="/resources/cardboard-packaging-materials/">the materials guide</a> sets them against each other.</p>`,
     },
     {
       h2: 'Landing seafood in a box that survives the damp',
@@ -38,13 +38,13 @@ export const seattle: LocationPage = {
   faqs: [
     { q: 'Does damp storage weaken boxes even without visible moisture?', a: 'Yes. Board absorbs atmospheric moisture continuously and creeps under sustained load. A stack that held for a month can fail in the next one with nothing visibly different.' },
     { q: 'What is the cheapest way to protect stored stock?', a: 'Stack lower and keep pallets off concrete floors — slab moisture wicks into the bottom layer. Both are free, and both address the mechanism directly.' },
-    { q: 'Kraft or white board for coffee packaging?', a: 'Kraft for the unbleached look many roasters want, at the cost of muted print colour. Coated white board where the artwork needs accurate colour. It is a brand decision more than a technical one.' },
+    { q: 'Kraft or white board for coffee packaging?', a: 'Kraft for the unbleached look many roasters want, at the cost of muted print color. Coated white board where the artwork needs accurate color. It is a brand decision more than a technical one.' },
     { q: 'Does the degassing valve affect the carton?', a: 'Only in that the carton must not press against it. The valve sits in the bag; the carton needs enough internal clearance that the valve is not compressed.' },
     { q: 'What decides how long a chilled box stays cold?', a: 'Coolant mass and outside temperature, far more than the board. That is why we size the coolant against your actual route rather than quoting a headline number of hours that assumes ideal conditions.' },
     { q: 'Does board weaken in damp air even when it never gets wet?', a: 'Yes. Corrugated takes up moisture from the air itself and reaches equilibrium with it, and at Pacific Northwest humidity that costs roughly a third of the dry stacking strength. Nothing looks wet, and the box is measurably weaker.' },
     { q: 'What is the cheapest way to protect stored stock from damp?', a: 'Keeping the pallet off the floor and wrapped. Concrete wicks moisture upward and the bottom layer takes the worst of it. A pallet and a wrap cost almost nothing against re-ordering a damaged bottom layer.' },
     { q: 'Does a degassing valve change the carton specification?', a: 'No — the valve sits in the bag, not the box. What the carton must do is avoid pressing on the valve, which means allowing a little clearance rather than fitting the bag tightly. A carton built to a flat bag dimension usually gets this wrong.' },
-    { q: 'Kraft or coated white for a coffee retail carton?', a: 'Kraft if the unbleached look is part of the brand and the print is one or two colours. Coated white if the design depends on accurate colour or photography. The board decides the ceiling on print quality more than the press does.' },
+    { q: 'Kraft or coated white for a coffee retail carton?', a: 'Kraft if the unbleached look is part of the brand and the print is one or two colors. Coated white if the design depends on accurate color or photography. The board decides the ceiling on print quality more than the press does.' },
     { q: 'What actually decides how long a chilled box stays cold?', a: 'The coolant mass and the ambient temperature. The box slows heat transfer; the coolant absorbs what gets through. Sizing coolant to the box volume rather than to the journey is the most common error in cold-chain specification.' },
   ],
   shop: [
@@ -77,12 +77,12 @@ export const denver: LocationPage = {
   <li><strong>Temperature swings.</strong> A trailer that is below freezing at altitude and above it in the valley cycles condensation onto the load repeatedly.</li>
   <li><strong>Part loads.</strong> Freight into small mountain towns is often consolidated with other shippers, which means more handling and more restacking than a dedicated run.</li>
 </ul>
-<p>None of these is solved by board grade alone. Fit and closure do most of the work — an H-taped base rather than a single centre strip is worth the extra second.</p>`,
+<p>None of these is solved by board grade alone. Fit and closure do most of the work — an H-taped base rather than a single center strip is worth the extra second.</p>`,
     },
     {
       h2: 'Cold weather handling',
       html: `<p>Cold does not weaken corrugated. Condensation does, and it forms whenever cold stock is brought into a warm space. Where pallets move between an unheated dock and a heated packing area all winter, the cycle repeats daily.</p>
-<p>Two cheap responses: let pallets acclimatise before unwrapping, and specify a moisture-resistant coating where boxes will see the cycle repeatedly.</p>`,
+<p>Two cheap responses: let pallets acclimate before unwrapping, and specify a moisture-resistant coating where boxes will see the cycle repeatedly.</p>`,
     },
     {
       h2: 'Events and hospitality',
@@ -94,8 +94,8 @@ export const denver: LocationPage = {
   faqHeading: 'Denver packaging questions',
   faqs: [
     { q: 'What packaging suits mountain freight?', a: 'A tight box with a fitted insert and an H-taped base. Load shift from sustained cornering and grade changes is the main risk, and fit addresses it better than extra board.' },
-    { q: 'Does cold weaken cardboard?', a: 'Cold itself does not. Condensation does — moisture forming when cold stock meets warm air, repeatedly through a winter. Letting pallets acclimatise before unwrapping helps considerably.' },
-    { q: 'Should I specify heavier board for altitude?', a: 'No. Corrugated is not a sealed system and equalises freely. Altitude affects sealed pouches inside the box, not the box itself.' },
+    { q: 'Does cold weaken cardboard?', a: 'Cold itself does not. Condensation does — moisture forming when cold stock meets warm air, repeatedly through a winter. Letting pallets acclimate before unwrapping helps considerably.' },
+    { q: 'Should I specify heavier board for altitude?', a: 'No. Corrugated is not a sealed system and equalizes freely. Altitude affects sealed pouches inside the box, not the box itself.' },
     { q: 'What matters most in catering packaging?', a: 'Assembly speed and a lid that takes stacking weight without deflecting into the food. At a few hundred boxes per event, seconds per box are real money.' },
     { q: 'Can you deliver to mountain addresses?', a: 'We ship nationwide. Remote mountain addresses can take longer on the final leg, so tell us the destination at quote stage if a date matters.' },
     { q: 'What does mountain freight do to a box that flat freight does not?', a: 'It shakes it. Long grades and switchbacks apply sustained vibration rather than single impacts, which works contents loose and abrades anything that can move. The fix is an insert that stops movement rather than a heavier outer.' },
@@ -192,7 +192,7 @@ export const nashville: LocationPage = {
   sections: [
     {
       h2: 'Healthcare distribution cartons',
-      html: `<p>Cartons for regulated healthcare products have to reproduce identically across batches: regulated text at the specified size, a barcode that scans first time, and a spot colour that does not drift.</p>
+      html: `<p>Cartons for regulated healthcare products have to reproduce identically across batches: regulated text at the specified size, a barcode that scans first time, and a spot color that does not drift.</p>
 <p>That points at offset lithography and a coated white board rather than digital and kraft, and approved dielines stay on file so a reorder matches exactly.</p>
 <p>Devices carry a physical requirement alongside the print one, with an inner suspended inside an outer. <a href="/product/cardboard-medical-device-packaging/">Medical device packaging</a> is built to it.</p>
 <p>Where the carton itself carries the regulated information, <a href="/product/cardboard-pill-packaging-boxes/">pill packaging boxes</a> are produced for print consistency above everything else.</p>`,
@@ -210,12 +210,12 @@ export const nashville: LocationPage = {
   ],
   faqHeading: 'Nashville packaging questions',
   faqs: [
-    { q: 'Why offset printing for healthcare cartons?', a: 'Consistency across batches. A mixed spot ink reproduces exactly and small regulated type stays sharp, where digital simulates colour in CMYK and drifts slightly between runs.' },
+    { q: 'Why offset printing for healthcare cartons?', a: 'Consistency across batches. A mixed spot ink reproduces exactly and small regulated type stays sharp, where digital simulates color in CMYK and drifts slightly between runs.' },
     { q: 'Can you meet a fixed event date?', a: 'Production runs 8–10 business days from artwork approval, and digital printing removes the plate stage. Give us the date at quote stage and we will confirm it before you commit.' },
     { q: 'What gift packaging survives a suitcase?', a: 'A folding carton with a fitted insert — it protects without bulk and tolerates compression. Rigid boxes present better but weigh more and cannot be flattened.' },
     { q: 'What packaging suits a bottle gift?', a: 'A box with a fitted insert that holds the neck and base separately, so the bottle cannot move. A rigid outer adds presentation if the box is part of the gift.' },
     { q: 'Is there a Nashville pickup point?', a: 'No. We produce to order and ship to you, with delivery included anywhere in the United States.' },
-    { q: 'How do healthcare cartons differ from retail ones in production?', a: 'In tolerance rather than appearance. A retail carton has to look right; a healthcare carton has to be identical to the one that was approved, which means a stored dieline, a fixed colour standard, and no substitution of an equivalent board.' },
+    { q: 'How do healthcare cartons differ from retail ones in production?', a: 'In tolerance rather than appearance. A retail carton has to look right; a healthcare carton has to be identical to the one that was approved, which means a stored dieline, a fixed color standard, and no substitution of an equivalent board.' },
     { q: 'Can packaging be produced against a fixed release or tour date?', a: 'Yes, working back through transit and 8–10 business days of production from artwork approval. Send dimensions early so the dieline can be cut while the artwork is still moving, which is where most schedules lose time.' },
     { q: 'What gift packaging actually survives a suitcase?', a: 'A rigid box, or a folding carton with a fitted insert that holds its shape under compression. Sleeves and light cartons crease, and the crease is the first thing a recipient sees.' },
     { q: 'What suits a single-bottle gift specifically?', a: 'A fitted insert that holds the neck and base separately inside a rigid outer. The bottle should not touch the wall at any point — a bottle that can rock inside a box either breaks or arrives with a scuffed label.' },
@@ -251,8 +251,8 @@ export const atlanta: LocationPage = {
     },
     {
       h2: 'Beverage carriers and dividers',
-      html: `<p>Atlanta's beverage sector needs divider grids more than it needs heavy board. Glass and aluminium survive compression well and impact badly, and the impact that damages them is container against container.</p>
-<p>The grid arithmetic is where these go wrong: cell size is container diameter plus two to three millimetres, and the divider walls themselves take up length inside the box. On a four-wide grid that is three internal walls of around 3 mm each.</p>
+      html: `<p>Atlanta's beverage sector needs divider grids more than it needs heavy board. Glass and aluminum survive compression well and impact badly, and the impact that damages them is container against container.</p>
+<p>The grid arithmetic is where these go wrong: cell size is container diameter plus two to three millimeters, and the divider walls themselves take up length inside the box. On a four-wide grid that is three internal walls of around 3 mm each.</p>
 <p><a href="/product/cardboard-boxes-for-bottles/">Bottle packaging with corrugated dividers</a> is built with that allowance already made.</p>
 <p>For grids you are specifying yourself, <a href="/resources/cardboard-box-inserts-guide/">the divider sizing guide</a> works the calculation through step by step.</p>`,
     },
@@ -267,7 +267,7 @@ export const atlanta: LocationPage = {
   faqs: [
     { q: 'How do I size a box to an air freight band?', a: 'Work from external dimensions — internal size plus roughly twice the board thickness on each axis, plus tape overlap — against your carrier\'s band table. We build the dieline to sit inside it at no extra cost.' },
     { q: 'Does a smaller box always cost less to ship by air?', a: 'Up to the point where actual weight takes over from dimensional weight. For light bulky products that point is a long way down, which is why right-sizing pays so well on air freight.' },
-    { q: 'How do I size a divider grid for bottles or cans?', a: 'Container diameter plus two to three millimetres per cell, then add the divider wall thickness — around 3 mm each — into the internal box dimensions. Omitting the walls is the usual reason a grid does not fit.' },
+    { q: 'How do I size a divider grid for bottles or cans?', a: 'Container diameter plus two to three millimeters per cell, then add the divider wall thickness — around 3 mm each — into the internal box dimensions. Omitting the walls is the usual reason a grid does not fit.' },
     { q: 'Can you produce packaging on a production deadline?', a: 'Production runs 8–10 business days from artwork approval. Digital printing removes the plate stage, so a short run moves as fast as the artwork does.' },
     { q: 'Do magnetic boxes ship flat?', a: 'No. The rigid frame cannot fold, so they arrive assembled. Allow for more inbound freight volume and a slightly longer delivery leg in the schedule.' },
     { q: 'How much does one air freight band cost over a year?', a: 'Multiply the band difference by your annual shipment count — it is usually a larger number than the cost of a new dieline. That is why box dimensions are worth revisiting whenever carrier rates change.' },

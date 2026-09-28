@@ -5,6 +5,8 @@ import { shopRoot, shopPageDescription } from '../../data/seo/shop';
 import { META_OVERRIDES } from '../../data/seo/meta-overrides';
 import { PRODUCT_EXTRAS, RESOURCE_LINKS_BY_CATEGORY } from '../../data/seo/product-extras';
 import { PAGE_INTROS } from '../../data/seo/page-intros';
+import { LOCATIONS } from '../../data/seo/locations';
+import { usSpellingHtml, usSpellingText } from './us-spelling';
 import { extractProductFaqs } from './extract';
 import { upgradeImages, webpFor } from './images';
 import { repairContent } from './repairs';
@@ -24,7 +26,7 @@ interface SearchRecord { id: number; title: string; path: string; image: string;
 const searchByPath = new Map((searchIndex as SearchRecord[]).map((record) => [record.path, record]));
 const thumb = (url: string): string => url.replace(/(\.[a-z]+)$/i, '-300x300$1');
 
-/** Product cards built from the real catalogue image, for the related-boxes row. */
+/** Product cards built from the real catalog image, for the related-boxes row. */
 function cardsFor(paths: string[]) {
   return paths
     .map((path) => searchByPath.get(path))
@@ -43,6 +45,21 @@ function siblingPaths(categorySlug: string, selfPath: string, limit = 4): string
     .filter((product) => product.path !== selfPath && product.categories.some((category) => category.slug === categorySlug))
     .slice(0, limit)
     .map((product) => product.path);
+}
+
+/**
+ * Location pages recommend specific products, but no product linked back, so most of the
+ * 40 location pages sat as "Discovered - currently not indexed" with three to six
+ * inlinks each. Each product now links the location guides that feature it.
+ */
+const locationsByProduct = new Map<string, { path: string; label: string }[]>();
+for (const location of LOCATIONS) {
+  for (const link of location.shop) {
+    if (!link.path.startsWith('/product/')) continue;
+    const list = locationsByProduct.get(link.path) ?? [];
+    list.push({ path: `/locations/${location.slug}/`, label: `Cardboard boxes in ${location.name}` });
+    locationsByProduct.set(link.path, list);
+  }
 }
 
 const cache = new Map<string, Snapshot>();
@@ -199,12 +216,18 @@ function enhanceProduct(snapshot: Snapshot): Snapshot {
     if (closeAt > 0) html = html.slice(0, closeAt) + cfgBlock + html.slice(closeAt);
   }
 
+  const locationLinks = (locationsByProduct.get(snapshot.path) ?? []).slice(0, 6);
+  const locationRow = locationLinks.length
+    ? `<h3>Location guides that feature this box</h3><p>We ship ${esc(product.title.toLowerCase())} free anywhere in the US. These guides cover the local industries and shipping conditions where it is specified most.</p>${linkRow(locationLinks)}`
+    : '';
+
   html += `<div class="scb-append"><section class="scb-section scb-tinted scb-related">
     <h2>Related boxes</h2>
     <p class="scb-lede">${extras?.note ? extras.note : `${esc(product.title)} sits in our ${esc(category?.name ?? 'cardboard box')} collection. If this is not quite the right structure, these are the closest places to look next.`}</p>
     ${cards.length ? productCards(cards, 4) : ''}
     ${collectionLinks.length ? linkRow(collectionLinks) : ''}
     ${guideCards}
+    ${locationRow}
   </section></div>`;
 
   const jsonLd = [...snapshot.jsonLd, breadcrumbJsonLd(crumbs)];
@@ -269,6 +292,16 @@ export function enhance(snapshot: Snapshot): Snapshot {
   else if (snapshot.path.startsWith('/product/')) result = enhanceProduct(snapshot);
   else if (snapshot.path.startsWith('/product-category/') || snapshot.path.startsWith('/products/') || snapshot.path === '/products/') result = enhanceCategory(snapshot);
   else result = enhanceGeneric(snapshot);
+  // The recovered WordPress copy is British-spelled on a US site. Visible text, title and
+  // description are converted; the protected policy pages and JSON-LD are left as they are.
+  if (!PROTECTED_PATHS.has(snapshot.path)) {
+    result = {
+      ...result,
+      title: usSpellingText(result.title),
+      description: usSpellingText(result.description),
+      contentHtml: usSpellingHtml(result.contentHtml),
+    };
+  }
   cache.set(snapshot.path, result);
   return result;
 }

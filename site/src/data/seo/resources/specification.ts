@@ -35,7 +35,7 @@ ${specTable('Common internal size bands', ['Band', 'Typical internal size', 'Hol
 <p>The instinct when a product does not quite fit is to add another box size. Do that four or five times and you are holding seven SKUs, each ordered in quantities too small to earn a volume price, in a stockroom that keeps running out of the one you need.</p>
 <p>A better approach is to work backwards from your order profile:</p>
 <ol>
-  <li><strong>Measure a week of real orders.</strong> Not the catalogue — the orders. Most ranges cluster far more tightly than the product list suggests.</li>
+  <li><strong>Measure a week of real orders.</strong> Not the catalog — the orders. Most ranges cluster far more tightly than the product list suggests.</li>
   <li><strong>Sort by the largest single dimension.</strong> That is what forces a box size, not volume.</li>
   <li><strong>Draw three or four cut lines.</strong> Aim for each box to cover roughly a quarter of orders. Anything covering under 5% is a candidate for merging upwards.</li>
   <li><strong>Check the top of each band.</strong> The largest order in a band determines the box, so one outlier product can force a whole size up. Those are usually worth their own box or a different structure.</li>
@@ -55,7 +55,7 @@ ${specTable('Common internal size bands', ['Band', 'Typical internal size', 'Hol
 <h2>When a standard size is the wrong answer</h2>
 <p>Every box we make is cut from a dieline built for your dimensions, so a "non-standard" size costs the same to produce as a standard one at the same board grade. If your product sits awkwardly inside a stock size, a <a href="/product/custom-size-cardboard-boxes/">custom size box</a> is usually cheaper across a year than the freight premium on the box that nearly fits.</p>`,
   faqs: [
-    { q: 'Are box sizes quoted internally or externally?', a: 'Internally, throughout our catalogue. External dimensions are larger by roughly twice the board thickness on each axis — a difference that matters when you are checking pallet or shelf fit.' },
+    { q: 'Are box sizes quoted internally or externally?', a: 'Internally, throughout our catalog. External dimensions are larger by roughly twice the board thickness on each axis — a difference that matters when you are checking pallet or shelf fit.' },
     { q: 'How much clearance should I leave around a product?', a: 'For a retail box that will not be shipped alone, 1–2 mm per axis. For a shipping box relying on void fill, 1–2 inches per side. For a shipping box with a fitted insert, keep it tight — the insert does the work.' },
     { q: 'What is the most common ecommerce box size?', a: '10 × 8 × 6 inches in 32 ECT single wall. It suits a wide range of apparel and homeware orders and sits inside most carriers\' cheaper dimensional weight bands.' },
     { q: 'Does a custom size cost more than a standard one?', a: 'No. Every box is cut to a dieline made for the order, so the size itself carries no premium. Board grade, print and quantity drive the price.' },
@@ -103,8 +103,8 @@ ${boxDimensions()}
   <li><strong>Open the box and stand it upright.</strong> Flaps up and out of the way. Measuring a closed box gives you external dimensions and a habit that will bite you later.</li>
   <li><strong>Measure the opening, inside edge to inside edge.</strong> Longer edge first — that is your length. Shorter edge second — that is your width.</li>
   <li><strong>Measure from the inside of the base to the top of the side wall.</strong> That is the height. Stop at the crease where the flaps begin.</li>
-  <li><strong>Round to the nearest sensible unit.</strong> Whole millimetres or eighths of an inch. Chasing a tenth of a millimetre on corrugated board is false precision; the board itself varies more than that.</li>
-  <li><strong>Write the units down.</strong> A dieline built in inches from a measurement taken in centimetres is the single most expensive mistake on this list.</li>
+  <li><strong>Round to the nearest sensible unit.</strong> Whole millimeters or eighths of an inch. Chasing a tenth of a millimeter on corrugated board is false precision; the board itself varies more than that.</li>
+  <li><strong>Write the units down.</strong> A dieline built in inches from a measurement taken in centimeters is the single most expensive mistake on this list.</li>
 </ol>
 
 <h2>Measuring a box that is not rectangular</h2>
@@ -164,19 +164,19 @@ ${specTable('Flute profiles at a glance', ['Flute', 'Height', 'Cushioning', 'Pri
 ])}
 
 <h2>Combined flutes</h2>
-<p>Double wall boards pair two profiles, and the pairing is written with the outer flute first. <strong>BC</strong> is the common one — a B flute outer for a printable surface over a C flute inner for cushioning, giving 48 ECT and the stacking performance most palletised freight needs. <strong>EB</strong> pairs a very fine outer with a B inner, used where a heavy box still has to carry photographic print.</p>
+<p>Double wall boards pair two profiles, and the pairing is written with the outer flute first. <strong>BC</strong> is the common one — a B flute outer for a printable surface over a C flute inner for cushioning, giving 48 ECT and the stacking performance most palletized freight needs. <strong>EB</strong> pairs a very fine outer with a B inner, used where a heavy box still has to carry photographic print.</p>
 
 <h2>How flute interacts with the other decisions</h2>
 <ul>
   <li><strong>Score lines and small boxes.</strong> A tall flute will not fold cleanly on a small carton — the board cracks at the crease. Below roughly 4 inches on any dimension, E or F flute is usually necessary rather than optional.</li>
-  <li><strong>Print.</strong> Solid areas of colour show flute lines through the liner. This is called washboarding, and it is worse on taller flutes. If the artwork has large flat colour areas, either drop to a finer flute or litho-laminate a printed sheet onto the board.</li>
+  <li><strong>Print.</strong> Solid areas of color show flute lines through the liner. This is called washboarding, and it is worse on taller flutes. If the artwork has large flat color areas, either drop to a finer flute or litho-laminate a printed sheet onto the board.</li>
   <li><strong>Stacking.</strong> Flute height helps, but wall count and liner grade matter more. See <a href="/resources/corrugated-box-strength-guide/">the strength guide</a> for how ECT is actually determined.</li>
-  <li><strong>Board thickness in the box.</strong> A flute costs internal volume. On a small box, moving from C to E flute can recover several millimetres of internal space at the same external size.</li>
+  <li><strong>Board thickness in the box.</strong> A flute costs internal volume. On a small box, moving from C to E flute can recover several millimeters of internal space at the same external size.</li>
 </ul>
 
 <h2>Choosing quickly</h2>
 <p>Most decisions collapse to three cases. A shipping box that will be stacked: C flute single wall, or BC double wall if it is heavy. A retail carton that has to look good: E flute. A small premium box: F flute. Anything genuinely fragile and unstacked: A flute.</p>
-<p>If you are specifying a box rather than reading for interest, the practical route is to tell us the product weight, the box size and whether it stacks — <a href="/product-category/cardboard-boxes-by-material-strength/">the board strength collection</a> is organised around exactly that.</p>`,
+<p>If you are specifying a box rather than reading for interest, the practical route is to tell us the product weight, the box size and whether it stacks — <a href="/product-category/cardboard-boxes-by-material-strength/">the board strength collection</a> is organized around exactly that.</p>`,
   shop: [
     { path: '/product/corrugated-cardboard-boxes/', label: 'Corrugated cardboard boxes' },
     { path: '/product/double-wall-cardboard-boxes/', label: 'Double wall boxes' },
@@ -211,7 +211,7 @@ export const strengthGuide: Resource = {
 
 <h2>Which one to ask for</h2>
 ${specTable('Choosing between the two ratings', ['Your situation', 'Ask for', 'Why'], [
-  ['Palletised freight, warehouse racking', 'ECT', 'Stacking load is the dominant failure'],
+  ['Palletized freight, warehouse racking', 'ECT', 'Stacking load is the dominant failure'],
   ['Parcel network, boxes handled individually', 'Mullen, or both', 'Impact and puncture dominate'],
   ['Heavy dense product in a small box', 'Mullen', 'Wall puncture is the likely failure'],
   ['Light bulky product stacked high', 'ECT', 'The box carries the stack, not the product'],
@@ -223,8 +223,8 @@ ${specTable('Choosing between the two ratings', ['Your situation', 'Ask for', 'W
 ${wallConstructions()}
 ${specTable('Board grade by gross weight', ['Gross weight', 'Board', 'ECT', 'Notes'], [
   ['Up to 20 lb', 'Single wall, B or C flute', '32', 'The ecommerce default'],
-  ['20–30 lb', 'Single wall, C flute', '32–40', 'Fine unstacked; go double if palletised'],
-  ['30–65 lb', 'Double wall, BC flute', '48', 'The palletised freight standard'],
+  ['20–30 lb', 'Single wall, C flute', '32–40', 'Fine unstacked; go double if palletized'],
+  ['30–65 lb', 'Double wall, BC flute', '48', 'The palletized freight standard'],
   ['65–120 lb', 'Triple wall', '90+', 'Machinery, industrial parts'],
   ['120–300 lb', 'Triple wall, reinforced', '90+', 'Export crates and pallet boxes'],
 ])}
@@ -297,7 +297,7 @@ ${boxStyles()}
 <p>Used for: <a href="/product/cardboard-rigid-lid-base-boxes/">lid and base boxes</a>, <a href="/product/cardboard-rigid-drawer-boxes/">drawer boxes</a>, <a href="/product/cardboard-luxury-magnet-boxes/">magnetic closure boxes</a>.</p>
 
 <h2>Gable box</h2>
-<p>A carton whose top folds into a peaked handle. Recognisable, quick to close, and it carries by hand without a separate handle die cut. Structurally it is a folding carton, so it is not for heavy contents. See <a href="/product/cardboard-gable-boxes/">gable boxes</a>.</p>
+<p>A carton whose top folds into a peaked handle. Recognizable, quick to close, and it carries by hand without a separate handle die cut. Structurally it is a folding carton, so it is not for heavy contents. See <a href="/product/cardboard-gable-boxes/">gable boxes</a>.</p>
 
 <h2>Sleeve</h2>
 <p>Not a box — a printed band that slides over a plain tray or box. Its value is versioning: one structural item plus several printed sleeves runs a whole range without retooling. See <a href="/product/cardboard-sleeve-packaging/">sleeve packaging</a>.</p>

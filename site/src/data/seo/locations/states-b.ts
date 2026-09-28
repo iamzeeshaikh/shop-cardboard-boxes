@@ -8,7 +8,7 @@ export const illinois: LocationPage = {
   h1: 'Cardboard Boxes for Illinois Food and Freight',
   eyebrow: 'Midwest',
   summary: 'Food manufacturing at scale, shelf-ready retail cases, and boxes specified for intermodal freight rather than parcels.',
-  lede: `<p>Illinois sits at the junction of two things that shape packaging: a very large food manufacturing sector, and the country's densest rail freight interchange. Both push in the same direction — high volume, palletised, and specified against a retailer's requirements rather than your own.</p>`,
+  lede: `<p>Illinois sits at the junction of two things that shape packaging: a very large food manufacturing sector, and the country's densest rail freight interchange. Both push in the same direction — high volume, palletized, and specified against a retailer's requirements rather than your own.</p>`,
   layout: 'form-at-end',
   sections: [
     {
@@ -47,7 +47,7 @@ export const illinois: LocationPage = {
     { q: 'Can a single case double as both shipper and shelf tray?', a: 'Yes, and that is what shelf-ready packaging is. The trade-off is that one structure serves two jobs and does neither perfectly — a case strong enough for a full pallet is heavier than a display needs to be. Where the pallet is short and the shelf life is long, splitting them into two structures is sometimes cheaper overall.' },
     { q: 'Do Chicago retailers require a specific case count on the outer?', a: 'Case count, gross weight and a scannable code are close to universal, though the placement rules vary by chain and are the part most often missed. Send the receiving guide with your artwork; the difference between chains is usually where the code sits, not what it contains.' },
     { q: 'How does rail dwell affect a food carton specifically?', a: 'The load sits longer than the transit time suggests, and a carton loses strength while holding weight rather than while moving. For food that means the coating has to survive a temperature cycle as well as the journey, because condensation forms and dries repeatedly in an unheated container.' },
-    { q: 'Can you match a board colour across two different product lines?', a: 'Across the same board, yes. Across kraft and a coated white, no — the substrate shows through and the same ink reads differently on each. Where two lines have to look related and one needs kraft, matching a spot colour on both is more reliable than matching the board.' },
+    { q: 'Can you match a board color across two different product lines?', a: 'Across the same board, yes. Across kraft and a coated white, no — the substrate shows through and the same ink reads differently on each. Where two lines have to look related and one needs kraft, matching a spot color on both is more reliable than matching the board.' },
   ],
   shop: [
     { path: '/product/cardboard-shelf-ready-packaging/', label: 'Shelf ready packaging' },
@@ -86,7 +86,7 @@ export const ohio: LocationPage = {
     },
     {
       h2: 'Where corrugated replaces a returnable container',
-      html: `<p>Returnable plastic totes make sense on a short closed loop with a reliable return leg. Where the return leg is unreliable — a distant supplier, a one-way shipment, a low-volume part — the accounting usually favours corrugated, because an unreturned tote is a total loss and a corrugated box is not.</p>
+      html: `<p>Returnable plastic totes make sense on a short closed loop with a reliable return leg. Where the return leg is unreliable — a distant supplier, a one-way shipment, a low-volume part — the accounting usually favors corrugated, because an unreturned tote is a total loss and a corrugated box is not.</p>
 <p>For heavier assemblies, a <a href="/product/cardboard-heavy-duty-shipping-crates/">corrugated crate</a> handles several hundred pounds strapped to a pallet, weighs less than timber, and is recyclable at the receiving end rather than a disposal cost.</p>`,
     },
   ],
@@ -98,7 +98,7 @@ export const ohio: LocationPage = {
     { q: 'How much weight will a corrugated crate carry?', a: 'Several hundred pounds when the load is evenly distributed and the crate is strapped to a pallet. Concentrated loads need an insert that spreads the weight across the base.' },
     { q: 'Do you supply to production schedules?', a: 'Yes, through scheduled call-off delivery. You commit to an annual quantity for the volume price and take delivery on a schedule that matches your line rather than your warehouse.' },
     { q: 'How do you decide between an insert and a heavier board?', a: 'By where the failure happens. If parts arrive marked or scuffed, that is contact between components and an insert fixes it; a heavier board changes nothing. If the carton itself is crushing, that is compression and the board grade is the answer. Sending a photograph of a failed shipment usually settles which one it is.' },
-    { q: 'Can one insert hold parts that vary slightly between batches?', a: 'Within a millimetre or two, yes — corrugated has enough give to absorb small variation. Beyond that the cavity either grips the large parts or lets the small ones move. Where variation is genuinely wide, a divider grid sized to the largest part with a foam pad is more tolerant than a die-cut cavity.' },
+    { q: 'Can one insert hold parts that vary slightly between batches?', a: 'Within a millimeter or two, yes — corrugated has enough give to absorb small variation. Beyond that the cavity either grips the large parts or lets the small ones move. Where variation is genuinely wide, a divider grid sized to the largest part with a foam pad is more tolerant than a die-cut cavity.' },
     { q: 'What does switching from returnable totes to corrugated actually cost?', a: 'You trade a capital item and a return leg for a per-unit cost. Corrugated wins where the return journey is long, where the tote fleet needs washing, or where volumes swing seasonally and idle totes cost storage. It loses on a short closed loop running at steady volume.' },
     { q: 'Do you supply against a released production schedule?', a: 'Yes. Agree the annual quantity, then call it off against your build schedule. The unit price is set by the total rather than by each release, and the schedule is priced at quote stage because it affects freight rather than the box.' },
     { q: 'How should a corrugated crate be closed for a heavy component?', a: 'Strapping through the base rather than tape across the top. Tape holds a lid closed; it does not carry load. On a heavy crate the weight has to reach the pallet through the corner posts, and strapping is what keeps the walls in contact with them.' },
@@ -151,10 +151,10 @@ ${specTable('Corrugated crate against timber', ['', 'Corrugated crate', 'Timber 
   faqHeading: 'Georgia packaging questions',
   faqs: [
     { q: 'Do corrugated crates need ISPM 15 treatment for export?', a: 'No. The heat-treatment and marking requirements apply to solid wood packaging. Corrugated crates are exempt, which removes a cost, a lead time and a compliance risk from an export shipment.' },
-    { q: 'What packaging suits chilled poultry distribution?', a: 'A moisture-barrier board that tolerates condensation cycles, and an insulated liner for anything travelling beyond a short trucked leg. Coolant is sized to the route rather than to the box.' },
+    { q: 'What packaging suits chilled poultry distribution?', a: 'A moisture-barrier board that tolerates condensation cycles, and an insulated liner for anything traveling beyond a short trucked leg. Coolant is sized to the route rather than to the box.' },
     { q: 'How much can a corrugated export crate carry?', a: 'Several hundred pounds evenly distributed and strapped to a pallet. Above that, or where the crate must be reused for years, timber remains the better answer.' },
     { q: 'Does Georgia humidity affect stored boxes?', a: 'Yes. Board absorbs atmospheric moisture and loses stacking strength. For summer storage in non-climate-controlled space, either specify a grade up or stack lower.' },
-    { q: 'Can you deliver to the port or to a freight forwarder?', a: 'Yes. Give us the receiving address and any booking or labelling requirements at quote stage so the delivery is arranged rather than improvised.' },
+    { q: 'Can you deliver to the port or to a freight forwarder?', a: 'Yes. Give us the receiving address and any booking or labeling requirements at quote stage so the delivery is arranged rather than improvised.' },
     { q: 'How is a corrugated export crate priced against a wooden one?', a: 'Lower on the unit, and lower again on freight because it weighs a fraction of the timber. The saving that customers usually miss is the process one — no treatment, no marking and no certificate to obtain before the container closes.' },
     { q: 'What board suits a poultry carton that sees repeated condensation?', a: 'A wet-strength board with a dispersion coating on the inside face. The cycle matters more than any single exposure: board that dries and re-wets repeatedly loses more than board that gets wet once, so the grade is chosen for the number of cycles rather than the peak humidity.' },
     { q: 'Can you deliver to a freight forwarder rather than to our site?', a: 'Yes. Give us the forwarder\'s address and reference at quote stage. Forwarders usually have receiving windows and pallet-height limits that differ from a warehouse, so tell us both and we will build the pallet to suit rather than have it turned away.' },
@@ -181,13 +181,13 @@ export const northCarolina: LocationPage = {
   eyebrow: 'Southeast',
   summary: 'Oversized furniture cartons, laboratory and medical packaging, and apparel boxes for a state with three quite different industries.',
   lede: `<p>Three industries dominate the packaging enquiries we get from North Carolina, and they want almost nothing in common. Furniture needs very large, very strong cartons. Biotech needs small, clean, precisely specified ones. Apparel needs flat boxes bought in volume.</p>
-<p>The one thing they share is that the standard catalogue answer is rarely the right one.</p>`,
+<p>The one thing they share is that the standard catalog answer is rarely the right one.</p>`,
   layout: 'form-at-end',
   sections: [
     {
       h2: 'Oversized cartons for furniture',
-      html: `<p>Furniture packaging runs into a limit that has nothing to do with board: what one person can lift and manoeuvre. Above roughly 24 inches on the longest side, the conversation stops being about strength and starts being about handling.</p>
-<p>That usually means double wall for the panel strength, corner protection where the load concentrates, and — critically — a decision about whether the box should have handles at all. A die-cut handle encourages manual lifting; on a heavy carton that is often exactly the wrong behaviour to encourage.</p>
+      html: `<p>Furniture packaging runs into a limit that has nothing to do with board: what one person can lift and maneuver. Above roughly 24 inches on the longest side, the conversation stops being about strength and starts being about handling.</p>
+<p>That usually means double wall for the panel strength, corner protection where the load concentrates, and — critically — a decision about whether the box should have handles at all. A die-cut handle encourages manual lifting; on a heavy carton that is often exactly the wrong behavior to encourage.</p>
 <p>Where the contents are bulky rather than dense, <a href="/product/large-cardboard-boxes/">large cardboard boxes</a> hold their shape across the span without needing the extra wall.</p>
 <p>Where the weight is concentrated instead, <a href="/product/double-wall-cardboard-boxes/">double wall boxes</a> carry it through the corner posts rather than the panels.</p>`,
     },
@@ -207,7 +207,7 @@ export const northCarolina: LocationPage = {
   faqHeading: 'North Carolina questions',
   faqs: [
     { q: 'How large can a cardboard carton be?', a: 'Larger than most people expect — well past 24 × 18 × 18 inches, and pallet boxes go considerably beyond. The practical limit is usually manual handling rather than the board.' },
-    { q: 'Should a heavy furniture carton have handles?', a: 'Often not. Handles encourage manual lifting, which is the wrong behaviour above about 50 lb. Where they are needed they must be reinforced and positioned so the box hangs level, or they tear on the first lift.' },
+    { q: 'Should a heavy furniture carton have handles?', a: 'Often not. Handles encourage manual lifting, which is the wrong behavior above about 50 lb. Where they are needed they must be reinforced and positioned so the box hangs level, or they tear on the first lift.' },
     { q: 'What packaging suits laboratory instruments?', a: 'An inner box holding the instrument snugly, suspended inside an outer box with a cushioning gap. Foam is justified here where it usually is not, because the contents are genuinely shock sensitive.' },
     { q: 'What box shape suits folded garments?', a: 'A shallow rectangle rather than a cube. It fits flat goods properly and keeps the dimensional weight down, which is what carriers actually bill on.' },
     { q: 'What is the largest single-piece carton you can produce?', a: 'The limit is the board width on the corrugator rather than any rule about boxes. Beyond that width a carton is built as two pieces — a base and a telescoping lid, or a tray and sleeve — which is usually stronger than a single piece of that size would have been anyway.' },
@@ -247,7 +247,7 @@ export const michigan: LocationPage = {
     {
       h2: 'Cold storage and unheated warehouses',
       html: `<p>Cold on its own does not weaken corrugated board. What weakens it is the moisture that condenses when cold stock meets warmer air — moving pallets from an unheated warehouse into a heated packing area does exactly that, repeatedly, all winter.</p>
-<p>Two responses help. A moisture-resistant coating slows absorption considerably. And letting stock acclimatise before opening, rather than unwrapping a cold pallet immediately, avoids the worst of the condensation cycle. Neither costs much; both are usually skipped.</p>`,
+<p>Two responses help. A moisture-resistant coating slows absorption considerably. And letting stock acclimate before opening, rather than unwrapping a cold pallet immediately, avoids the worst of the condensation cycle. Neither costs much; both are usually skipped.</p>`,
     },
     {
       h2: 'Seasonal produce and orchard packing',
@@ -258,7 +258,7 @@ export const michigan: LocationPage = {
   ],
   faqHeading: 'Michigan packaging questions',
   faqs: [
-    { q: 'Does cold weather weaken cardboard boxes?', a: 'Cold itself does not. Condensation does — moisture forming when cold stock meets warmer air, repeatedly through a winter. A moisture-resistant coating and letting pallets acclimatise before opening both help.' },
+    { q: 'Does cold weather weaken cardboard boxes?', a: 'Cold itself does not. Condensation does — moisture forming when cold stock meets warmer air, repeatedly through a winter. A moisture-resistant coating and letting pallets acclimate before opening both help.' },
     { q: 'Do you keep our dieline on file for repeat orders?', a: 'Yes. Once a structure is approved, a reorder needs only a quantity and any artwork change. For automotive supply where consistency matters more than anything, that is the point.' },
     { q: 'What causes parts boxes to fail in transit?', a: 'Usually a dense component puncturing a wall it should never have reached. A fitted insert that keeps the part off every face fixes it more cheaply than a board upgrade.' },
     { q: 'Can I order a season of produce boxes but take delivery later?', a: 'Yes. Commit to the annual quantity for the volume price and set a call-off schedule so the boxes arrive before the season rather than sitting through winter in a barn.' },
@@ -267,7 +267,7 @@ export const michigan: LocationPage = {
     { q: 'How quickly can a repeat order be produced from a dieline on file?', a: 'Production is normally 8–10 business days, and holding the dieline removes the approval step rather than the production time. Where a run is genuinely urgent, telling us at quote stage lets us schedule it rather than expedite it, which costs less.' },
     { q: 'What causes an automotive parts carton to fail most often?', a: 'Contact between parts rather than crushing of the box. Metal components that touch mark each other long before the carton is at risk, so the fix is a divider or a die-cut insert. Board grade only becomes the answer when cartons are arriving deformed rather than contents arriving marked.' },
     { q: 'Can an orchard order once and take delivery across the picking season?', a: 'Yes, and it is the usual arrangement here. The full quantity sets the unit price and the deliveries follow the picking schedule, so the packing shed is not full of boxes before the fruit is ready.' },
-    { q: 'Does a printed produce box cost much more than a plain one?', a: 'One or two colours on kraft adds little at seasonal quantities, and the plate cost is spread across the run. Full-colour print on a coated board is a different order of cost, and on a box that carries fruit for a week it rarely earns its place.' },
+    { q: 'Does a printed produce box cost much more than a plain one?', a: 'One or two colors on kraft adds little at seasonal quantities, and the plate cost is spread across the run. Full-color print on a coated board is a different order of cost, and on a box that carries fruit for a week it rarely earns its place.' },
   ],
   shop: [
     { path: '/product/cardboard-industrial-parts-packaging/', label: 'Industrial parts packaging' },

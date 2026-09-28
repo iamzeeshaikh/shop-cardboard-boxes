@@ -14,32 +14,32 @@ export const philadelphia: LocationPage = {
     {
       h2: 'Long-format food packaging',
       html: `<p>Sandwich and wedge formats are specified around the product's length rather than its volume, which changes two things. The board has to resist bending along the long axis, and the closure has to hold a lid that has a lot of unsupported span in the middle.</p>
-<p>A shallow clamshell with a centre score handles both, and a <a href="/product/cardboard-sandwich-wedge-boxes/">wedge box</a> solves it geometrically by making the long dimension structural. Grease resistance is mandatory — a water-based dispersion coating keeps the box recyclable in most streams, and a greaseproof liner outperforms it on heavily saturated items.</p>
+<p>A shallow clamshell with a center score handles both, and a <a href="/product/cardboard-sandwich-wedge-boxes/">wedge box</a> solves it geometrically by making the long dimension structural. Grease resistance is mandatory — a water-based dispersion coating keeps the box recyclable in most streams, and a greaseproof liner outperforms it on heavily saturated items.</p>
 <p>A wrap or a hoagie sits against the board for hours rather than minutes, so the barrier matters more than the structure does. <a href="/product/cardboard-sandwich-boxes/">Sandwich boxes with grease-resistant board</a> are specified for that dwell time.</p>
 <p>Which coating suits which filling is a question of fat and moisture together, and <a href="/resources/food-packaging-box-guide/">the food packaging guide</a> sets the options out.</p>`,
     },
     {
       h2: 'Cartons that have to look identical every batch',
-      html: `<p>The pharmaceutical corridor around the city needs cartons that reproduce identically, batch after batch: regulated text at a fixed size, a barcode that scans first time, and a spot colour that does not drift between runs.</p>
+      html: `<p>The pharmaceutical corridor around the city needs cartons that reproduce identically, batch after batch: regulated text at a fixed size, a barcode that scans first time, and a spot color that does not drift between runs.</p>
 <p>That means offset lithography and a consistent white board rather than digital and kraft, because a batch code has to read identically on the first carton and the last. <a href="/product/cardboard-pill-packaging-boxes/">Pill packaging boxes</a> are produced that way as standard.</p>
 <p>Why a bleached board is normally specified over recycled for this work comes down to how ink sits on the surface, which <a href="/resources/cardboard-packaging-materials/">the materials guide</a> explains.</p>`,
     },
     {
       h2: 'A compact delivery footprint',
-      html: `<p>Philadelphia delivery routes are short and dense, which means boxes are handled often rather than travelling far. Fit matters more than board grade — a product that can move will move on every one of those handling events.</p>
+      html: `<p>Philadelphia delivery routes are short and dense, which means boxes are handled often rather than traveling far. Fit matters more than board grade — a product that can move will move on every one of those handling events.</p>
 <p>That usually points at a smaller box with an insert rather than a bigger box with filler, which is cheaper on the carrier bill as well.</p>`,
     },
   ],
   faqHeading: 'Philadelphia packaging questions',
   faqs: [
-    { q: 'What packaging suits long sandwich formats?', a: 'A shallow clamshell with a centre score, or a wedge box that makes the long dimension structural. The failure mode is bending along the long axis, not crushing.' },
+    { q: 'What packaging suits long sandwich formats?', a: 'A shallow clamshell with a center score, or a wedge box that makes the long dimension structural. The failure mode is bending along the long axis, not crushing.' },
     { q: 'Which grease barrier should a sandwich shop use?', a: 'A water-based dispersion coating for most items — it resists fat and stays recyclable in most streams. For heavily saturated fillings, a greaseproof liner performs better and separates cleanly.' },
-    { q: 'Why offset printing for pharmaceutical cartons?', a: 'Consistency across batches. A mixed spot ink reproduces exactly and small regulated type stays sharp; digital simulates colour in CMYK, which drifts slightly between runs.' },
+    { q: 'Why offset printing for pharmaceutical cartons?', a: 'Consistency across batches. A mixed spot ink reproduces exactly and small regulated type stays sharp; digital simulates color in CMYK, which drifts slightly between runs.' },
     { q: 'Does a short delivery route need less packaging?', a: 'Less crush protection, but not less fit. Short dense routes mean more handling events per mile, and a product that can move will move on every one of them.' },
     { q: 'What is the minimum order?', a: '100 boxes. Digital printing carries no plate cost at that quantity, which makes a single-location run economic.' },
     { q: 'Why does a long roll box need more than a longer carton?', a: 'Because span is the problem, not length. A hoagie box that flexes in the middle tips its contents; the fix is a partition or a scored rib rather than a heavier board. The same box in a shorter format would never need it.' },
     { q: 'Does a window panel weaken a sandwich box?', a: 'It removes load-bearing board from the face it sits on, so a windowed lid takes less top load than a plain one. On a box that is carried rather than stacked this rarely matters. On a box that goes into a display fridge under others, it does.' },
-    { q: 'Can the same carton run on two different presses across a year?', a: 'It can, but the colour will not match closely enough for a product range sitting together. Where consistency between batches is the requirement, the run stays on one process, and a spot ink rather than a build gives the best chance of matching.' },
+    { q: 'Can the same carton run on two different presses across a year?', a: 'It can, but the color will not match closely enough for a product range sitting together. Where consistency between batches is the requirement, the run stays on one process, and a spot ink rather than a build gives the best chance of matching.' },
     { q: 'What lead time suits a Philadelphia restaurant group opening a site?', a: 'Production is normally 8–10 business days after artwork approval, plus transit. Opening dates move and printing does not, so ordering the first run against a confirmed date with a week of contingency is the practical approach.' },
     { q: 'Does a compact delivery radius change the barrier requirement?', a: 'It reduces how long grease and steam have to work, so a lighter coating often suffices. It does not change the structural requirement, because the number of handling events on a dense route can be higher than on a long one.' },
   ],
@@ -94,7 +94,7 @@ export const sanAntonio: LocationPage = {
   faqHeading: 'San Antonio packaging questions',
   faqs: [
     { q: 'What makes a good catering box?', a: 'Fast assembly, a lid that takes stacking weight without pressing into the food, and internal dimensions built around a portion count rather than a round number.' },
-    { q: 'Is a crash-lock base worth the extra cost?', a: 'At catering volumes, usually yes. It pops open in one motion instead of needing four folds, and the labour saving across a few hundred boxes per event recovers the unit premium quickly.' },
+    { q: 'Is a crash-lock base worth the extra cost?', a: 'At catering volumes, usually yes. It pops open in one motion instead of needing four folds, and the labor saving across a few hundred boxes per event recovers the unit premium quickly.' },
     { q: 'Do you supply on annual institutional contracts?', a: 'Yes, through scheduled call-off delivery. You commit to the annual quantity for the volume price and take delivery on an agreed schedule rather than all at once.' },
     { q: 'What gift packaging travels well in luggage?', a: 'A folding carton with a fitted insert — it protects without bulk and it does not mind being compressed. Rigid boxes look better but weigh more and cannot be flattened.' },
     { q: 'Can boxes be printed with a venue or event name?', a: 'Yes, and digital printing makes short event runs economic at 100 units with no plate cost.' },
@@ -128,8 +128,8 @@ export const sanDiego: LocationPage = {
   sections: [
     {
       h2: 'Craft beer and beverage carriers',
-      html: `<p>Beverage packaging is a divider problem. Glass and aluminium survive compression well and impact badly, and the impact that damages them is container against container rather than container against wall.</p>
-<p>The arithmetic matters more than the board. Cell size is the container diameter plus two to three millimetres, and the divider walls themselves consume length inside the box — on a four-wide grid that is three internal walls of around 3 mm each. Leave that out and the grid does not fit.</p>
+      html: `<p>Beverage packaging is a divider problem. Glass and aluminum survive compression well and impact badly, and the impact that damages them is container against container rather than container against wall.</p>
+<p>The arithmetic matters more than the board. Cell size is the container diameter plus two to three millimeters, and the divider walls themselves consume length inside the box — on a four-wide grid that is three internal walls of around 3 mm each. Leave that out and the grid does not fit.</p>
 ${specTable('Configurations we quote most', ['Pack', 'Gross weight', 'Board'], [
   ['4 cans', 'Around 4 lb', 'Single wall, handled'],
   ['6 bottles', 'Around 20 lb', 'Single or double wall'],
@@ -150,12 +150,12 @@ ${specTable('Configurations we quote most', ['Pack', 'Gross weight', 'Board'], [
   ],
   faqHeading: 'San Diego packaging questions',
   faqs: [
-    { q: 'How do I size a divider grid for cans?', a: 'Cell size is the can diameter plus two to three millimetres, then add the divider walls — around 3 mm each — to the internal box dimensions. Omitting the wall thickness is the usual reason a grid does not fit.' },
+    { q: 'How do I size a divider grid for cans?', a: 'Cell size is the can diameter plus two to three millimeters, then add the divider walls — around 3 mm each — to the internal box dimensions. Omitting the wall thickness is the usual reason a grid does not fit.' },
     { q: 'What board does a 12-bottle case need?', a: 'Double wall. Around 40 lb of glass concentrates on the base, and while the dividers stop breakage the board still has to carry the stack.' },
     { q: 'Can you reproduce a validated laboratory specification?', a: 'Yes. Approved dielines stay on file, so a reorder is identical to what was validated and needs only a quantity.' },
     { q: 'What is the specific risk in seafood packaging?', a: 'Condensation rather than cold. Moisture forms every time the box crosses a temperature boundary, and untreated board absorbs it. A moisture barrier is the baseline requirement.' },
     { q: 'Can beverage carriers be printed?', a: 'Yes — flexo for bold flat artwork, litho lamination where photographic quality is needed. Both are quoted per unit at your actual volume.' },
-    { q: 'Does a carrier need a different grid for cans than for bottles?', a: 'Yes. A can is a straight cylinder, so the cell is diameter plus a couple of millimetres. A bottle tapers, so the cell must hold base and neck separately or the bottle rocks. A grid designed for one holds the other badly.' },
+    { q: 'Does a carrier need a different grid for cans than for bottles?', a: 'Yes. A can is a straight cylinder, so the cell is diameter plus a couple of millimeters. A bottle tapers, so the cell must hold base and neck separately or the bottle rocks. A grid designed for one holds the other badly.' },
     { q: 'What happens to a beverage case in a cold store?', a: 'It condenses, because anything brought in warm collects moisture. The grade has to be chosen for the damp state the box will actually carry the load in rather than the dry rating it arrives with.' },
     { q: 'Can a laboratory specification be reproduced years later?', a: 'Yes, provided the dieline and specification are held on file — which is what we do as standard. The later run is produced against the stored version rather than re-specified from a description, which is where drift creeps in.' },
     { q: 'What is the specific failure risk in coastal seafood packaging?', a: 'Repeated wetting rather than a single soaking. Salt air, melting ice and washdown all cycle the board through wet and dry, and each cycle costs strength that does not come back. Wet-strength board and a dispersion coating handle it.' },
@@ -185,11 +185,11 @@ export const dallas: LocationPage = {
   sections: [
     {
       h2: 'Rolling out display packaging',
-      html: `<p>A rollout has failure modes a single order does not. The unit that works in a photograph collapses when a store colleague assembles it wrong. The colour that looked right on screen varies between production batches. The delivery that was fine to one warehouse becomes forty deliveries to forty receiving bays.</p>
+      html: `<p>A rollout has failure modes a single order does not. The unit that works in a photograph collapses when a store colleague assembles it wrong. The color that looked right on screen varies between production batches. The delivery that was fine to one warehouse becomes forty deliveries to forty receiving bays.</p>
 <p>Three things reduce the risk:</p>
 <ol>
   <li><strong>Approve a structural sample loaded to 30%,</strong> not empty. A unit that relies on the product for rigidity collapses exactly when it is working.</li>
-  <li><strong>Approve a printed proof, not a digital one.</strong> The digital proof confirms placement; only a printed one confirms colour.</li>
+  <li><strong>Approve a printed proof, not a digital one.</strong> The digital proof confirms placement; only a printed one confirms color.</li>
   <li><strong>Ship flat and keep the assembly to few steps.</strong> Every additional fold is a chance for a store colleague to build it differently.</li>
 </ol>
 <p>A floor display has to arrive flat, assemble without tools and then hold its own weight for weeks under fluorescent light. <a href="/product/cardboard-pop-display-boxes/">POP display boxes</a> are engineered for that third part, which is where most fail.</p>
@@ -211,13 +211,13 @@ export const dallas: LocationPage = {
   faqs: [
     { q: 'How do I stop a display unit collapsing in store?', a: 'Approve a structural sample loaded to about 30% of capacity. Units that rely on the product for rigidity stand up full and fail half empty, which is when they are actually selling.' },
     { q: 'Should display units ship flat or assembled?', a: 'Flat, for anything at rollout volume — the freight saving is substantial. Keep the assembly to few steps, or supply part-assembled, so store colleagues build them consistently.' },
-    { q: 'How do I keep colour consistent across a rollout?', a: 'Use offset or flexo with a mixed spot ink rather than digital, and approve a printed proof rather than a digital one. Digital colour drifts slightly between batches.' },
-    { q: 'Can you deliver to multiple store receiving bays?', a: 'Yes. Give us all the addresses and any booking or labelling requirements at quote stage so the freight is priced correctly rather than adjusted afterwards.' },
+    { q: 'How do I keep color consistent across a rollout?', a: 'Use offset or flexo with a mixed spot ink rather than digital, and approve a printed proof rather than a digital one. Digital color drifts slightly between batches.' },
+    { q: 'Can you deliver to multiple store receiving bays?', a: 'Yes. Give us all the addresses and any booking or labeling requirements at quote stage so the freight is priced correctly rather than adjusted afterwards.' },
     { q: 'What lead time should a rollout allow?', a: 'Around seven weeks from brief to delivered stock with no round trips. Build in contingency for a first project with a new retailer — the structural approval and printed proof are the stages worth protecting.' },
     { q: 'Why do display units collapse in store rather than in transit?', a: 'Because they hold weight for weeks under warm lights rather than for days in a truck. Corrugated creeps under sustained load, and a unit strong enough to arrive intact can still sag by week three. The grade is specified for the dwell, not the journey.' },
     { q: 'Should a display ship flat or assembled to a store?', a: 'Flat, unless store staff cannot assemble it. Flat costs a fraction to freight and arrives square. Assembled units arrive creased at the folds from handling, and the freight volume on a full rollout is substantial.' },
-    { q: 'How is colour kept consistent across a rollout of several hundred stores?', a: 'By running the whole rollout at once on one process, with a spot ink rather than a four-colour build. Splitting a rollout across production dates is the most common cause of two stores looking different.' },
-    { q: 'Can deliveries go to individual store receiving bays?', a: 'Yes, though most rollouts go to a distribution centre and are broken down there, which is cheaper. Where direct store delivery is needed, give us the addresses and any receiving windows at quote stage.' },
+    { q: 'How is color kept consistent across a rollout of several hundred stores?', a: 'By running the whole rollout at once on one process, with a spot ink rather than a four-color build. Splitting a rollout across production dates is the most common cause of two stores looking different.' },
+    { q: 'Can deliveries go to individual store receiving bays?', a: 'Yes, though most rollouts go to a distribution center and are broken down there, which is cheaper. Where direct store delivery is needed, give us the addresses and any receiving windows at quote stage.' },
     { q: 'What lead time does a multi-store rollout need?', a: 'Production of 8–10 business days, plus transit, plus time for a physical sample to be approved before the full run. It is the sample step that decides whether a rollout is comfortable or rushed.' },
   ],
   shop: [

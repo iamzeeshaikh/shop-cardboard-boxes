@@ -14,10 +14,10 @@ const thumb = (url: string): string => url.replace(/(\.[a-z]+)$/i, '-300x300$1')
 
 /**
  * The homepage used to render one flat grid of 100 products — 185 KB of markup and
- * 100 images that gave a visitor no route into the catalogue and gave a crawler no
+ * 100 images that gave a visitor no route into the catalog and gave a crawler no
  * hierarchy. It is replaced by six curated shelves that each point at the collection
  * behind them. Every product dropped from the homepage is still reachable through its
- * category, the full catalogue, related products and the sitemap.
+ * category, the full catalog, related products and the sitemap.
  */
 const SHELVES: { title: string; blurb: string; category: { path: string; label: string }; paths: string[] }[] = [
   {
@@ -35,7 +35,7 @@ const SHELVES: { title: string; blurb: string; category: { path: string; label: 
   },
   {
     title: 'Shipping and packing',
-    blurb: 'Transit packaging chosen for the journey — parcel mailers, postal cartons and palletised outers in board grades matched to the weight.',
+    blurb: 'Transit packaging chosen for the journey — parcel mailers, postal cartons and palletized outers in board grades matched to the weight.',
     category: { path: '/product-category/cardboard-shipping-boxes/', label: 'All shipping and mailing boxes' },
     paths: [
       '/product/custom-cardboard-shipping-boxes/',

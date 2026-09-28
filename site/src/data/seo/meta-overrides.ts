@@ -143,8 +143,8 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Large and extra large cardboard boxes for moving, storage and bulk shipping. Double wall board for heavy loads, in stock sizes or made to measure.',
   },
   '/product/colored-cardboard-boxes/': {
-    title: 'Colored Cardboard Boxes | Coloured Shipping & Gift Boxes',
-    description: 'Coloured cardboard boxes in pink, black, white, brown and full-colour print. Mailer, shipping and lidded formats, custom sized from 100 units.',
+    title: 'Colored Cardboard Boxes | Colored Shipping & Gift Boxes',
+    description: 'Colored cardboard boxes in pink, black, white, brown and full-color print. Mailer, shipping and lidded formats, custom sized from 100 units.',
   },
   '/product/rectangle-cardboard-boxes/': {
     title: 'Rectangle Cardboard Boxes | Rectangular Boxes, Any Size',
@@ -164,7 +164,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/blank-cardboard-boxes/': {
     title: 'Blank Cardboard Boxes | Unprinted Plain Boxes in Bulk',
-    description: 'Plain unprinted cardboard boxes for resellers and fulfilment. Kraft or white board in every size, ready for your own labels. Bulk pricing.',
+    description: 'Plain unprinted cardboard boxes for resellers and fulfillment. Kraft or white board in every size, ready for your own labels. Bulk pricing.',
   },
   '/product/cardboard-vegetable-packaging-boxes/': {
     title: 'Vegetable & Produce Boxes | Vented Cardboard Packaging',
@@ -184,7 +184,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/double-wall-cardboard-boxes/': {
     title: 'Double Wall Cardboard Boxes | 48 ECT, 30–65 lb Loads',
-    description: 'Double wall corrugated boxes in 48 ECT BC-flute board for palletised freight and heavy goods. Any size, bought in bulk with free US shipping.',
+    description: 'Double wall corrugated boxes in 48 ECT BC-flute board for palletized freight and heavy goods. Any size, bought in bulk with free US shipping.',
   },
   '/product/triple-wall-corrugated-cardboard-boxes/': {
     title: 'Triple Wall Boxes | Heavy Duty Corrugated, 90+ ECT',
@@ -203,16 +203,16 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Hexagon cardboard boxes with lift-off lids — distinctive on a shelf and, unlike round boxes, they still stack efficiently on a pallet.',
   },
   '/product/cardboard-ring-boxes/': {
-    title: 'Cardboard Ring Boxes | Small Jewellery Boxes, Wholesale',
-    description: 'Small cardboard ring and jewellery boxes with foam or card inserts. Rigid and folding styles, printed or plain, from 100 units.',
+    title: 'Cardboard Ring Boxes | Small Jewelry Boxes, Wholesale',
+    description: 'Small cardboard ring and jewelry boxes with foam or card inserts. Rigid and folding styles, printed or plain, from 100 units.',
   },
   '/product/cardboard-liquor-gift-boxes/': {
     title: 'Liquor Gift Boxes | Cardboard Bottle Presentation Boxes',
     description: 'Rigid and folding liquor gift boxes sized to spirit and wine bottles, with fitted inserts and premium print finishes. Wholesale pricing.',
   },
   '/product/tiny-cardboard-boxes/': {
-    title: 'Tiny Cardboard Boxes | Mini Boxes for Samples & Jewellery',
-    description: 'Tiny cardboard boxes under 4 x 4 x 2 inches for samples, jewellery, USB drives and single cosmetics. Custom sizes from 100 units.',
+    title: 'Tiny Cardboard Boxes | Mini Boxes for Samples & Jewelry',
+    description: 'Tiny cardboard boxes under 4 x 4 x 2 inches for samples, jewelry, USB drives and single cosmetics. Custom sizes from 100 units.',
   },
   '/product/cardboard-counter-display-units/': {
     title: 'Counter Display Units | Cardboard CDUs for Retail Tills',
@@ -288,11 +288,11 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/cardboard-rigid-drawer-boxes/': {
     title: 'Rigid Drawer Boxes | Sliding Cardboard Presentation Boxes',
-    description: 'Rigid drawer boxes with a wrapped chipboard frame and a sliding inner tray, for premium retail, jewellery and technology packaging.',
+    description: 'Rigid drawer boxes with a wrapped chipboard frame and a sliding inner tray, for premium retail, jewelry and technology packaging.',
   },
   '/product/cardboard-cosmetic-packaging/': {
     title: 'Cosmetic Packaging Boxes | Custom Printed Cardboard Cartons',
-    description: 'Cardboard cosmetic packaging for serums, creams and colour ranges. Small-format cartons with soft-touch, foil and spot UV finishes.',
+    description: 'Cardboard cosmetic packaging for serums, creams and color ranges. Small-format cartons with soft-touch, foil and spot UV finishes.',
   },
   '/product/cardboard-food-packaging/': {
     title: 'Cardboard Food Packaging | Food-Grade Boxes & Coatings',
