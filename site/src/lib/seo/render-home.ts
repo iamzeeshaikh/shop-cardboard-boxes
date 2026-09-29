@@ -119,9 +119,9 @@ const BUY_ROWS: [string, string, string, string][] = [
 
 function buyingGuideHtml(): string {
   return `<section class="scb-section scb-home-buy">
-      <h2>Cardboard boxes for sale, from $0.20 a box</h2>
+      <h2>Which box to order for the job</h2>
       <p class="scb-lede">Every box is made to order in the size you need. Prices start at $0.20 a box. The minimum order is 100 boxes, and shipping inside the US is free.</p>
-      ${specTable('Which box to order for the job', ['What you need', 'Box to order', 'Board', 'Typical use'], BUY_ROWS.map((row) => row.map(esc)))}
+      ${specTable('Box, board and typical use for each job', ['What you need', 'Box to order', 'Board', 'Typical use'], BUY_ROWS.map((row) => row.map(esc)))}
       <p>Small boxes are what most customers order, because they ship cheaply and sell in large quantities. For heavier loads, <a href="/product/corrugated-cardboard-boxes/">corrugated boxes in double or triple wall</a> carry the weight without a bigger footprint.</p>
     </section>
     <section class="scb-section scb-tinted">
@@ -215,11 +215,11 @@ export function renderHome(): Snapshot {
   const withShelves = start >= 0 && end > start
     ? enhanced.contentHtml.slice(0, start) + shelfHtml() + enhanced.contentHtml.slice(end)
     : enhanced.contentHtml + shelfHtml();
-  // The recovered H1 named no search term. It now says what the page sells, in the
-  // words people search with. The title and meta description are unchanged.
+  // The recovered H1 named no search term. It now says what the page sells, without
+  // repeating a sales phrase (the owner found "for sale" spammy). Title and meta unchanged.
   const html = withShelves.replace(
     '>Strong, Sustainable Cardboard Boxes for Every Need</h1>',
-    '>Cardboard Boxes for Sale, Made to Your Size</h1>',
+    '>Custom Cardboard Boxes, Made to Your Size</h1>',
   );
 
   // The hero image is the largest contentful paint on the homepage.
