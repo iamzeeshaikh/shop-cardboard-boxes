@@ -89,7 +89,7 @@ export const functionality: CategoryContent = {
 
 export const materialStrength: CategoryContent = {
   path: '/product-category/cardboard-boxes-by-material-strength/',
-  title: 'Cardboard Boxes by Strength | Single, Double & Triple Wall',
+  title: 'Strong Cardboard Boxes | Single, Double & Triple Wall',
   description: 'Choose board strength by weight and journey: single wall for light goods, double wall for heavy or stacked loads, triple wall for industrial freight. Wholesale pricing.',
   crumbs: [HOME, SHOP, { name: 'Boxes by material strength', path: '/product-category/cardboard-boxes-by-material-strength/' }],
   intro: `<p class="scb-lede">Board strength is a load question, not a taste question. Pick it from three things: the weight going in the box, how high the boxes will be stacked, and how far they travel.</p>
@@ -164,7 +164,7 @@ export const materialStrength: CategoryContent = {
 
 export const sizeAndShape: CategoryContent = {
   path: '/product-category/cardboard-boxes-by-size-and-shape/',
-  title: 'Cardboard Boxes by Size & Shape | Small to Extra Large',
+  title: 'Shaped Boxes | Cardboard Boxes in Every Size & Shape',
   description: 'Cardboard boxes organized by dimension and geometry — small, medium, large, cube, round, hexagon, rectangle and rigid formats. Custom sizes made to your measurements.',
   crumbs: [HOME, SHOP, { name: 'Boxes by size and shape', path: '/product-category/cardboard-boxes-by-size-and-shape/' }],
   intro: `<p class="scb-lede">Two different questions live in this collection. One is <em>how big</em> — the small-to-extra-large ladder that most shipping decisions run on. The other is <em>what shape</em> — round, hexagonal, cube, pyramid and the rigid formats that exist because a square box would not sell the product.</p>

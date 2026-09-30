@@ -87,7 +87,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Rigid mailers that keep certificates, prints and contracts flat in transit, with corner protection and inserts. Made to your document size from 100 units.',
   },
   '/product/cardboard-poster-shipping-tubes/': {
-    title: 'Cardboard Poster Shipping Tubes | Any Length, Wholesale',
+    title: 'Cardboard Mailing Tubes | Poster Shipping Tubes, Wholesale',
     description: 'Rigid tubes with end caps for posters, prints and drawings. Any length and internal diameter, printed or plain, custom made from 100 units.',
   },
   '/product/cardboard-bulk-shipping-trays/': {
@@ -324,7 +324,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     )],
   },
   '/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/': {
-    title: 'Corrugated Cardboard in Packaging Design | Key Features',
+    title: 'Corrugated Cardboard Properties & Packaging Design',
     description: 'What corrugated board brings to packaging design — strength for its weight, printability, recyclability, and where its limits show in retail applications.',
     extraJsonLd: () => [articleJsonLd(
       '/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/',
@@ -359,5 +359,30 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/cardboard-multi-compartment-boxes/': {
     description: 'Multi-compartment cardboard boxes with interlocking dividers that turn one box into protected cells. Cell sizes cut to your product dimensions.',
+  },
+
+  // ---- 2026-09-30: title only, for pages with impressions but no clicks in 90 days
+  // and an average position beyond 20. Pages already in the top 20 were left alone
+  // so a title change cannot cost them position. Descriptions untouched. ----
+  '/product/cardboard-popcorn-packaging-boxes/': {
+    title: 'Popcorn Boxes | Cardboard Popcorn Packaging, Wholesale',
+  },
+  '/product/cardboard-recycled-kraft-boxes/': {
+    title: 'Recycled Cardboard Boxes | Recycled Kraft Box Board',
+  },
+  '/product/cardboard-chocolate-packaging-boxes/': {
+    title: 'Chocolate Boxes | Cardboard Chocolate Packaging Supplies',
+  },
+  '/product/cardboard-noodle-boxes/': {
+    title: 'Cardboard Noodle Boxes | Takeout Noodle Boxes, All Sizes',
+  },
+  '/product/cardboard-product-packaging/': {
+    title: 'Custom Product Boxes | Printed Cardboard Product Packaging',
+  },
+  '/product/cardboard-pillow-packaging-boxes/': {
+    title: 'Cardboard Pillow Boxes | Pillow Packaging Boxes, Wholesale',
+  },
+  '/product/cardboard-corporate-gift-packaging/': {
+    title: 'Corporate Gift Boxes | Cardboard Corporate Gift Packaging',
   },
 };
