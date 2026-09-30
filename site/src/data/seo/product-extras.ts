@@ -94,6 +94,7 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtra> = {
       { path: '/product/triple-wall-corrugated-cardboard-boxes/', label: 'Triple wall boxes' },
       { path: SHIPPING, label: 'Shipping and mailing boxes' },
       { path: WHOLESALE, label: 'Bulk and wholesale pricing' },
+      { path: '/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/', label: 'Corrugated cardboard properties explained' },
     ],
   },
   '/product/single-cardboard-boxes/': {
@@ -227,6 +228,243 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtra> = {
       { path: '/product/cardboard-juice-bottle-carriers/', label: 'Juice bottle carriers' },
       { path: '/product/cardboard-divider-packaging/', label: 'Divider packaging' },
       { path: '/product/cardboard-partitioned-insert-boxes/', label: 'Partitioned boxes' },
+    ],
+  },
+
+  // ---- 2026-09-30: related products chosen to give pages with no clicks (position
+  // beyond 20) links from the closest products, replacing generic sibling cards. ----
+  '/product/cardboard-drawing-roll-tubes/': {
+    related: [
+      { path: '/product/cardboard-poster-shipping-tubes/', label: 'Cardboard Poster Shipping Tubes' },
+      { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
+      { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },
+      { path: '/product/blank-cardboard-boxes/', label: 'Blank Cardboard Boxes' },
+    ],
+  },
+  '/product/cardboard-document-mailers/': {
+    related: [
+      { path: '/product/cardboard-poster-shipping-tubes/', label: 'Cardboard Poster Shipping Tubes' },
+      { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
+      { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },
+      { path: '/product/blank-cardboard-boxes/', label: 'Blank Cardboard Boxes' },
+    ],
+  },
+  '/product/cardboard-certificate-holders/': {
+    related: [
+      { path: '/product/cardboard-poster-shipping-tubes/', label: 'Cardboard Poster Shipping Tubes' },
+      { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
+      { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },
+      { path: '/product/blank-cardboard-boxes/', label: 'Blank Cardboard Boxes' },
+    ],
+  },
+  '/product/cardboard-photo-frames-packaging/': {
+    related: [
+      { path: '/product/cardboard-poster-shipping-tubes/', label: 'Cardboard Poster Shipping Tubes' },
+      { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
+      { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },
+      { path: '/product/blank-cardboard-boxes/', label: 'Blank Cardboard Boxes' },
+    ],
+  },
+  '/product/cardboard-snack-boxes/': {
+    related: [
+      { path: '/product/cardboard-popcorn-packaging-boxes/', label: 'Cardboard Popcorn Packaging Boxes' },
+      { path: '/product/cardboard-food-packaging/', label: 'Cardboard Food Packaging' },
+      { path: '/product/cardboard-sandwich-boxes/', label: 'Cardboard Sandwich Boxes' },
+      { path: '/product/cardboard-burger-boxes/', label: 'Cardboard Burger Boxes' },
+    ],
+  },
+  '/product/cardboard-candy-favor-boxes/': {
+    related: [
+      { path: '/product/cardboard-popcorn-packaging-boxes/', label: 'Cardboard Popcorn Packaging Boxes' },
+      { path: '/product/cardboard-chocolate-packaging-boxes/', label: 'Cardboard Chocolate Packaging Boxes' },
+      { path: '/product/cardboard-food-packaging/', label: 'Cardboard Food Packaging' },
+      { path: '/product/cardboard-sandwich-boxes/', label: 'Cardboard Sandwich Boxes' },
+    ],
+  },
+  '/product/cardboard-event-favor-boxes/': {
+    related: [
+      { path: '/product/cardboard-popcorn-packaging-boxes/', label: 'Cardboard Popcorn Packaging Boxes' },
+      { path: '/product/cardboard-gift-boxes/', label: 'Cardboard Gift Boxes' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+    ],
+  },
+  '/product/cardboard-eco-friendly-compostable-boxes/': {
+    related: [
+      { path: '/product/cardboard-recycled-kraft-boxes/', label: 'Cardboard Recycled Kraft Boxes' },
+      { path: '/product/single-cardboard-boxes/', label: 'Single Cardboard Boxes' },
+      { path: '/product/corrugated-cardboard-boxes/', label: 'Corrugated Cardboard Boxes' },
+      { path: '/product/double-wall-cardboard-boxes/', label: 'Double Wall Cardboard Boxes' },
+    ],
+  },
+  '/product/brown-cardboard-boxes/': {
+    related: [
+      { path: '/product/cardboard-recycled-kraft-boxes/', label: 'Cardboard Recycled Kraft Boxes' },
+      { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
+      { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },
+      { path: '/product/blank-cardboard-boxes/', label: 'Blank Cardboard Boxes' },
+    ],
+  },
+  '/product/cardboard-minimalist-packaging-boxes/': {
+    related: [
+      { path: '/product/cardboard-recycled-kraft-boxes/', label: 'Cardboard Recycled Kraft Boxes' },
+      { path: '/product/single-cardboard-boxes/', label: 'Single Cardboard Boxes' },
+      { path: '/product/corrugated-cardboard-boxes/', label: 'Corrugated Cardboard Boxes' },
+      { path: '/product/double-wall-cardboard-boxes/', label: 'Double Wall Cardboard Boxes' },
+    ],
+  },
+  '/product/cardboard-cookie-packaging-boxes/': {
+    related: [
+      { path: '/product/cardboard-chocolate-packaging-boxes/', label: 'Cardboard Chocolate Packaging Boxes' },
+      { path: '/product/cardboard-food-packaging/', label: 'Cardboard Food Packaging' },
+      { path: '/product/cardboard-sandwich-boxes/', label: 'Cardboard Sandwich Boxes' },
+      { path: '/product/cardboard-snack-boxes/', label: 'Cardboard Snack Boxes' },
+    ],
+  },
+  '/product/cardboard-macaron-boxes/': {
+    related: [
+      { path: '/product/cardboard-chocolate-packaging-boxes/', label: 'Cardboard Chocolate Packaging Boxes' },
+      { path: '/product/cardboard-food-packaging/', label: 'Cardboard Food Packaging' },
+      { path: '/product/cardboard-sandwich-boxes/', label: 'Cardboard Sandwich Boxes' },
+      { path: '/product/cardboard-snack-boxes/', label: 'Cardboard Snack Boxes' },
+    ],
+  },
+  '/product/cardboard-heart-shaped-boxes/': {
+    related: [
+      { path: '/product/cardboard-chocolate-packaging-boxes/', label: 'Cardboard Chocolate Packaging Boxes' },
+      { path: '/product/cardboard-gift-boxes/', label: 'Cardboard Gift Boxes' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+    ],
+  },
+  '/product/cardboard-takeout-box/': {
+    related: [
+      { path: '/product/cardboard-noodle-boxes/', label: 'Cardboard Noodle Boxes' },
+      { path: '/product/cardboard-food-packaging/', label: 'Cardboard Food Packaging' },
+      { path: '/product/cardboard-sandwich-boxes/', label: 'Cardboard Sandwich Boxes' },
+      { path: '/product/cardboard-snack-boxes/', label: 'Cardboard Snack Boxes' },
+    ],
+  },
+  '/product/cardboard-sushi-boxes/': {
+    related: [
+      { path: '/product/cardboard-noodle-boxes/', label: 'Cardboard Noodle Boxes' },
+      { path: '/product/cardboard-food-packaging/', label: 'Cardboard Food Packaging' },
+      { path: '/product/cardboard-sandwich-boxes/', label: 'Cardboard Sandwich Boxes' },
+      { path: '/product/cardboard-snack-boxes/', label: 'Cardboard Snack Boxes' },
+    ],
+  },
+  '/product/cardboard-burger-boxes/': {
+    related: [
+      { path: '/product/cardboard-noodle-boxes/', label: 'Cardboard Noodle Boxes' },
+      { path: '/product/cardboard-food-packaging/', label: 'Cardboard Food Packaging' },
+      { path: '/product/cardboard-sandwich-boxes/', label: 'Cardboard Sandwich Boxes' },
+      { path: '/product/cardboard-snack-boxes/', label: 'Cardboard Snack Boxes' },
+    ],
+  },
+  '/product/lunch-cardboard-boxes/': {
+    related: [
+      { path: '/product/cardboard-noodle-boxes/', label: 'Cardboard Noodle Boxes' },
+      { path: '/product/cardboard-food-packaging/', label: 'Cardboard Food Packaging' },
+      { path: '/product/cardboard-sandwich-boxes/', label: 'Cardboard Sandwich Boxes' },
+      { path: '/product/cardboard-snack-boxes/', label: 'Cardboard Snack Boxes' },
+    ],
+  },
+  '/product/branded-cardboard-boxes/': {
+    related: [
+      { path: '/product/cardboard-product-packaging/', label: 'Cardboard Product Packaging' },
+      { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
+      { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },
+      { path: '/product/blank-cardboard-boxes/', label: 'Blank Cardboard Boxes' },
+    ],
+  },
+  '/product/custom-cardboard-boxes-with-logo/': {
+    related: [
+      { path: '/product/cardboard-product-packaging/', label: 'Cardboard Product Packaging' },
+      { path: '/product/large-cardboard-boxes/', label: 'Large Cardboard Boxes' },
+      { path: '/product/medium-cardboard-boxes/', label: 'Medium Cardboard Boxes' },
+      { path: '/product/small-cardboard-boxes/', label: 'Small Cardboard Boxes' },
+    ],
+  },
+  '/product/cardboard-brand-story-packaging-boxes/': {
+    related: [
+      { path: '/product/cardboard-product-packaging/', label: 'Cardboard Product Packaging' },
+      { path: '/product/cardboard-gift-boxes/', label: 'Cardboard Gift Boxes' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+    ],
+  },
+  '/product/cardboard-soap-packaging/': {
+    related: [
+      { path: '/product/cardboard-pillow-packaging-boxes/', label: 'Cardboard Pillow Packaging Boxes' },
+      { path: '/product/cardboard-storage-boxes/', label: 'Cardboard Storage Boxes' },
+      { path: '/product/cardboard-shoe-boxes/', label: 'Cardboard Shoe Boxes' },
+      { path: '/product/cardboard-boxes-with-lid/', label: 'Cardboard Boxes With Lid' },
+    ],
+  },
+  '/product/cardboard-keychain-boxes/': {
+    related: [
+      { path: '/product/cardboard-pillow-packaging-boxes/', label: 'Cardboard Pillow Packaging Boxes' },
+      { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
+      { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },
+      { path: '/product/blank-cardboard-boxes/', label: 'Blank Cardboard Boxes' },
+    ],
+  },
+  '/product/cardboard-gift-card-holder-boxes/': {
+    related: [
+      { path: '/product/cardboard-pillow-packaging-boxes/', label: 'Cardboard Pillow Packaging Boxes' },
+      { path: '/product/cardboard-gift-boxes/', label: 'Cardboard Gift Boxes' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+    ],
+  },
+  '/product/cardboard-ribbon-closure-boxes/': {
+    related: [
+      { path: '/product/cardboard-pillow-packaging-boxes/', label: 'Cardboard Pillow Packaging Boxes' },
+      { path: '/product/cardboard-gift-boxes/', label: 'Cardboard Gift Boxes' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+    ],
+  },
+  '/product/cardboard-welcome-kit-boxes/': {
+    related: [
+      { path: '/product/cardboard-corporate-gift-packaging/', label: 'Cardboard Corporate Gift Packaging' },
+      { path: '/product/cardboard-gift-boxes/', label: 'Cardboard Gift Boxes' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+    ],
+  },
+  '/product/cardboard-luxury-magnet-boxes/': {
+    related: [
+      { path: '/product/cardboard-corporate-gift-packaging/', label: 'Cardboard Corporate Gift Packaging' },
+      { path: '/product/cardboard-gift-boxes/', label: 'Cardboard Gift Boxes' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+    ],
+  },
+  '/product/cardboard-pr-kit-boxes/': {
+    related: [
+      { path: '/product/cardboard-corporate-gift-packaging/', label: 'Cardboard Corporate Gift Packaging' },
+      { path: '/product/cardboard-gift-boxes/', label: 'Cardboard Gift Boxes' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+    ],
+  },
+  '/product/cardboard-gift-boxes/': {
+    related: [
+      { path: '/product/cardboard-corporate-gift-packaging/', label: 'Cardboard Corporate Gift Packaging' },
+      { path: '/product/cardboard-cosmetic-packaging/', label: 'Cardboard Cosmetic Packaging' },
+      { path: '/product/cardboard-soap-boxes/', label: 'Cardboard Soap Boxes' },
+      { path: '/product/fancy-cardboard-boxes/', label: 'Fancy Cardboard Boxes' },
+    ],
+  },
+  '/product/double-wall-cardboard-boxes/': {
+    related: [
+      { path: '/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/', label: 'Corrugated cardboard properties explained' },
+    ],
+  },
+  '/product/triple-wall-corrugated-cardboard-boxes/': {
+    related: [
+      { path: '/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/', label: 'Corrugated cardboard properties explained' },
     ],
   },
 };

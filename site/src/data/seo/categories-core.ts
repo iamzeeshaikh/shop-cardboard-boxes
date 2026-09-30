@@ -125,6 +125,16 @@ export const materialStrength: CategoryContent = {
   <div class="scb-callout"><p><strong>A common mistake:</strong> upgrading the board when the real problem is the fit. A product rattling inside an oversized box fails in transit regardless of wall count. Fixing the internal dimensions or adding a <a href="/product/cardboard-partitioned-insert-boxes/">partitioned insert</a> is usually cheaper than a board upgrade.</p></div>
 </section>
 
+<section class="scb-section scb-tinted">
+  <h2>Which is the strongest cardboard?</h2>
+  <p>Triple wall corrugated is the strongest cardboard we make. Three fluted layers give it 90+ ECT, enough for loads of 65 to 300 lb. Strength steps down from there:</p>
+  <ul>
+    <li><strong>Triple wall:</strong> 90+ ECT, for machinery, industrial parts and pallet boxes.</li>
+    <li><strong>Double wall:</strong> 48 ECT, for stacked storage and heavier parcels.</li>
+    <li><strong>Single wall:</strong> 32–40 ECT, for everyday ecommerce and retail boxes.</li>
+  </ul>
+  <p>The strongest board is not always the right one. Extra walls add weight and cost, so choose the lightest grade that carries your load safely. <a href="/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/">Our article on corrugated cardboard properties</a> explains what makes each grade strong.</p>
+</section>
 <section class="scb-section">
   <h2>Beyond strength — the specialist boards in this collection</h2>
   <p>Not everything here is chosen for load. Several grades in this collection exist for temperature, chemical resistance or recycled content.</p>

@@ -149,6 +149,7 @@ ${specTable('Print process by quantity', ['Quantity', 'Usually cheapest', 'Why']
     { path: '/product/branded-cardboard-boxes/', label: 'Branded cardboard boxes' },
     { path: '/product/blank-cardboard-boxes/', label: 'Blank unprinted boxes' },
     { path: '/design-your-box/', label: 'Design your box' },
+    { path: '/product/cardboard-product-packaging/', label: 'Printed product packaging' },
   ],
   next: [
     { path: '/resources/cardboard-packaging-materials/', label: 'Board materials compared' },

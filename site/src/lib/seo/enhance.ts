@@ -6,6 +6,8 @@ import { META_OVERRIDES } from '../../data/seo/meta-overrides';
 import { PRODUCT_EXTRAS, RESOURCE_LINKS_BY_CATEGORY } from '../../data/seo/product-extras';
 import { PAGE_INTROS } from '../../data/seo/page-intros';
 import { PAGE_FAQS } from '../../data/seo/page-faqs';
+import { PAGE_APPENDS } from '../../data/seo/page-appends';
+import { PRODUCT_SECTIONS } from '../../data/seo/product-search-sections';
 import { LOCATIONS } from '../../data/seo/locations';
 import { usSpellingHtml, usSpellingText } from './us-spelling';
 import { extractProductFaqs } from './extract';
@@ -216,7 +218,10 @@ function enhanceProduct(snapshot: Snapshot): Snapshot {
       depth += match[1] ? -1 : 1;
       if (depth === 0) { closeAt = html.indexOf('>', match.index) + 1; break; }
     }
-    if (closeAt > 0) html = html.slice(0, closeAt) + cfgBlock + html.slice(closeAt);
+    // A section in the words people search with, where the recovered copy never uses them.
+    const extra = PRODUCT_SECTIONS[snapshot.path];
+    const searchSection = extra ? `<section class="scb-section scb-product-extra"><h2>${esc(extra.h2)}</h2>${extra.html}</section>` : '';
+    if (closeAt > 0) html = html.slice(0, closeAt) + searchSection + cfgBlock + html.slice(closeAt);
   }
 
   const locationLinks = (locationsByProduct.get(snapshot.path) ?? []).slice(0, 6);
@@ -274,10 +279,15 @@ function enhanceGeneric(snapshot: Snapshot): Snapshot {
   // A visible FAQ section and its FAQPage schema, built from the same list so the two
   // cannot disagree.
   const pageFaqs = PAGE_FAQS[snapshot.path];
-  if (pageFaqs) {
-    html += `<div class="scb-append">${faqHtml(pageFaqs.faqs, pageFaqs.heading)}</div>`;
-    jsonLd.push(faqJsonLd(pageFaqs.faqs, snapshot.path));
+  const extraHtml = `${PAGE_APPENDS[snapshot.path] ?? ''}${pageFaqs ? faqHtml(pageFaqs.faqs, pageFaqs.heading) : ''}`;
+  if (extraHtml) {
+    // On a blog post, keep the additions inside the article, ahead of the post
+    // navigation, related posts and comment form. Other pages take them at the end.
+    const block = `<div class="scb-append">${extraHtml}</div>`;
+    const articleEnd = html.indexOf('</article><!-- #post-## -->');
+    html = articleEnd >= 0 ? html.slice(0, articleEnd) + block + html.slice(articleEnd) : html + block;
   }
+  if (pageFaqs) jsonLd.push(faqJsonLd(pageFaqs.faqs, snapshot.path));
 
   return {
     ...snapshot,

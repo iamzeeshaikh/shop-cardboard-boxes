@@ -282,6 +282,7 @@ ${specTable('Coatings and finishes against paper recycling', ['Finish', 'Effect 
     { path: '/product/cardboard-recycled-kraft-boxes/', label: 'Recycled kraft boxes' },
     { path: '/product/cardboard-eco-friendly-compostable-boxes/', label: 'Compostable boxes' },
     { path: '/product/brown-cardboard-boxes/', label: 'Brown kraft boxes' },
+    { path: '/product/cardboard-recycled-kraft-boxes/', label: 'Recycled kraft boxes' },
   ],
   next: [
     { path: '/resources/cardboard-packaging-materials/', label: 'Board materials compared' },

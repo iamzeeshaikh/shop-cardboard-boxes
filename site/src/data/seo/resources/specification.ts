@@ -195,6 +195,7 @@ ${specTable('Flute profiles at a glance', ['Flute', 'Height', 'Cushioning', 'Pri
     { path: '/resources/corrugated-box-strength-guide/', label: 'ECT and Mullen explained' },
     { path: '/resources/single-wall-vs-double-wall/', label: 'Single, double and triple wall' },
     { path: '/resources/cardboard-packaging-materials/', label: 'Board and material types' },
+    { path: '/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/', label: 'Corrugated cardboard properties' },
   ],
 };
 
@@ -269,6 +270,7 @@ ${specTable('Board grade by gross weight', ['Gross weight', 'Board', 'ECT', 'Not
     { path: '/resources/single-wall-vs-double-wall/', label: 'Single vs double vs triple wall' },
     { path: '/resources/cardboard-flute-types/', label: 'Flute types explained' },
     { path: '/resources/boxes-for-heavy-products/', label: 'Boxes for heavy products' },
+    { path: '/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/', label: 'Corrugated cardboard properties' },
   ],
 };
 
