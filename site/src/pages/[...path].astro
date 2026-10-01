@@ -7,12 +7,16 @@ import { enhance } from '../lib/seo/enhance';
 import { newCategoryByPath } from '../data/seo/categories';
 import { renderNewCategory } from '../lib/seo/render-category';
 import { toSnapshot } from '../lib/seo/chrome';
+import { newProductByPath } from '../data/seo/new-products';
+import { renderNewProduct } from '../lib/seo/render-new-product';
 
 const pathname = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 
 // Categories authored in this pass are not in the WordPress route index.
 const authoredCategory = newCategoryByPath.get(pathname);
-const found = authoredCategory ? renderNewCategory(authoredCategory) : getSnapshot(pathname);
+// Products added after the recovery are rendered from a recovered product template.
+const newProduct = newProductByPath.get(pathname);
+const found = authoredCategory ? renderNewCategory(authoredCategory) : newProduct ? renderNewProduct(newProduct) : getSnapshot(pathname);
 
 const snapshot: Snapshot = found ? enhance(found) : toSnapshot({
   path: pathname,

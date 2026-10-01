@@ -5,6 +5,7 @@ import routeIndex from '../data/route-index.json';
 import { NEW_CATEGORIES } from '../data/seo/categories';
 import { RESOURCES } from '../data/seo/resources';
 import { LOCATIONS } from '../data/seo/locations';
+import { NEW_PRODUCTS } from '../data/seo/new-products';
 import { SEO_REDIRECTS } from '../data/seo/redirects';
 import lastmod from '../data/lastmod.json';
 
@@ -61,6 +62,7 @@ export const GET: APIRoute = () => {
     ...RESOURCES.map((resource) => `/resources/${resource.slug}/`),
     '/locations/',
     ...LOCATIONS.map((location) => `/locations/${location.slug}/`),
+    ...NEW_PRODUCTS.map((product) => product.path),
     '/design-your-box/',
     '/shipping-policy/',
   ].map((path) => `https://shopcardboardboxes.com${path}`);

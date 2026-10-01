@@ -14,6 +14,7 @@ import { extractProductFaqs } from './extract';
 import { upgradeImages, webpFor } from './images';
 import { repairContent, rewordText } from './repairs';
 import { RETIRED_PRODUCTS } from './retired';
+import { NEW_PRODUCTS, newProductByPath } from '../../data/seo/new-products';
 import { quoteForm, cta, linkRow, productCards } from './blocks';
 import { configurator } from './configurator';
 import searchIndex from '../../../public/product-search.json';
@@ -114,6 +115,10 @@ function enhanceCategory(snapshot: Snapshot): Snapshot {
     html = containerStart >= 0
       ? html.slice(0, containerStart) + introBlock + html.slice(containerStart)
       : introBlock + html;
+    const additions = NEW_PRODUCTS.filter((product) => content.path === '/products/' || `/product-category/${product.category.slug}/` === content.path);
+    if (additions.length) {
+      html += `<div class="scb-append"><section class="scb-section"><h2>${content.path === '/products/' ? 'Newly added box styles' : 'New in this collection'}</h2><p class="scb-lede">Recently added styles, each made to order in your size from $0.20 a box with a 100-box minimum.</p>${productCards(cardsFor(additions.map((product) => product.path)), 4)}</section></div>`;
+    }
     html += `<div class="scb-append">${content.sections}${faqHtml(content.faqs, content.faqHeading, content.faqIntro)}${cta(
       content.ctaHeading,
       esc(content.ctaBody),
@@ -169,7 +174,10 @@ function enhanceProduct(snapshot: Snapshot): Snapshot {
 
   // FAQ schema must say what the visible FAQ says, so it gets the same rewording.
   const faqs = extractProductFaqs(snapshot.contentHtml).map((faq) => ({ ...faq, q: rewordText(snapshot.path, faq.q), a: rewordText(snapshot.path, faq.a) }));
-  const extras = PRODUCT_EXTRAS[snapshot.path];
+  const newProduct = newProductByPath.get(snapshot.path);
+  const extras = PRODUCT_EXTRAS[snapshot.path] ?? (newProduct
+    ? { related: newProduct.related.map((path) => ({ path, label: searchByPath.get(path)?.title ?? path })) }
+    : undefined);
   const resourceLinks = extras?.resources ?? RESOURCE_LINKS_BY_CATEGORY[category?.slug ?? ''] ?? [];
 
   let html = repairContent(snapshot.path, snapshot.contentHtml);
