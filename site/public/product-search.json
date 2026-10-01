@@ -2256,6 +2256,18 @@
     ]
   },
   {
+    "id": 4004,
+    "merchantId": "gla_4004",
+    "title": "Cardboard Press-On Nail Boxes",
+    "path": "/product/cardboard-press-on-nail-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/10/press-on-nail-boxes-1.jpg",
+    "imageAlt": "Cardboard Press-On Nail Boxes",
+    "categories": [
+      "Cosmetic and Gift Cardboard Boxes"
+    ]
+  },
+  {
     "id": 4005,
     "merchantId": "gla_4005",
     "title": "Cardboard Cowboy Hat Boxes",
@@ -2325,6 +2337,18 @@
     "imageAlt": "Cardboard Match Boxes",
     "categories": [
       "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4011,
+    "merchantId": "gla_4011",
+    "title": "Cardboard Tissue Boxes",
+    "path": "/product/cardboard-tissue-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/10/tissue-boxes-1.jpg",
+    "imageAlt": "Cardboard Tissue Boxes",
+    "categories": [
+      "Cardboard Boxes For Specific Uses"
     ]
   },
   {
