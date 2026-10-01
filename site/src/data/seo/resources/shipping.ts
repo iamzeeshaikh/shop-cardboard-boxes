@@ -17,32 +17,66 @@ export const wallComparison: Resource = {
 <p class="scb-lede">The default assumption is that more layers is safer. It usually is, and it is also heavier, bulkier and more expensive to ship — so the honest question is not which is strongest but which is enough.</p>
 
 <h2>Single wall</h2>
-<p><strong>What it is:</strong> one fluted layer between two liners. Typically 32 ECT.</p>
-<p><strong>Where it wins:</strong> anything under about 20 lb traveling on a parcel network. It is light, it folds cleanly, it costs the least per unit and it costs the least to ship inbound. Nearly everything you receive as an online shopper is single wall, and that is the correct decision rather than a cost-cutting one.</p>
+<p><strong>What it is:</strong> one fluted layer between two liners, graded at 32–40 ECT.</p>
+<p><strong>Where it wins:</strong> packed weights up to about 30 lb traveling on a parcel network. It is light, it folds cleanly, it costs the least per unit and it costs the least to ship inbound. Nearly everything you receive as an online shopper is single wall, and that is the correct decision rather than a cost-cutting one.</p>
 <p><strong>Where it fails:</strong> stacked storage, palletized freight, and dense products with hard corners that punch through a single liner.</p>
 <p>See <a href="/product/single-wall-cardboard-boxes/">single wall cardboard boxes</a>.</p>
 
 <h2>Double wall</h2>
 <p><strong>What it is:</strong> two fluted layers and three liners, usually BC flute at 48 ECT.</p>
-<p><strong>Where it wins:</strong> 30–65 lb, and anything that goes on a pallet regardless of weight. Roughly double the stacking strength of single wall for around 40% more board cost, which is the best value step on this list. It is also the right answer for hard-cornered products.</p>
+<p><strong>Where it wins:</strong> roughly 30–65 lb, and anything that goes on a pallet regardless of weight. Roughly double the stacking strength of single wall for around 40% more board cost, which is the best value step on this list. It is also the right answer for hard-cornered products.</p>
 <p><strong>Where it fails:</strong> as an ecommerce default. Sending a 2 lb product in double wall adds inbound freight weight and box cost for protection nothing needs.</p>
 <p>See <a href="/product/double-wall-cardboard-boxes/">double wall cardboard boxes</a>.</p>
 
 <h2>Triple wall</h2>
 <p><strong>What it is:</strong> three fluted layers and four liners, 90+ ECT.</p>
-<p><strong>Where it wins:</strong> above 65 lb, and anywhere the alternative is a timber crate. Machinery, engine parts, industrial components, export freight. It is lighter than timber, cheaper to dispose of, and does not need heat treatment for international shipping.</p>
+<p><strong>Where it wins:</strong> roughly 65–300 lb, and anywhere the alternative is a timber crate. Machinery, engine parts, industrial components, export freight. It is lighter than timber, cheaper to dispose of, and does not need heat treatment for international shipping.</p>
 <p><strong>Where it fails:</strong> anything that has to fold neatly or print well. Triple wall is a structural material, not a presentation one.</p>
 <p>See <a href="/product/triple-wall-corrugated-cardboard-boxes/">triple wall corrugated boxes</a>.</p>
 
 <h2>Side by side</h2>
 ${specTable('The three constructions compared', ['', 'Single wall', 'Double wall', 'Triple wall'], [
-  ['<strong>Typical ECT</strong>', '32', '48', '90+'],
-  ['<strong>Gross weight</strong>', 'Up to 20 lb', '30–65 lb', '65–300 lb'],
+  ['<strong>Typical ECT</strong>', '32–40', '48', '90+'],
+  ['<strong>Gross weight</strong>', 'Up to ~30 lb', '~30–65 lb', '~65–300 lb'],
   ['<strong>Relative board cost</strong>', '1.0×', '≈1.4×', '≈2.3×'],
   ['<strong>Stacking</strong>', 'Low', 'Good', 'Very high'],
   ['<strong>Print quality</strong>', 'Good', 'Acceptable', 'Poor'],
   ['<strong>Folds small boxes</strong>', 'Yes', 'Marginal', 'No'],
 ])}
+
+<h2>Reading the ECT figure on a quote</h2>
+<p>ECT stands for edge crush test. A strip of board is stood on its edge and pressed until it buckles. The result is given in pounds per inch of edge.</p>
+<p>That number predicts stacking. A box stands on its four vertical edges, so edge strength is what holds a column of cartons up.</p>
+<p>It does not predict puncture. A forklift tine or a hard product corner fails a box in a different way, and a high ECT does little about it.</p>
+<p>Ask for the ECT on every quote. A quote that names "double wall" without a grade leaves the most important number undefined. The grade is also printed on the box maker's certificate, usually on a bottom flap, so you can check the delivery against the order.</p>
+
+<h2>Decide in four steps</h2>
+<ol>
+  <li><strong>Weigh the packed box.</strong> Product, insert, fill and paperwork together. The product alone understates the load.</li>
+  <li><strong>Place it in a weight band.</strong> Up to about 30 lb points to single wall. About 30–65 lb points to double wall. Above about 65 lb points to triple wall.</li>
+  <li><strong>Adjust for the journey.</strong> If the box will sit on a pallet or in a tall warehouse stack, move up one grade even when the weight says otherwise. If it only rides a parcel van, stay in the band.</li>
+  <li><strong>Check the corners of the product.</strong> Dense items with hard edges need either double wall or an insert that keeps them off the walls. Price both and take the cheaper.</li>
+</ol>
+
+<h2>Four worked examples</h2>
+<ul>
+  <li><strong>A 4 lb candle set by parcel.</strong> Single wall, 32 ECT, sized tight to the set. Nothing about the journey argues for more board.</li>
+  <li><strong>A 22 lb kit of hand tools.</strong> The weight says single wall. But the tools have hard edges, and the cartons sit on pallets at a fulfillment warehouse. Double wall.</li>
+  <li><strong>A 40 lb carton of ceramic tiles.</strong> Double wall, taped in an H-pattern, with corner protection. Tiles are dense, and the load sits low and concentrated.</li>
+  <li><strong>An 85 lb electric motor for export.</strong> Triple wall, strapped to a pallet base. It replaces a timber crate and skips the heat-treatment paperwork.</li>
+</ul>
+
+<h2>Costs that sit outside the box price</h2>
+<p>Board cost is only one line. Thicker board also changes three other numbers.</p>
+<p><strong>Inbound freight and storage.</strong> Flat double wall boxes take up more room on a pallet than flat single wall boxes. You pay for that on the truck and on the warehouse shelf.</p>
+<p><strong>External size.</strong> The same internal size gives a larger outside size in thicker board. That can push a parcel into the next carrier rate band. Re-check the outside dimensions whenever you change grade.</p>
+<p><strong>Packing time.</strong> Double wall folds harder. Small boxes in heavy board resist closing, which slows the packing bench and can leave flaps that spring open.</p>
+<p><strong>Print.</strong> The thicker the board, the more the fluting shows through solid color. A logo in one color prints well on any grade. A full-color photographic panel on double wall usually needs a printed sheet laminated to the face, which adds a step and a cost. If the box must look good and carry weight, decide which job matters more before choosing the grade.</p>
+
+<h2>Running two grades side by side</h2>
+<p>Many shippers do not choose one grade. They run single wall for parcel orders and double wall for wholesale cartons that travel on pallets.</p>
+<p>The trick is to keep the internal sizes identical. The same inserts, the same packing instructions and the same product fit then work in both. Only the outer grade changes with the channel.</p>
+<p>Both grades can be ordered as <a href="/product/custom-size-cardboard-boxes/">custom size cardboard boxes</a> from a 100-box minimum, and pricing starts from $0.20 a box. Production runs 7–10 business days after approval, with free shipping inside the US.</p>
 
 <h2>The upgrade that usually is not the answer</h2>
 <p>When boxes arrive damaged, the instinct is to move up a wall count. Before doing that, check three things, because each of them is cheaper to fix:</p>
@@ -80,26 +114,28 @@ export const chooseShippingBox: Resource = {
   summary: 'Five questions, in the order that saves the most money, that settle almost every shipping box specification.',
   topic: 'Shipping',
   updated: '2026-08-27',
-  readingMinutes: 7,
+  readingMinutes: 5,
   body: `
 <p class="scb-lede">Specifying a shipping box is a sequence, and the order matters. Get the fit right first and several of the later decisions answer themselves.</p>
 
 <h2>1. What are the packed dimensions?</h2>
 <p>Not the product — the product plus tissue, plus a label, plus an insert, plus whatever else goes in the box. Measure the packed bundle at its widest points.</p>
 <p>This comes first because box size drives the carrier bill more than anything else on this list. Carriers charge on dimensional weight, so an inch of unnecessary space on each axis can be worth more per year than the entire board cost.</p>
+<p>If the product has to be held in place rather than surrounded by fill, size the insert before the box. Our guide on <a href="/resources/cardboard-box-inserts-guide/">how to size a fitted insert</a> walks through that arithmetic.</p>
 ${fitComparison()}
 
 <h2>2. What does it weigh, packed?</h2>
 <p>Gross weight sets the board grade:</p>
 <ul>
-  <li>Under 20 lb → 32 ECT single wall</li>
-  <li>20–65 lb → 48 ECT double wall</li>
-  <li>Above 65 lb → triple wall or a <a href="/product/cardboard-heavy-duty-shipping-crates/">heavy-duty crate</a></li>
+  <li>Up to about 30 lb → single wall, 32–40 ECT</li>
+  <li>About 30–65 lb → double wall, 48 ECT</li>
+  <li>About 65–300 lb → triple wall, 90+ ECT, or a <a href="/product/cardboard-heavy-duty-shipping-crates/">heavy-duty corrugated shipping crate</a></li>
 </ul>
 <p>If the product is dense and small, move up a grade even inside those bands — concentrated load punctures more readily than it crushes.</p>
 
 <h2>3. What is the journey?</h2>
 <p>A parcel network means individual handling: drops, corner impacts, conveyor sorting. Puncture resistance matters, and so does a closure that will not spring open. A pallet means stacking: ECT matters, and puncture much less. Sea freight means humidity, which quietly removes stacking strength over weeks.</p>
+<p>Many products travel both ways. They go to a warehouse on a pallet, then out to customers by parcel. Specify for the harder leg, which is usually the pallet.</p>
 
 <h2>4. Will boxes be stacked, and how high?</h2>
 <p>Stacking is where most damage originates, and it is the thing people forget to mention. Six boxes high in a warehouse rack for three weeks is a much harder test than a single box on a van, even at the same weight — board creeps under sustained load.</p>
@@ -116,7 +152,34 @@ ${specTable('Where the money actually goes on a typical parcel', ['Cost element'
 ])}
 
 <h2>Then choose the structure</h2>
-<p>With size, board and journey settled, the structure is usually obvious. A taped <a href="/product/custom-cardboard-shipping-boxes/">regular slotted carton</a> is cheapest per unit and strongest for weight. A <a href="/product/cardboard-mailing-boxes/">self-seal mailer</a> costs a little more and saves seconds per parcel plus the tape. A <a href="/product/cardboard-postal-boxes/">postal box</a> is worth it when a postal service rate band is the target. <a href="/resources/box-styles-explained/">The box styles guide</a> covers the trade-offs in full.</p>`,
+<p>With size, board and journey settled, the structure is usually obvious.</p>
+<p>A taped regular slotted carton is the cheapest per unit and the strongest for weight. A self-seal mailer costs a little more, but it saves the tape and several seconds at the bench. A postal box earns its place when a postal service rate band is the target.</p>
+<p>You can <a href="/resources/box-styles-explained/">compare box styles in more detail</a> before you commit.</p>
+
+<h2>A checklist to finish before ordering</h2>
+<ol>
+  <li>Measure the packed bundle on all three axes. Write it as length × width × height, longest side first.</li>
+  <li>Weigh a fully packed sample on a shipping scale.</li>
+  <li>Write down every leg of the journey: parcel, pallet, or both.</li>
+  <li>Ask the warehouse how high cartons are stacked and for how long.</li>
+  <li>Get the carrier's band table and mark where your sizes fall.</li>
+  <li>Order a small run, pack ten real orders, and note anything that slows the bench.</li>
+</ol>
+
+<h2>Mistakes that cost the most</h2>
+<ul>
+  <li><strong>Giving product dimensions as box dimensions.</strong> The box then fits the product and nothing else.</li>
+  <li><strong>Mixing internal and external sizes.</strong> Box makers quote internal dimensions. Carriers bill on external ones. Keep both written down.</li>
+  <li><strong>One size for every order.</strong> It suits the largest product and overcharges freight on everything else.</li>
+  <li><strong>Forgetting the label.</strong> The shipping label and any document pouch need a flat panel big enough to sit on.</li>
+  <li><strong>Printing a box nobody sees.</strong> A transit carton that goes straight to recycling rarely repays full-color print.</li>
+</ul>
+
+<h2>From specification to delivered boxes</h2>
+<p>Once the five answers are written down, the order is quick. Send the internal size, the board grade and the quantity. A quote usually comes back within one business day.</p>
+<p>The minimum run is 100 boxes, and pricing starts from $0.20 a box. Design support is free if you want a printed panel or a logo. Production takes 7–10 business days after approval, and shipping inside the US is free.</p>
+<p>Keep the written answers with the order. When you reorder or add a new product, they let you check a new size against the old ones in minutes.</p>
+<p>To set the size and see a preview, <a href="/design-your-box/">design your box online</a>.</p>`,
   faqs: [
     { q: 'What is dimensional weight?', a: 'A billing method where the carrier calculates length × width × height divided by a fixed divisor and charges whichever is greater — that figure or the actual weight. It is why an oversized box costs more even when it is light.' },
     { q: 'How much space should I leave for void fill?', a: 'One to two inches per side if you are relying on loose fill. If you use a fitted insert instead, keep the box tight — the insert does the protecting and you stop paying freight on empty volume.' },
@@ -161,6 +224,14 @@ export const heavyProducts: Resource = {
 <h3>Handle tear-out</h3>
 <p>The die-cut handle rips. The board around a handle carries the whole load through two small apertures. It needs reinforcement, and the handle needs positioning so the box hangs level — an off-center handle tears at a fraction of the rated load.</p>
 
+<h2>Where "heavy" starts</h2>
+<p>Below about 30 lb, a single wall box at 32–40 ECT handles most parcel shipments. This guide starts where that stops.</p>
+<ul>
+  <li><strong>About 30–65 lb:</strong> double wall, 48 ECT. The weight is still hand-liftable, so the box gets dropped and thrown.</li>
+  <li><strong>About 65–300 lb:</strong> triple wall, 90+ ECT. The load should move on a pallet or a hand truck, not in someone's arms.</li>
+  <li><strong>Dense items in any band:</strong> treat them as the next band up. A small, heavy part stresses a box more than a bulky one of the same weight.</li>
+</ul>
+
 <h2>What to specify by weight</h2>
 ${specTable('Heavy load specification', ['Gross weight', 'Board', 'Closure', 'Also specify'], [
   ['30–65 lb', 'Double wall, 48 ECT', 'H-taped RSC', 'Fitted insert if the product is dense'],
@@ -169,9 +240,39 @@ ${specTable('Heavy load specification', ['Gross weight', 'Board', 'Closure', 'Al
   ['200–300 lb', 'Corrugated crate', 'Strapped to a pallet', 'Forklift access, no manual handling'],
 ])}
 
+<h2>Taping a heavy box, step by step</h2>
+<ol>
+  <li><strong>Square the box first.</strong> Fold it open and check the corners are at right angles before any tape goes on. A skewed box carries load on two corners instead of four.</li>
+  <li><strong>Close the bottom flaps fully.</strong> Minor flaps in, major flaps down, with no gap at the center seam.</li>
+  <li><strong>Run one strip along the center seam.</strong> Let it wrap a few inches up each end wall.</li>
+  <li><strong>Add a strip across each end seam.</strong> That makes the H-pattern, which stops the flap edges peeling open.</li>
+  <li><strong>Use tape rated for the load.</strong> Wide, reinforced or water-activated tape holds far better than light retail tape on heavy cartons.</li>
+  <li><strong>Pack, then repeat on the top.</strong> The top closure takes the stack load, so it needs the same pattern.</li>
+</ol>
+
+<h2>Packing the load inside</h2>
+<p>How the weight sits inside the box matters as much as the board around it.</p>
+<p>Put the heaviest item at the bottom and in the center. Fill any gaps so nothing can shift, because a moving 40 lb part hits the wall like a hammer.</p>
+<p>Spread point loads. A corrugated pad across the base turns the weight of a small foot or flange into an even load on the whole panel.</p>
+<p>Keep metal items apart from each other. Two steel parts touching in transit chafe through any wrapping and then through the wall.</p>
+<p>If the product must stay upright, print orientation arrows on all four sides. Handlers can only follow them if they can see them.</p>
+
 <h2>When corrugated replaces timber</h2>
 <p>A <a href="/product/cardboard-heavy-duty-shipping-crates/">heavy-duty corrugated crate</a> is a genuine alternative to a wooden crate up to a few hundred pounds. It is lighter, so it costs less to freight. It is cheaper to buy. It is recyclable rather than a disposal problem at the receiving end. And critically, it avoids the ISPM 15 heat-treatment and marking requirements that apply to solid wood packaging in international shipments.</p>
 <p>Timber still wins where the load is genuinely extreme, where the packaging has to be reused for years, or where the contents need to be bolted down rather than cushioned.</p>
+
+<h2>Stacking heavy cartons on a pallet</h2>
+<p>Column stacking puts each box directly on top of the one below, corner over corner. It uses the full stacking strength of the board.</p>
+<p>Interlocked stacking turns alternate layers like brickwork. It is more stable on a moving truck, but the corners no longer line up, and the boxes below lose a large part of their usable strength.</p>
+<p>For heavy cartons, column stack and add stability another way: stretch wrap, corner boards and straps.</p>
+<p>Never let cartons hang over the pallet edge. The overhang leaves corners unsupported, and corners are where the strength is. For loose bulk parts, <a href="/product/cardboard-corrugated-pallet-boxes/">corrugated pallet boxes for bulk loads</a> sit on the pallet footprint and remove the stacking question.</p>
+
+<h2>A worked example</h2>
+<p>A business ships a 90 lb gearbox. It is compact, and most of its weight sits at one end.</p>
+<p>The weight band says triple wall, 90+ ECT. The shape says the load is concentrated, so the box alone is not enough.</p>
+<p>The fix is a corrugated base pad and blocking that hold the gearbox in the center of the floor. The base gets a full overlap. The box is strapped to a pallet with corner posts, and it carries no hand holes, because nobody should lift it by hand.</p>
+<p>The packing bench changes too. The gearbox goes into the box with a hoist, not by hand. The packer then fills the space at the light end with folded corrugated blocks, so the part cannot slide toward the heavy end when the pallet is tilted onto a forklift.</p>
+<p>Before ordering a full run, the business loads one sample with the real part and leaves it for a few days under a stacked carton. It costs a week. It is much cheaper than a failed shipment.</p>
 
 <h2>The detail that gets forgotten</h2>
 <p>A box rated for 100 lb is rated for 100 lb <em>evenly distributed</em>. A dense component sitting in one corner concentrates the load onto a fraction of the base, and the box fails well under its rating. If the contents are not evenly distributed, either build an insert that spreads the load or specify to the concentrated figure rather than the total.</p>
@@ -217,6 +318,17 @@ export const fragileProducts: Resource = {
 <p>For genuinely fragile items, the most reliable arrangement is an inner box holding the item snugly, suspended inside an outer box with a cushioning gap. The inner box stops the item moving relative to its immediate surroundings; the gap and the cushioning absorb the shock before it reaches the inner box.</p>
 <p>It costs more than a single box, and for glassware, ceramics and instruments it is consistently the arrangement that survives.</p>
 
+<h2>Packing a two-box shipment</h2>
+<ol>
+  <li><strong>Wrap the item.</strong> One layer of paper or a sleeve stops surface scuffs. It is not the protection; it only keeps the finish clean.</li>
+  <li><strong>Fit it into the inner box.</strong> It should be snug. If it rattles when you shake the inner box, add a pad or choose a smaller size.</li>
+  <li><strong>Line the base of the outer box.</strong> Lay about two inches of cushioning on the floor before the inner box goes in.</li>
+  <li><strong>Center the inner box.</strong> Leave an even gap on all four sides.</li>
+  <li><strong>Fill the sides and the top.</strong> Press the cushioning in firmly so the inner box cannot drift toward a wall.</li>
+  <li><strong>Close and shake.</strong> Nothing should move and nothing should make a sound. If it does, open it and fix it now.</li>
+  <li><strong>Tape in an H-pattern and label.</strong> A "fragile" sticker is fine, but do not rely on it. Automated sorting equipment cannot read it.</li>
+</ol>
+
 <h2>Choosing cushioning</h2>
 ${specTable('Cushioning options compared', ['Material', 'Protection', 'Cost', 'Recyclability', 'Best for'], [
   ['<strong>Die-cut corrugated insert</strong>', 'Good — holds position well', 'Low–medium', 'Excellent, same stream as the box', 'Most products; the default'],
@@ -227,19 +339,47 @@ ${specTable('Cushioning options compared', ['Material', 'Protection', 'Cost', 'R
 ])}
 <div class="scb-callout"><p><strong>Loose fill is the most over-used option in packaging.</strong> Under vibration, contents migrate through it and end up against a wall. It fills space; it does not hold position. If something must not move, hold it — do not surround it.</p></div>
 
+<h2>Match the protection to the item</h2>
+<ul>
+  <li><strong>Glass and ceramics:</strong> two boxes, or one fitted insert that holds the piece off every face. Thin rims and handles are the weak points, so keep them away from the walls.</li>
+  <li><strong>Electronics:</strong> a snug fit plus an anti-static bag where the board inside is exposed. Screens should face the center of the box, never an outer wall.</li>
+  <li><strong>Bottles and jars:</strong> a divider at the neck and one at the base, so the shoulder never touches its neighbor.</li>
+  <li><strong>Framed art and mirrors:</strong> corner protectors on all four corners and a rigid panel over the glass face.</li>
+  <li><strong>Sets of small pieces:</strong> one cell per item. Two pieces that touch will chip each other long before the box fails.</li>
+</ul>
+
 <h2>The corners are the whole problem</h2>
 <p>Most fragile-goods failures trace to a corner drop. Corner protection is cheap and disproportionately effective: die-cut corner pads, a corrugated insert that stands the product off all six faces, or an inner box positioned so no face touches the outer wall. If you can only afford one intervention, make it the corners.</p>
 
+<h2>A worked example: four ceramic mugs</h2>
+<p>A small studio sells mugs in sets of four. Its first shipments used one box and crumpled paper. A share of every batch arrived with a chipped handle.</p>
+<p>The fix had three parts. A partitioned insert gave each mug its own cell, with every handle facing the same way. That insert went into a snug inner box. The inner box sat inside an outer carton with a cushioning gap on every side.</p>
+<p>The outer box grew slightly. The board cost rose a little. The chipped handles stopped, and each one had been costing a full replacement set plus a second shipment.</p>
+
+<h2>Mistakes that break fragile goods</h2>
+<p><strong>Too much space.</strong> A big box full of fill lets the item travel before it stops. Travel is what breaks it.</p>
+<p><strong>Too little space.</strong> An item pressed against the outer wall takes every knock directly. There needs to be a gap, and that gap needs to be filled.</p>
+<p><strong>Heavy items on top.</strong> When a fragile piece ships with heavier ones, the heavy ones go at the bottom with a layer pad between.</p>
+<p><strong>Relying on the label.</strong> "Fragile" and "this way up" help people. Most of a parcel's journey is spent on machines.</p>
+
+<h2>Fragile pieces in a mixed order</h2>
+<p>Online orders often put one fragile item in the same parcel as several sturdy ones. That is where many breakages start.</p>
+<p>Pack the fragile piece in its own inner box first, exactly as if it were shipping alone. Then build the rest of the order around it.</p>
+<p>Soft goods such as textiles can serve as cushioning around that inner box. Hard goods cannot. A boxed tool or a book sliding into a glass item breaks it as surely as a corner drop.</p>
+<p>Put hard goods at the bottom, add a layer pad, and place the fragile box on top in the center. If the order is large and heavy, split it into two parcels. A second label usually costs less than a broken item and a reshipment.</p>
+
 <h2>Testing before you commit</h2>
-<p>Formal drop testing to ISTA protocols is worth it at volume. Below that, an informal version catches most problems: pack the item as you would ship it, then drop the box from about a meter onto each face and each corner, onto a hard floor. If it survives six drops it will survive most of what a parcel network does. If it fails, note <em>which</em> drop broke it — that tells you where the protection is missing.</p>
+<p>Formal drop testing to ISTA protocols is worth it at volume. Below that, an informal version catches most problems: pack the item as you would ship it, then drop the box from about three feet onto each face and each corner, onto a hard floor. If it survives six drops it will survive most of what a parcel network does. If it fails, note <em>which</em> drop broke it — that tells you where the protection is missing.</p>
 
 <h2>What to order</h2>
-<p>For most fragile goods the answer is a tight box plus a <a href="/product/cardboard-box-inserts/">die-cut insert</a>, or a <a href="/product/cardboard-partitioned-insert-boxes/">partitioned box</a> where several items travel together. For bottles specifically, <a href="/product/cardboard-boxes-for-bottles/">fitted bottle packaging</a> with neck and base dividers outperforms any amount of loose fill.</p>`,
+<p>For most fragile goods the answer is a tight box plus a fitted insert. When several items travel together, a partitioned box keeps them apart. For bottles, neck and base dividers outperform any amount of loose fill.</p>
+<p>Start with <a href="/product/cardboard-box-inserts/">die-cut cardboard box inserts</a> and we will size the outer box around them. Runs start at 100 pieces, design help is free, and production takes 7–10 business days.</p>`,
   faqs: [
     { q: 'Is bubble wrap enough for fragile items?', a: 'For light items with no hard corners, often. For anything heavy or angular it is not, because it compresses fully on a corner drop and then transmits the shock. A fitted insert that prevents movement works better.' },
     { q: 'How much cushioning gap do I need?', a: 'For a typical parcel drop, one to two inches of deformable material between the item and the outer wall. More than that is usually wasted, and it costs dimensional weight.' },
-    { q: 'Corrugated insert or foam?', a: 'Corrugated for most products — it holds position well, costs less and recycles with the box. Foam only where the item is genuinely shock-sensitive, such as optics or laboratory instruments.' },
+    { q: 'When is foam worth paying for?', a: 'When the item itself is shock-sensitive, such as optics, sensors or laboratory instruments. For ordinary glass and ceramics, a corrugated insert plus a second box protects well and goes in the recycling bin with the carton.' },
     { q: 'Does double wall board help with fragile goods?', a: 'A little, and less than people expect. It resists crush and puncture, but it does not stop the item moving or absorb a corner shock. Spend on the insert before spending on the board.' },
+    { q: 'Should I write "fragile" on the box?', a: 'It does no harm, and couriers who handle the box by hand may take more care. Most sorting is automated, though, so the packing has to protect the item without help from the label.' },
   ],
   faqHeading: 'Fragile packaging questions',
   shop: [

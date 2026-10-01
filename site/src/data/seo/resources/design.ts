@@ -1,5 +1,4 @@
 import type { Resource } from './types';
-import { fitComparison } from '../../../lib/seo/diagrams';
 import { specTable } from '../../../lib/seo/blocks';
 
 /** Articles about materials, print and what goes inside the box. */
@@ -170,10 +169,17 @@ export const inserts: Resource = {
   body: `
 <p class="scb-lede">An insert does one job: it stops the product moving. Everything else — the protection, the presentation, the smaller box, the lower freight bill — follows from that.</p>
 
-${fitComparison()}
-
 <h2>Insert or divider?</h2>
 <p>They solve the same problem from opposite directions. An <strong>insert</strong> is shaped around one product or one arrangement: a die-cut platform, a molded tray, a foam cavity. A <strong>divider</strong> is a grid of interlocking strips that turns the whole box into identical cells, which is what you want when the box holds twelve of the same thing.</p>
+
+<h2>The five common insert types</h2>
+<ul>
+  <li><strong>Die-cut cradle.</strong> A folded corrugated piece with a cutout shaped to the product. It lifts the item off the floor and holds it at the center.</li>
+  <li><strong>Tray with pockets.</strong> A flat platform with several cutouts, used for kits where each piece has its own place.</li>
+  <li><strong>Divider grid.</strong> Slotted strips that cross at right angles. Cheap per cell and fast to assemble.</li>
+  <li><strong>Layer pad.</strong> A flat sheet between stacked layers. It spreads the weight of the top layer across the one below.</li>
+  <li><strong>Corner and edge pads.</strong> Small folded pieces that keep the corners of a flat product away from the walls.</li>
+</ul>
 
 <h2>Working out cell sizes</h2>
 <p>Divider grids are simple arithmetic, and the arithmetic is where they go wrong. Worked example — twelve 70 mm diameter jars in a single layer:</p>
@@ -187,6 +193,11 @@ ${fitComparison()}
 </ol>
 <div class="scb-callout"><p><strong>The step people skip:</strong> the divider walls themselves. On a 6 × 4 grid that is nine internal walls — nearly 30 mm of length that has to exist inside the box. Leave it out and the grid does not fit the box you ordered.</p></div>
 
+<h2>Two layers instead of one</h2>
+<p>Now pack 24 of the same jars in two layers of twelve. The footprint stays at 301 × 225 mm. Only the height changes.</p>
+<p>Internal height becomes two jar heights, plus the thickness of a layer pad between them, plus a pad on top, plus a few millimeters of clearance. Leave out either pad and the jars of the upper layer sit directly on the lids below.</p>
+<p>Check the weight too. Twenty-four filled jars can push a box into a heavier board band, so weigh a packed sample before you choose the grade.</p>
+
 <h2>Choosing the material</h2>
 ${specTable('Insert materials', ['Material', 'Holds', 'Cost', 'Recycles with the box', 'Best for'], [
   ['<strong>Die-cut corrugated</strong>', 'Very well', 'Low', 'Yes', 'Most products — the default'],
@@ -196,6 +207,12 @@ ${specTable('Insert materials', ['Material', 'Holds', 'Cost', 'Recycles with the
   ['<strong>Card platform</strong>', 'Presentation only', 'Lowest', 'Yes', 'Retail and gift sets, light items'],
 ])}
 
+<h2>Measuring mistakes that ruin a grid</h2>
+<p><strong>Measuring the label, not the widest point.</strong> A bottle is often widest at the shoulder or the cap. Measure there.</p>
+<p><strong>Ignoring taper.</strong> A tapered jar fits a tight cell at the base and rattles at the top. Size the cell to the widest point and add a neck support if needed.</p>
+<p><strong>Dividers that are too short.</strong> A divider that stops below the product's center of gravity lets it tip and knock its neighbor. Run the strips higher.</p>
+<p><strong>Board too light for the load.</strong> Thin card dividers fold under heavy glass. Heavy items need corrugated strips.</p>
+
 <h2>When an insert pays for itself</h2>
 <p>Three situations, and in all of them the insert is cheaper than the alternative:</p>
 <ul>
@@ -203,16 +220,33 @@ ${specTable('Insert materials', ['Material', 'Holds', 'Cost', 'Recycles with the
   <li><strong>Damage.</strong> Movement causes most transit damage. A replacement costs the product, a second box, a second freight charge and the support time.</li>
   <li><strong>Range coverage.</strong> One outer box with two or three insert variants covers several products without holding several complete box SKUs.</li>
 </ul>
+<p>Once the insert is sized, the outer carton follows from it. The steps for <a href="/resources/how-to-choose-a-shipping-box/">choosing the outer shipping box</a> start from the packed size you have just worked out.</p>
+
+<h2>Kits with mixed items</h2>
+<p>A subscription box or a starter kit holds pieces of different sizes. A uniform grid does not suit it. A tray with one shaped pocket per item does.</p>
+<p>Lay the items out on paper in the order a customer should see them. Draw around each one, then leave a finger gap beside small items so they can be lifted out. That sketch becomes the first dieline.</p>
+<p>Put heavy items near the center and the light ones toward the edges. A heavy jar in a corner pocket tips the tray when the box is lifted.</p>
+<p>If one item changes size next season, only that pocket changes. Keep the outer box and the tray footprint fixed, and the rest of the kit stays as it is.</p>
+
+<h2>Designing for packing speed</h2>
+<p>An insert that protects well but takes a minute to fill costs money on every order. Packing time is part of the design brief.</p>
+<p>Tapered cell openings, slightly wider at the top, guide each product in. A thumb notch lets a packer lift out a tight item. Grids should drop into the box in one movement, with no strips to slot together at the bench.</p>
+<p>Time ten packs with the sample before approving it. If one step keeps slowing the packer down, change the insert, not the person.</p>
+
+<h2>Inserts that are seen</h2>
+<p>In a gift set or a retail kit, the insert is the first thing the customer looks at. It can be printed, colored or wrapped in paper.</p>
+<p>Digital printing suits runs below about 500 units. From about 500 units, offset or flexo usually costs less per piece.</p>
+<p>A printed insert in a plain outer box is often the cheapest way to make an unboxing feel designed.</p>
 
 <h2>What to send us</h2>
 <p>Product dimensions at the widest points, the quantity per box, whether items stack, and whether the insert needs to look good or only work. A physical sample makes the first dieline accurate; a photograph against a ruler is enough to start the conversation.</p>
-<p>Order from <a href="/product/cardboard-box-inserts/">cardboard box inserts</a>, <a href="/product/cardboard-divider-packaging/">divider packaging</a> or <a href="/product/cardboard-partitioned-insert-boxes/">partitioned insert boxes</a>.</p>`,
+<p>Our design team draws the dieline for free, and quotes usually arrive within one business day. Orders start at 100 pieces. Production takes 7–10 business days after you approve the sample. You can order <a href="/product/cardboard-box-inserts/">custom die-cut cardboard inserts</a> on their own or together with the box.</p>`,
   faqs: [
     { q: 'How much clearance should each cell have?', a: 'Two to three millimeters around the product. Tighter than that slows packing noticeably; looser and the item rattles, which is the thing the insert exists to prevent.' },
     { q: 'Do dividers arrive assembled?', a: 'No. They ship flat as interlocking strips and slot together in seconds. Assembled shipping would multiply the inbound volume for no benefit.' },
     { q: 'Can one box take several insert configurations?', a: 'Yes, and across a range it is usually the cheaper route — one outer size with two or three insert variants instead of several complete box SKUs.' },
-    { q: 'Is corrugated or foam better?', a: 'Corrugated for most products: it holds position well, costs less and recycles with the box. Foam only where the item is genuinely shock-sensitive, such as optics or laboratory instruments.' },
-    { q: 'Will an insert let me use a smaller box?', a: 'Usually, and that is often where the money is. Loose fill needs one to two inches of clearance per side; an insert holds the product with far less, and carriers bill on the volume you save.' },
+    { q: 'Which insert material should I start with?', a: 'Die-cut corrugated. It suits most products, costs little per piece and goes into the same recycling stream as the carton. Move to molded pulp for curved shapes, and to foam only for instruments that cannot take a shock.' },
+    { q: 'Do I need a sample before ordering a full run?', a: 'For a divider grid or a tight cradle, yes. A plain sample lets you pack real products, time the packing and check the fit before the full run is cut.' },
   ],
   faqHeading: 'Insert and divider questions',
   shop: [
@@ -236,31 +270,32 @@ export const lids: Resource = {
   summary: 'Six lid and closure styles compared on reuse, cost and feel — the detail that decides how a box is experienced.',
   topic: 'Specification',
   updated: '2026-08-27',
-  readingMinutes: 5,
+  readingMinutes: 6,
   body: `
 <p class="scb-lede">The lid is the part of the box a person interacts with. It decides whether the box can be reopened, how it feels to open, and a surprising share of the unit price.</p>
 
 <h2>Lift-off lid (two-piece)</h2>
-<p>A separate lid that sits over a base tray. Reopens indefinitely, which is why it dominates <a href="/product/cardboard-shoe-boxes/">shoe boxes</a> and <a href="/product/cardboard-storage-boxes/">storage boxes</a>. The lid depth changes the character completely: a shallow lid looks like storage, a lid covering most of the base looks like a gift.</p>
+<p>A separate lid that sits over a base tray. It reopens indefinitely, which is why it dominates footwear and home storage. Retailers ship <a href="/product/cardboard-shoe-boxes/">cardboard shoe boxes with lids</a> in this style for exactly that reason.</p>
+<p>The lid depth changes the character completely: a shallow lid looks like storage, a lid covering most of the base looks like a gift.</p>
 <p><strong>Costs:</strong> more board than a folded closure, because the lid is a second piece.</p>
 
 <h2>Telescopic lid</h2>
-<p>A lift-off lid deep enough to cover most or all of the base. It gives a fully wrapped appearance and adds strength, since the double wall thickness runs down most of the box. Common on <a href="/product/cardboard-gift-boxes/">gift boxes</a> and archive storage.</p>
+<p>A lift-off lid deep enough to cover most or all of the base. It gives a fully wrapped appearance and adds strength, since the double wall thickness runs down most of the box. It is common on archive storage and on <a href="/product/cardboard-gift-boxes/">printed cardboard gift boxes</a>.</p>
 
 <h2>Hinged lid (clamshell)</h2>
 <p>The lid stays attached and folds back. One-handed to open, which matters in food service where the other hand is holding the food. It is a single piece, so it uses less board than a two-piece box — but the hinge is a wear point and eventually cracks.</p>
-<p>Used across <a href="/product/cardboard-burger-boxes/">burger boxes</a> and takeaway formats.</p>
+<p>It is the standard format for <a href="/product/cardboard-burger-boxes/">cardboard burger boxes with hinged lids</a> and most takeout containers.</p>
 
 <h2>Tuck-top / roll-end</h2>
 <p>The mailer closure: the lid folds over and tucks into the front wall. No tape, quick to pack, and the flap makes a natural printed panel on the inside. It reopens a few times before the tuck flap softens, which is fine for the single delivery journey it is designed for.</p>
-<p>See <a href="/product/cardboard-mailing-boxes/">mailing boxes</a>.</p>
+<p>See our <a href="/product/cardboard-mailing-boxes/">self-closing cardboard mailing boxes</a>.</p>
 
 <h2>Drawer (slide)</h2>
-<p>An inner tray that slides out of an outer sleeve. It reopens indefinitely, feels considered, and needs a pull tab or ribbon because there is nothing to grip. Almost always rigid rather than folded — see <a href="/product/cardboard-rigid-drawer-boxes/">rigid drawer boxes</a>.</p>
+<p>An inner tray that slides out of an outer sleeve. It reopens indefinitely, feels considered, and needs a pull tab or ribbon because there is nothing to grip. Almost always rigid rather than folded — see <a href="/product/cardboard-rigid-drawer-boxes/">rigid cardboard drawer boxes</a>.</p>
 
 <h2>Magnetic closure</h2>
 <p>A rigid box with concealed magnets in the flap. The closing action is what most people mean by "premium packaging". It is the most expensive closure here by a clear margin, it ships assembled rather than flat, and the magnets complicate recycling.</p>
-<p>See <a href="/product/cardboard-luxury-magnet-boxes/">luxury magnet boxes</a>.</p>
+<p>See <a href="/product/cardboard-luxury-magnet-boxes/">luxury magnetic closure gift boxes</a>.</p>
 
 <h2>Compared</h2>
 ${specTable('Lid styles', ['Style', 'Reopens', 'Ships flat', 'Relative cost', 'Feels like'], [
@@ -271,7 +306,48 @@ ${specTable('Lid styles', ['Style', 'Reopens', 'Ships flat', 'Relative cost', 'F
   ['Drawer', 'Indefinitely', 'No', 'High', 'Premium, deliberate'],
   ['Magnetic', 'Indefinitely', 'No', 'Highest', 'Luxury'],
 ])}
-<div class="scb-callout"><p><strong>The question that settles it:</strong> how many times will this box be opened? Once, and a tuck-top is right and anything more is wasted. Weekly for years, and only a separate lid or a drawer will still be working.</p></div>`,
+<div class="scb-callout"><p><strong>The question that settles it:</strong> how many times will this box be opened? Once, and a tuck-top is right and anything more is wasted. Weekly for years, and only a separate lid or a drawer will still be working.</p></div>
+
+<h2>Choosing a lid in five questions</h2>
+<ol>
+  <li><strong>How often will it be opened?</strong> Once points to a tuck-top. Every week points to a separate lid or a drawer.</li>
+  <li><strong>Must it ship and store flat?</strong> Lift-off, telescopic, hinged and tuck-top styles all fold flat. Drawer and magnetic boxes arrive built, so they take far more warehouse space.</li>
+  <li><strong>Is one hand free or two?</strong> Food service and counter use favor a hinged lid. A lift-off lid needs both hands.</li>
+  <li><strong>Must the lid stay shut in transit?</strong> A lift-off lid can slide off. It needs a seal, a band or an outer carton.</li>
+  <li><strong>What is the unit budget?</strong> Folded styles start from $0.20 a box. Rigid drawer and magnetic boxes cost considerably more per unit.</li>
+</ol>
+
+<h2>Getting the fit right on a two-piece box</h2>
+<p>A lift-off lid is sized from the outside of the base, not the inside. Its internal size equals the external size of the base plus a small clearance.</p>
+<p>Too tight, and the lid traps air and will not close. Too loose, and it slides off when the box is tilted. A sample is the only reliable check, because board thickness and print coatings both change the fit slightly.</p>
+<p>Lid depth is a design choice as much as a technical one. Decide it alongside the artwork, since a deep lid hides most of the base print.</p>
+<p>Drawer boxes have the same problem in a different direction. The tray must slide freely but not fall out. A thumb notch in the sleeve or a ribbon pull solves the grip.</p>
+
+<h2>Keeping a lid closed in transit</h2>
+<ul>
+  <li><strong>A printed seal sticker</strong> across the lid edge. It also shows the box has not been opened.</li>
+  <li><strong>A printed sleeve</strong> slid over lid and base together. It locks the two and adds a branded panel.</li>
+  <li><strong>A ribbon or band</strong> for gift presentation.</li>
+  <li><strong>Locking tabs</strong> on tuck-top styles, which click into a slit and resist springing open.</li>
+  <li><strong>An outer shipping carton.</strong> A presentation box with a loose lid should never travel through a parcel network on its own.</li>
+</ul>
+
+<h2>Printing lidded boxes</h2>
+<p>The top of the lid is the main panel. It is what shows on a shelf and what a customer sees first on a table.</p>
+<p>The inside of the lid is the second panel. It is a good place for a short message, care instructions or a thank-you.</p>
+<p>The lid and base can carry different colors, board or finishes, since they are separate pieces. For runs below about 500 units, digital print is usually the right method. From about 500 units, offset or flexo tends to be cheaper per box.</p>
+
+<h2>A worked example</h2>
+<p>A candle maker sells a gift set of three jars. The box will be opened once at delivery, then kept on a shelf for storage.</p>
+<p>That second use rules out a tuck-top. A magnetic box would work but would take far more freight space, because it ships built. A telescopic lid and base wins: it ships flat, reopens indefinitely, and looks like a gift.</p>
+<p>A divider insert holds the jars. A printed sleeve keeps the lid on during delivery and carries the product name, so the lid and base stay plain and cheap.</p>
+
+<h2>Lids for food and takeout</h2>
+<p>Food packaging puts different demands on a lid. It has to close with one hand, stay shut in a delivery bag, and let steam escape so the food does not go soggy.</p>
+<p>A hinged lid with a locking tab covers most of that. Small vent holes in the lid release moisture. For greasy food, the board needs a grease-resistant coating, which you should choose with recycling in mind. A lift-off lid is rarely right here: it gets lost, and it cannot be closed one-handed.</p>
+
+<h2>Ordering</h2>
+<p>Send the internal size, the lid style and the quantity. Quotes usually come back within one business day, and our design team prepares the dieline and artwork setup free of charge. The minimum order is 100 boxes. Production takes 7–10 business days after approval, and shipping inside the US is free.</p>`,
   faqs: [
     { q: 'Which lid style reopens best?', a: 'A separate lift-off lid or a drawer. Neither has a folded flap to wear out, so both keep working indefinitely. Tuck flaps soften after a handful of cycles.' },
     { q: 'Are magnetic boxes worth the cost?', a: 'For premium retail and gifting where the opening is part of the product experience, often. For anything shipped and recycled immediately, no — the magnets add cost, freight volume and a recycling complication.' },

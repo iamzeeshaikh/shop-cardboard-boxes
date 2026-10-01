@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { toSnapshot } from '../../lib/seo/chrome';
 import { RESOURCES, RESOURCE_TOPICS } from '../../data/seo/resources';
 import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from '../../lib/seo/util';
-import { cta, linkRow } from '../../lib/seo/blocks';
+import { cta, linkRow, specTable } from '../../lib/seo/blocks';
 import type { Resource } from '../../data/seo/resources';
 
 const crumbs = [{ name: 'Home', path: '/' }, { name: 'Packaging guides', path: '/resources/' }];
@@ -57,6 +57,44 @@ const contentHtml = `<div class="site-content">
     <h2>Where to start</h2>
     <p class="scb-lede">Three guides answer the majority of first questions. If you are new to specifying packaging, read them in this order.</p>
     ${cardsFor(RESOURCES.filter((resource) => START_HERE.includes(resource.slug)))}
+  </section>
+  <section class="scb-section scb-tinted">
+    <h2>Find the guide for your question</h2>
+    <p class="scb-lede">Most packaging questions fall into a handful of types. Find yours in the left column, then open the guide named next to it from the lists below.</p>
+    ${specTable('Common packaging questions and the guide that answers each', ['Your question', 'Guide to read', 'Topic'], [
+      ['What size box do I need?', 'Cardboard Box Sizes', 'Specification'],
+      ['How do I measure for a box?', 'How to Measure a Cardboard Box', 'Specification'],
+      ['Will this box carry the weight?', 'Corrugated Box Strength', 'Materials'],
+      ['Single, double or triple wall?', 'Single Wall vs Double Wall vs Triple Wall', 'Materials'],
+      ['Which box style should I use?', 'Box Styles Explained', 'Specification'],
+      ['How do I stop items breaking in transit?', 'Packaging Fragile Products', 'Shipping'],
+      ['How can I spend less on packaging and freight?', 'Reducing Packaging and Shipping Costs', 'Shipping'],
+      ['Which print method suits my run?', 'Custom Box Printing Methods', 'Design and print'],
+      ['Can I print a recycling claim on the box?', 'Recyclable Cardboard Packaging', 'Sustainability'],
+    ])}
+  </section>
+  <section class="scb-section">
+    <h2>How to use these guides when you specify a box</h2>
+    <p>You do not need to read all eighteen. Work through the decisions in this order and open a guide only where you are unsure:</p>
+    <ol>
+      <li><strong>Measure the product,</strong> including anything packed with it, and note the inside size you need.</li>
+      <li><strong>Weigh the packed order</strong> to choose single, double or triple wall.</li>
+      <li><strong>Pick the box style</strong> by how the customer will open it.</li>
+      <li><strong>Choose the material and finish:</strong> corrugated to ship, paperboard for shelves, rigid for gifts.</li>
+      <li><strong>Choose a print method</strong> that fits the quantity you will order.</li>
+    </ol>
+    <p>When you have the answers, <a href="/design-your-box/">the step-by-step box designer</a> turns them into a specification we can price.</p>
+  </section>
+  <section class="scb-section scb-tinted">
+    <h2>What every guide includes</h2>
+    <ul>
+      <li>A plain explanation of the decision, without trade jargon.</li>
+      <li>Tables and checklists you can use while you specify.</li>
+      <li>The mistakes we see most often in quotes, and how to avoid them.</li>
+      <li>Common questions with short answers.</li>
+      <li>The date it was last reviewed, so you know it is current.</li>
+    </ul>
+    <p>Every box the guides describe is made to order from 100 units, from $0.20 a box, with free design help and free shipping anywhere in the US.</p>
   </section>
   ${groups.map((group) => `<section class="scb-section${group.topic === 'Materials' || group.topic === 'By industry' ? ' scb-tinted' : ''}">
     <h2>${esc(group.topic)}</h2>

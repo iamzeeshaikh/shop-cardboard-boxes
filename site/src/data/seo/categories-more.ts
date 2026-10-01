@@ -113,7 +113,7 @@ export const cosmeticGift: CategoryContent = {
 
 <section class="scb-section">
   <h2>Planning around seasons</h2>
-  <p>Gift packaging is unusually seasonal, and lead times compress exactly when demand peaks. Production and delivery normally run 8–10 business days, but the weeks before a major retail season are the ones where that slips if artwork arrives late.</p>
+  <p>Gift packaging is unusually seasonal, and lead times compress exactly when demand peaks. Production and delivery normally run 7–10 business days, but the weeks before a major retail season are the ones where that slips if artwork arrives late.</p>
   <ul>
     <li><strong>Christmas.</strong> Artwork approved by mid-September leaves room for a reprint if a proof comes back wrong. See <a href="/product/christmas-cardboard-gift-boxes/">Christmas gift boxes</a>.</li>
     <li><strong>Valentine's.</strong> Heart-shaped and confectionery formats are typically locked in early December.</li>

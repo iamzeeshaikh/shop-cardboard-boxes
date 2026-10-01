@@ -83,7 +83,7 @@ export const functionality: CategoryContent = {
     { q: 'How do these boxes arrive — how many to a carton?', a: 'Flat-packed boxes are bundled and shipped on pallets or in outer cartons depending on volume. We confirm the pack quantity and pallet count on the quote so you can plan receiving space.' },
     { q: 'Can I get a sample before committing to a full run?', a: 'Yes. A plain structural sample shows the fit and the board feel. A printed sample is also possible on digital presses, which is worth it if color accuracy matters to the launch.' },
     { q: 'Do any of these boxes work for food contact?', a: 'Some do, but food contact needs a food-grade board and coating specified explicitly. The dedicated <a href="/product-category/food-related-cardboard-boxes/">food-related cardboard boxes</a> collection is the right starting point for anything edible.' },
-    { q: 'What lead time should I plan for?', a: 'Standard production and delivery runs 8–10 business days from artwork approval. Rigid boxes and specialist finishes such as foil add a few days. Tell us your launch date and we will confirm before you commit.' },
+    { q: 'What lead time should I plan for?', a: 'Standard production and delivery runs 7–10 business days from artwork approval. Rigid boxes and specialist finishes such as foil add a few days. Tell us your launch date and we will confirm before you commit.' },
   ],
 };
 

@@ -54,7 +54,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/about-us/': {
     title: 'About Shop Cardboard Boxes | Custom Packaging Manufacturer',
-    description: 'Who we are, how we make custom cardboard boxes, and what to expect from a quote — board options, free design support and 8–10 day production.',
+    description: 'Who we are, how we make custom cardboard boxes, and what to expect from a quote — board options, free design support and 7–10 day production.',
   },
   '/contact-us/': {
     title: 'Contact Shop Cardboard Boxes | Quotes & Packaging Advice',

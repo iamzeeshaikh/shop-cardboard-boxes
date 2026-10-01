@@ -3,7 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { toSnapshot } from '../lib/seo/chrome';
 import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, abs } from '../lib/seo/util';
 import { cta, linkRow, specTable } from '../lib/seo/blocks';
-import { boxStyles } from '../lib/seo/diagrams';
 import { configurator } from '../lib/seo/configurator';
 
 const path = '/design-your-box/';
@@ -17,7 +16,7 @@ const FAQS = [
   { q: 'What if I do not know which board strength I need?', a: 'Choose "recommend one for me" and put the product weight in the notes. Board grade follows almost entirely from gross weight and whether the boxes are stacked, so those two facts are usually enough for us to specify it.' },
   { q: 'Which units should I use for dimensions?', a: 'Either — there is a unit selector. Dimensions are internal, measured length × width × height with the opening facing up. Round boxes are quoted as diameter × height instead.' },
   { q: 'Is there a minimum order?', a: '100 boxes. That is a genuine floor rather than a headline figure. The per-unit price is higher at 100 than at 2,500 because setup is spread over fewer pieces, but nothing about the process changes.' },
-  { q: 'How long does production take?', a: '8–10 business days from artwork approval, with delivery included anywhere in the United States. Rigid boxes and specialist finishes such as foil add a few days. If you have a fixed date, say so in the notes and we will confirm it before you commit.' },
+  { q: 'How long does production take?', a: '7–10 business days from artwork approval, with delivery included anywhere in the United States. Rigid boxes and specialist finishes such as foil add a few days. If you have a fixed date, say so in the notes and we will confirm it before you commit.' },
   { q: 'Can I configure several different boxes?', a: 'Submit one configuration, then mention the others in the notes. For a range, it is usually faster to talk to a specialist directly than to fill the form several times.' },
   { q: 'Does using the configurator commit me to anything?', a: 'No. It produces a specification and a conversation. There is no obligation, no payment step and no account to create.' },
 ];
@@ -45,23 +44,30 @@ const contentHtml = `<div class="site-content">
 
   <section class="scb-section scb-tinted">
     <h2>What each choice actually changes</h2>
-    <p class="scb-lede">If you would rather understand the options before working through them, this is the short version. Each row links to the guide that covers it properly.</p>
-    ${specTable('The specification decisions, and what drives each one', ['Decision', 'Driven by', 'Where it is explained'], [
-      ['<strong>Structure</strong>', 'How the box is opened, and whether it ships flat', '<a href="/resources/box-styles-explained/">Box styles explained</a>'],
-      ['<strong>Dimensions</strong>', 'The packed product, and your carrier\'s rate bands', '<a href="/resources/how-to-measure-a-cardboard-box/">How to measure a box</a>'],
-      ['<strong>Material</strong>', 'Whether it ships, sits on a shelf, or touches food', '<a href="/resources/cardboard-packaging-materials/">Materials compared</a>'],
-      ['<strong>Board strength</strong>', 'Gross weight and stack height', '<a href="/resources/corrugated-box-strength-guide/">ECT and Mullen explained</a>'],
-      ['<strong>Quantity</strong>', 'Where setup cost stops dominating the unit price', '<a href="/product-category/wholesale-cardboard-boxes/">Volume price breaks</a>'],
-      ['<strong>Printing</strong>', 'Run length first, artwork type second', '<a href="/resources/custom-box-printing-methods/">Printing methods</a>'],
-      ['<strong>Finish</strong>', 'How the box should feel, and recyclability', '<a href="/resources/recyclable-cardboard-packaging/">Recyclable packaging</a>'],
+    <p class="scb-lede">If you would rather understand the options before working through them, this is the short version. Each decision has its own article in <a href="/resources/">our cardboard packaging guides</a>.</p>
+    ${specTable('The specification decisions, and what drives each one', ['Decision', 'Driven by', 'Guide that covers it'], [
+      ['<strong>Structure</strong>', 'How the box is opened, and whether it ships flat', 'Box styles explained'],
+      ['<strong>Dimensions</strong>', 'The packed product, and your carrier\'s rate bands', 'How to measure a box'],
+      ['<strong>Material</strong>', 'Whether it ships, sits on a shelf, or touches food', 'Materials compared'],
+      ['<strong>Board strength</strong>', 'Gross weight and stack height', 'ECT and Mullen explained'],
+      ['<strong>Quantity</strong>', 'Where setup cost stops dominating the unit price', 'Wholesale price breaks'],
+      ['<strong>Printing</strong>', 'Run length first, artwork type second', 'Printing methods compared'],
+      ['<strong>Finish</strong>', 'How the box should feel, and recyclability', 'Recyclable packaging'],
     ])}
   </section>
 
   <section class="scb-section">
     <h2>The structures you can configure</h2>
-    <p>Six base structures cover most of what we make. They differ in how they close, whether they ship flat, and what they cost per unit.</p>
-    ${boxStyles()}
-    <p>If your product needs a structure that is not here — a gable top, a hexagon, a sleeve over a tray — say so in the notes step and we will build it. The configurator covers the common cases rather than every dieline we hold.</p>
+    <p>Six base structures cover most of what we make. Pick the one that matches how your customer will open the box:</p>
+    <ul>
+      <li><strong>Shipping carton.</strong> Flaps fold in from each side and are taped shut. The lowest price per box, and the usual choice for parcels and storage.</li>
+      <li><strong>Mailer.</strong> A front panel tucks in to close it, so it packs without tape and can be printed on the inside.</li>
+      <li><strong>Tuck-end carton.</strong> Thin, printable board that closes at both ends. Made for shelves: cosmetics, food and supplements.</li>
+      <li><strong>Lid and base.</strong> Two separate trays, one over the other. Easy to open and close again, so it suits gifts and storage.</li>
+      <li><strong>Rigid box.</strong> Thick chipboard wrapped in printed paper. It arrives already made up and feels heavy in the hand.</li>
+      <li><strong>Round box.</strong> A tube with a lift-off lid, sized by diameter and height, for candles, hats and gift sets.</li>
+    </ul>
+    <p>Not sure which one you need? <a href="/resources/box-styles-explained/">Our guide to box styles</a> compares them in more detail. If your product needs a structure that is not listed, such as a gable top, a hexagon or a sleeve over a tray, say so in the notes step and we will build it.</p>
   </section>
 
   <section class="scb-section scb-tinted">
@@ -71,7 +77,7 @@ const contentHtml = `<div class="site-content">
       <li><strong>You get pricing, usually within one working day.</strong> With board options where there is a sensible cheaper alternative.</li>
       <li><strong>We produce the dieline free of charge,</strong> and your designer works to it — or ours does, also free.</li>
       <li><strong>You approve a proof.</strong> Digital for content and placement; printed if color accuracy matters to the launch.</li>
-      <li><strong>Production runs 8–10 business days</strong> from artwork approval, with delivery included anywhere in the United States.</li>
+      <li><strong>Production runs 7–10 business days</strong> from artwork approval, with delivery included anywhere in the United States.</li>
     </ol>
     ${linkRow([
       { path: '/products/', label: 'Browse all 186 box styles' },

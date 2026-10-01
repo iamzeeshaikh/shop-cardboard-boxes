@@ -232,7 +232,7 @@ export const washington: LocationPage = {
   facts: [
     { label: 'Delivery', value: 'Free, US-wide' },
     { label: 'Minimum', value: '100 boxes' },
-    { label: 'Production', value: '8–10 days' },
+    { label: 'Production', value: '7–10 days' },
   ],
   sections: [
     {

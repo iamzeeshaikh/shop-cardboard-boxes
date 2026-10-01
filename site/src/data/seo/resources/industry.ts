@@ -154,58 +154,78 @@ export const retail: Resource = {
   summary: 'What a retailer actually specifies, how display units are built, and a realistic timeline from brief to shelf.',
   topic: 'By industry',
   updated: '2026-08-27',
-  readingMinutes: 7,
+  readingMinutes: 5,
   body: `
-<p class="scb-lede">Retail packaging is judged twice: once by a buyer looking at labor and fixture fit, and once by a shopper who gives it about three seconds. The two judgements pull in different directions, and the spec sheet usually decides which one wins.</p>
+<p class="scb-lede">A retail pack has two audiences. The store buyer cares about fixture fit and how quickly staff can restock. The shopper decides in seconds from the aisle. Planning in the right order is what lets one pack satisfy both.</p>
 
-<h2>What the retailer specifies</h2>
-<p>For anything shelf-ready, the requirements normally arrive fixed. Expect to be given:</p>
+<h2>Start with the fixture, not the artwork</h2>
+<p>Most retail packaging problems are measurement problems that surface late. Before anyone opens a design file, collect the numbers of the place the product will sit.</p>
 <ul>
-  <li><strong>Case count</strong> — units per case, driven by their replenishment model.</li>
-  <li><strong>External case dimensions</strong> — so the case fits the fixture and the pallet pattern.</li>
-  <li><strong>Tray height after opening</strong> — how much of the case remains once the front is removed.</li>
-  <li><strong>Perforation position and type</strong> — where the tear line runs and how it opens.</li>
-  <li><strong>Front panel print area</strong> — what the shopper sees, and often what may not appear there.</li>
-  <li><strong>Barcode placement and magnification</strong> — a scanning requirement, not a design preference.</li>
+  <li><strong>Shelf depth and the gap to the shelf above.</strong> These set the maximum case size and how tall a tray can stand.</li>
+  <li><strong>Peg length and hook spacing</strong> for hanging products. They decide how many packs fit on one hook.</li>
+  <li><strong>Counter footprint</strong> for a till-side unit. Space beside a register is small and shared.</li>
+  <li><strong>Facings on the planogram.</strong> How many packs sit side by side tells you how wide each front panel really is to a shopper.</li>
+  <li><strong>The pallet pattern</strong> the distribution center uses, so the cases tile without overhang.</li>
 </ul>
-<p>Send us the spec sheet and we build to it. Guessing at these is the most common cause of a rejected first sample.</p>
+<p>Ask the buyer for these early. If they cannot supply them, visit a store and measure the fixture yourself.</p>
 
-<h2>Why shelf-ready exists</h2>
-<p>It is a labor argument. A case that opens into a display in one movement replaces unpacking twelve units individually and arranging them. Multiply across a store estate and it is a substantial operating saving, which is why buyers ask for it and why they are unwilling to negotiate the spec.</p>
-<p>See <a href="/product/cardboard-shelf-ready-packaging/">shelf-ready packaging</a>.</p>
+<h2>Reading the retailer's spec sheet</h2>
+<p>Large retailers usually issue a packaging specification. It is not a suggestion. A sample that misses it is rejected, and a rejection costs weeks.</p>
+<p>The sheet normally fixes the units per case, the outer case size, how much of the case remains after opening, where the tear line runs, which area of the front may carry print, and where the barcode goes. Read it line by line with your supplier before a dieline is drawn.</p>
+<p>The common format is a case that opens into a tray in one movement, which saves store labor. Our <a href="/product/cardboard-shelf-ready-packaging/">shelf-ready cardboard packaging cases</a> are built to a supplied spec sheet.</p>
 
-<h2>Display units</h2>
-${specTable('Display formats', ['Format', 'Where it lives', 'Typical run', 'Lifespan'], [
-  ['<a href="/product/cardboard-counter-display-units/">Counter display unit</a>', 'Beside the till', '250–5,000', '4–8 weeks'],
-  ['<a href="/product/cardboard-pop-display-boxes/">POP display box</a>', 'Aisle end, promo space', '250–2,500', '4–8 weeks'],
-  ['<a href="/product/cardboard-hanging-display-packaging/">Hanging pack</a>', 'Peg hook, slat wall', '500+', 'Sold individually'],
-  ['<a href="/product/cardboard-retail-display-trays/">Display tray</a>', 'Shelf, stacked', '500+', 'Replenishment cycle'],
+<h2>Compliance details to plan for</h2>
+${specTable('Compliance items on a retail pack', ['Item', 'Who supplies it', 'When to check it'], [
+  ['<strong>Barcode</strong>', 'You, at the size and quiet zone the retailer asks for', 'Scan it on the printed proof'],
+  ['<strong>Net quantity</strong>', 'You, on the main display panel', 'Artwork review'],
+  ['<strong>Country of origin</strong>', 'You, where it applies', 'Artwork review'],
+  ['<strong>Material or recycling claim</strong>', 'You, worded to match the actual board and finish', 'Before artwork sign-off'],
+  ['<strong>Product warnings</strong>', 'You, following the rules for your product category', 'Artwork review'],
+  ['<strong>Case markings</strong>', 'The retailer spec: item number, count, orientation', 'Structural sample'],
 ])}
-<div class="scb-callout"><p><strong>The failure nobody tests for:</strong> a counter unit that will not stay upright once it is half empty. If the structure relies on the product for rigidity, it collapses exactly when it is working. Ask for a sample and load it to 30%.</p></div>
+<p>We place what you supply exactly where the spec says. The content itself is your responsibility, so have it checked before artwork starts rather than after the proof.</p>
 
-<h2>Printing for a shelf</h2>
-<p>Corrugated is not a smooth surface, and fluting shows through solid color. Direct flexo printing is cheaper and suits bold, flat artwork. Litho lamination — printing a paper sheet offset and bonding it to the board — costs more and gives photographic quality. For a national retailer, litho lamination is usually the expectation rather than an upgrade.</p>
-<p><a href="/resources/custom-box-printing-methods/">The printing guide</a> covers where the crossover falls.</p>
-
-<h2>A realistic timeline</h2>
+<h2>Testing a display before rollout</h2>
+<p>A display that fails in store is expensive to recall. These tests catch most failures with a single sample.</p>
 <ol>
-  <li><strong>Weeks 1–2 — brief and structure.</strong> Retailer spec in, dieline built, structural sample produced and shipped.</li>
-  <li><strong>Week 3 — structural approval.</strong> Sample loaded, opened, put on the actual fixture if possible.</li>
-  <li><strong>Weeks 3–4 — artwork.</strong> Design to the approved dieline, barcode placed and verified.</li>
-  <li><strong>Week 5 — printed proof.</strong> The only reliable color check. Skipping this is where launches go wrong.</li>
-  <li><strong>Weeks 6–7 — production and delivery.</strong> 8–10 business days from artwork approval.</li>
+  <li><strong>Full load.</strong> Fill the unit with real stock and leave it for a few days. Watch for bowing shelves and leaning sides.</li>
+  <li><strong>Partial load.</strong> Remove stock until about a third remains. Units that rely on the product for rigidity fold at this point.</li>
+  <li><strong>Assembly.</strong> Hand a flat unit to someone who has never seen it. Time them and note every question they ask.</li>
+  <li><strong>Transit.</strong> Ship a packed unit through the real route to a test address, then inspect corners and print.</li>
+  <li><strong>Fixture fit.</strong> Put it on the actual shelf, hook or counter. Drawings do not show lips, brackets or price rails.</li>
+  <li><strong>Scan.</strong> Scan every barcode on the printed sample with a handheld scanner.</li>
 </ol>
-<p>Roughly seven weeks from brief to delivered stock, assuming no round trips. Build in two weeks of contingency for a first launch with a new retailer, because there almost always is one.</p>
+
+<h2>Planning for the store team</h2>
+<p>The people who put your product out are busy, and they have hundreds of other lines to handle. Packaging that is quick for them is packaging that gets put out properly.</p>
+<p>Print the product name and case count on at least two sides of the outer case, so it can be found in a stockroom stack. Make the tear line obvious, with a printed arrow at the start. Keep assembly to a few folds, with no loose parts that can go missing.</p>
+<p>Then ask one question at the sample stage: could a new staff member set this up without instructions? If not, simplify it before the run.</p>
+
+<h2>Planning the print</h2>
+<p>Shelf packs are read from a distance first. Plan the front panel around one product name and one reason to buy, readable from a few steps away.</p>
+<p>The print method follows the quantity and the artwork. Digital print suits runs below about 500 units and test markets. From about 500 units, offset or flexo is usually cheaper per piece. Photographic artwork on corrugated generally needs a laminated printed sheet. Our <a href="/resources/custom-box-printing-methods/">guide to box printing methods</a> covers where each one fits.</p>
+
+<h2>A planning calendar</h2>
+${specTable('From brief to delivered stock', ['Stage', 'What happens', 'What to protect'], [
+  ['<strong>Weeks 1–2</strong>', 'Spec sheet in, dieline drawn, structural sample made', 'Fixture measurements'],
+  ['<strong>Week 3</strong>', 'Sample tested on the fixture and approved', 'Partial-load and assembly tests'],
+  ['<strong>Weeks 3–4</strong>', 'Artwork built to the approved dieline', 'Compliance content'],
+  ['<strong>Week 5</strong>', 'Printed proof checked and signed off', 'Color and barcode scan'],
+  ['<strong>Weeks 6–7</strong>', 'Production and delivery', '7–10 business days after approval'],
+])}
+<p>That is about seven weeks with no round trips. For a first launch with a new retailer, plan nine. There is almost always one round trip, usually at the structural sample.</p>
 
 <h2>Versioning across a range</h2>
-<p>Keep the structure fixed and vary the print. One dieline means one tooling cost and one structural approval, with only artwork changing per variant. Where the product carries the branding, a plain box with a <a href="/product/cardboard-sleeve-packaging/">printed sleeve</a> is cheaper still.</p>`,
+<p>Keep the structure fixed and vary the print. One dieline means one tooling cost and one structural approval, with only artwork changing per variant.</p>
+<p>Seasonal and limited editions follow the same rule. Plan them as a print change on an approved structure and they skip the slowest stages of the calendar.</p>
+<p>Where the product carries its own branding, a plain carton with <a href="/product/cardboard-sleeve-packaging/">printed cardboard sleeve packaging</a> is cheaper still, because only the sleeve changes between versions.</p>`,
   faqs: [
-    { q: 'What does a retailer usually specify for shelf-ready packaging?', a: 'Case count, external case dimensions, tray height after opening, perforation position and type, front panel print area, and barcode placement and magnification. Most large retailers publish a spec sheet.' },
-    { q: 'How long does a counter display unit need to last?', a: 'Most promotional units are specified for a four to eight week cycle. Beyond that the board scuffs and the unit stops selling. For a full season, specify a heavier flute and a laminated surface.' },
-    { q: 'Can display units be assembled in store?', a: 'Yes, and for volume rollouts it is the sensible default because flat-packing cuts freight substantially. Complex units can be supplied part-assembled to reduce the steps a store colleague follows.' },
-    { q: 'Is litho lamination necessary?', a: 'If the artwork is photographic or a brand color must be exact, yes. If the design is bold flat color and simple type, direct flexo looks nearly as good for noticeably less.' },
-    { q: 'What is a euro slot?', a: 'The keyhole-shaped die cut that lets a pack hang on a peg hook. It needs reinforcement — an unreinforced slot tears within days of handling.' },
+    { q: 'What should I measure before designing retail packaging?', a: 'The shelf depth and the gap to the shelf above, peg length for hanging items, the counter space for till-side units, the number of facings on the planogram and the pallet pattern. Those numbers set the size limits before any artwork starts.' },
+    { q: 'How do I test a counter display before a rollout?', a: 'Load one sample fully, then remove stock until about a third remains and check it still stands. Have someone unfamiliar with it assemble it, ship one through the real route and put it on the actual fixture.' },
+    { q: 'Who is responsible for barcodes and compliance text?', a: 'The brand owner. The packaging supplier places the content where the retailer spec requires, but the barcode, net quantity, claims and any warnings should be checked before artwork begins.' },
     { q: 'How far ahead should I start a retail packaging project?', a: 'Around seven weeks from brief to delivered stock with no round trips, so plan nine for a first launch with a new retailer. The structural approval and the printed proof are the two stages worth protecting.' },
+    { q: 'Which print method suits a test market?', a: 'Digital print, for runs below about 500 units. It needs no plates, so a small trial batch stays affordable. Move to offset or flexo once volumes pass about 500 units.' },
+    { q: 'How do I keep costs down across a product range?', a: 'Approve one structure and change only the print between variants. That avoids new tooling and repeat structural approvals, and seasonal versions become a print change rather than a new project.' },
   ],
   faqHeading: 'Retail packaging questions',
   shop: [
@@ -246,6 +266,12 @@ export const recyclable: Resource = {
 <h3>Compostable</h3>
 <p>Specific and testable, but only against a named standard. Industrial composting reaches temperatures a home compost heap does not, so "industrially compostable" and "home compostable" are different claims and only one of them is easy to meet.</p>
 
+<h2>How a used box becomes a new one</h2>
+<p>Corrugated recycling is a simple process, and knowing it explains which finishes cause trouble.</p>
+<p>Collected boxes are baled and sent to a paper mill. There they are mixed with water and broken down into a pulp of loose fibers. Screens and cleaners pull out what is not fiber: tape, staples, labels and plastic film. The cleaned fiber is then formed into new liner and fluting.</p>
+<p>Anything that will not separate from the fiber in water is a problem. A coating that dissolves or breaks up is fine. A plastic film bonded to the surface is not, because it comes out in sheets and takes good fiber with it.</p>
+<p>Fibers also shorten a little each time they are recycled. That is why fresh fiber keeps entering the system, and why recycled board can look slightly different from virgin board.</p>
+
 <h2>What breaks recyclability</h2>
 ${specTable('Coatings and finishes against paper recycling', ['Finish', 'Effect on recycling', 'Alternative'], [
   ['<strong>Uncoated board</strong>', 'No effect — fully recyclable', '—'],
@@ -258,6 +284,16 @@ ${specTable('Coatings and finishes against paper recycling', ['Finish', 'Effect 
   ['<strong>Plastic windows</strong>', 'Should be removable by the consumer', 'Open die-cut aperture'],
 ])}
 
+<h2>Design choices that keep a box in the paper stream</h2>
+<ul>
+  <li><strong>Water-based inks</strong> instead of solvent inks. They print well on kraft and white board.</li>
+  <li><strong>Paper tape</strong> instead of plastic tape. Plastic tape is screened out at the mill, but paper tape simply pulps with the box.</li>
+  <li><strong>A corrugated insert</strong> instead of foam. The whole package then goes in one bin.</li>
+  <li><strong>An open cutout</strong> instead of a film window, where the product can be shown without a cover.</li>
+  <li><strong>Removable extras.</strong> Ribbons, magnets and metal fittings should come off by hand, and the box should say so.</li>
+  <li><strong>One material where possible.</strong> Every extra material is one more thing a customer has to separate.</li>
+</ul>
+
 <h2>Specifying honestly</h2>
 <ul>
   <li><strong>Say what the material is</strong> rather than making a blanket environmental claim. "Uncoated recycled kraft board" is checkable; "eco-friendly" is not.</li>
@@ -267,8 +303,34 @@ ${specTable('Coatings and finishes against paper recycling', ['Finish', 'Effect 
 </ul>
 <div class="scb-callout"><p><strong>The trade-off worth naming out loud:</strong> the coatings that make food packaging work are the same ones that make it hard to recycle. Choosing an uncoated box for a greasy product is not a sustainability win if it fails and the order is remade.</p></div>
 
+<h2>Check a claim before it goes on the box</h2>
+<p>In the US, the Federal Trade Commission's Green Guides explain how environmental marketing claims should be qualified. A short internal check keeps your wording on the right side of them.</p>
+<ol>
+  <li><strong>List every component.</strong> Board, ink, coating, window, tape, insert, ribbon and any magnets.</li>
+  <li><strong>Check each one against the paper stream.</strong> Mark anything that will not pulp with the board.</li>
+  <li><strong>Write the claim to match the result.</strong> If every part pulps, "recyclable" is fair. If one part does not, qualify the claim.</li>
+  <li><strong>Tell the customer what to remove.</strong> "Remove the window film before recycling" is honest and useful.</li>
+  <li><strong>Keep the paperwork.</strong> Hold the supplier's material details on file in case a customer or retailer asks.</li>
+</ol>
+
+<h2>Recycled board and box strength</h2>
+<p>Recycled board is graded the same way as virgin board. A recycled single wall box still reaches 32–40 ECT and carries packed weights up to about 30 lb. Double wall at 48 ECT covers about 30–65 lb.</p>
+<p>The difference shows on the surface. Recycled liners are usually darker and slightly less smooth, which affects fine print and pale colors more than bold artwork.</p>
+<p>If the print matters, a white outer liner over a recycled core keeps most of the recycled content and gives a cleaner face.</p>
+
+<h2>Food boxes and recycling</h2>
+<p>Food packaging is where recyclability gets hardest. Grease and moisture soak into plain board, and soiled board is often rejected by recycling programs.</p>
+<p>Start with the food, not the claim. Dry goods such as cookies, tea or cereal travel well in uncoated board, and the box stays easy to recycle. Oily or wet foods need a barrier. A water-based dispersion coating is the first option to test. A plastic coating is the last.</p>
+<p>Be careful with wording on any box that touches food. "Recyclable when clean and dry" is more honest than "recyclable" on a pizza box, because the soiled base often cannot be recycled.</p>
+
+<h2>Reducing material without changing it</h2>
+<p>The greenest board is the board you do not use. Three changes usually cut material before any swap is needed.</p>
+<p>Size each box to its contents so there is less board and less fill. Drop a grade only where the journey allows it, such as single wall for light parcels instead of double wall by habit. Replace loose fill with a small corrugated insert, which recycles with the box.</p>
+<p>Each of these also lowers freight cost, so the business case and the environmental case point the same way.</p>
+
 <h2>What we can supply</h2>
-<p><a href="/product/cardboard-recycled-kraft-boxes/">Recycled kraft boxes</a> use high recycled content with no coating. <a href="/product/cardboard-eco-friendly-compostable-boxes/">Compostable boxes</a> use uncoated food-grade board and water-based coatings suitable for industrial composting. Most of our standard corrugated range is recyclable as supplied, because plain board with water-based ink is the default rather than an upgrade.</p>`,
+<p>Our <a href="/product/cardboard-recycled-kraft-boxes/">uncoated recycled kraft cardboard boxes</a> use high recycled content with no coating. Compostable boxes use uncoated food-grade board and water-based coatings suitable for industrial composting.</p>
+<p>Most of the standard corrugated range is recyclable as supplied, because plain board with water-based ink is the default rather than an upgrade. Orders start at 100 boxes, from $0.20 a box, and our design team will flag any finish that would weaken a recycling claim before you approve the artwork.</p>`,
   faqs: [
     { q: 'Is laminated packaging recyclable?', a: 'Usually not straightforwardly. The plastic film has to separate from the fiber, and many facilities reject laminated board. If recyclability is a firm requirement, a water-based matte varnish gives a similar restrained look and stays in the paper stream.' },
     { q: 'Does recycled board perform as well as virgin?', a: 'For strength, yes — modern recycled liners reach the same ECT grades. What changes is surface brightness and print sharpness. A recycled inner with a virgin outer liner is a common compromise.' },

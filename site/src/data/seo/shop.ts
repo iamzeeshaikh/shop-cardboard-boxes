@@ -44,7 +44,7 @@ export const shopRoot: CategoryContent = {
     <li><strong>Made to order.</strong> Nothing here is stock. Every box is cut from a dieline built for your dimensions, so a non-standard size carries no premium.</li>
     <li><strong>From 100 units.</strong> A genuine minimum rather than a headline. Digital printing makes short runs viable at a sensible unit price.</li>
     <li><strong>Free dieline and artwork setup,</strong> including a print-ready proof before production starts.</li>
-    <li><strong>8–10 business days</strong> from artwork approval, with delivery included anywhere in the United States.</li>
+    <li><strong>7–10 business days</strong> from artwork approval, with delivery included anywhere in the United States.</li>
     <li><strong>Pricing from $0.30 per piece,</strong> falling with volume. Board grade, printing and quantity drive the rest.</li>
   </ul>
   ${linkRow([
@@ -60,7 +60,7 @@ export const shopRoot: CategoryContent = {
   faqs: [
     { q: 'Do you stock any of these boxes?', a: 'No. Everything is produced to order against a dieline built for your dimensions. That is why a custom size costs the same as a standard one at the same board grade, and why lead time is production time rather than picking time.' },
     { q: 'What is the minimum order?', a: '100 boxes. Digital printing carries no plate cost at that quantity, so a short run stays economic. The per-unit price is higher than at 2,500 because setup is spread over fewer pieces.' },
-    { q: 'How long does an order take?', a: '8–10 business days from artwork approval, with delivery included anywhere in the United States. Rigid boxes and specialist finishes such as foil stamping add a few days.' },
+    { q: 'How long does an order take?', a: '7–10 business days from artwork approval, with delivery included anywhere in the United States. Rigid boxes and specialist finishes such as foil stamping add a few days.' },
     { q: 'Can I order a box that is not in this catalog?', a: 'Yes. The catalog covers the structures we are asked for most, not every dieline we can cut. Describe what you need and we will build it.' },
     { q: 'Is the $0.30 price per box or per order?', a: 'Per piece, and it is a starting point rather than a fixed price. Board grade, size, printing and quantity all move it, and volume moves it down.' },
     { q: 'Do you supply samples?', a: 'Yes. A plain structural sample confirms the fit and the board feel. A printed sample is possible on digital presses, which is worth it when color accuracy matters to a launch.' },

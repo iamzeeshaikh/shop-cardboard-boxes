@@ -24,7 +24,7 @@ export const shipping: CategoryContent = {
     facts: [
       { label: 'From', value: '$0.30 / piece' },
       { label: 'Minimum order', value: '100 boxes' },
-      { label: 'Production', value: '8–10 business days' },
+      { label: 'Production', value: '7–10 business days' },
       { label: 'Shipping', value: 'Free across the US' },
     ],
     productIds: [2996, 2997, 2255, 2226, 2227, 2228, 3179, 2217, 2218, 2219, 2245, 3206, 3207, 3210, 3186, 3185, 2985, 3205, 3211, 2998],
@@ -90,7 +90,7 @@ export const shipping: CategoryContent = {
     { q: 'Can boxes be delivered directly to a third-party fulfillment center?', a: 'Yes. Give us the receiving address, any booking reference and the pallet or carton labeling the site requires, and the shipment goes straight there.' },
     { q: 'How many boxes fit on a pallet?', a: 'Flat-packed, several hundred to a few thousand depending on size and board. We confirm the pallet count and shipment dimensions on every quote so you can plan receiving and storage before you order.' },
     { q: 'Do you supply void fill or tape as well?', a: 'Our range is the boxes themselves. Where a box is tight enough to need no void fill we will say so, because a fitted box plus an insert is usually cheaper than a loose box plus filler.' },
-    { q: 'What lead time applies to shipping boxes?', a: 'Production and delivery run 8–10 business days. Plain unprinted stock in common sizes is the fastest; custom dielines and printed boxes sit at the longer end.' },
+    { q: 'What lead time applies to shipping boxes?', a: 'Production and delivery run 7–10 business days. Plain unprinted stock in common sizes is the fastest; custom dielines and printed boxes sit at the longer end.' },
   ],
 };
 
@@ -111,8 +111,8 @@ export const retailDisplay: CategoryContent = {
     ],
     productIds: [3217, 3218, 3220, 3222, 3223, 3204, 2246, 3202, 2286, 2276, 2984, 3130, 3216, 3164, 2241, 2988],
   },
-  intro: `<p class="scb-lede">Retail packaging is judged twice. Once by a buyer deciding whether it fits their planogram and how fast staff can put it out, and once by a shopper who gives it about three seconds.</p>
-<p>The formats here are built for both readings — a case that opens into a display in one movement, and a printed face that still reads from a few feet away.</p>`,
+  intro: `<p class="scb-lede">Printed corrugated packaging for products that sell from a shelf, a peg or a counter. Every format here ships flat, protects stock on the way to the store and then does a merchandising job once it is opened.</p>
+<p>Orders start at 100 units, design support is free, and production takes 7–10 business days after artwork approval.</p>`,
   quote: {
     heading: 'Brief us on a retail rollout',
     note: 'Tell us the retailer, the shelf or counter dimensions and the case quantity. We will come back with a structure that fits the fixture.',
@@ -121,46 +121,42 @@ export const retailDisplay: CategoryContent = {
   },
   sections: `
 <section class="scb-section scb-tinted">
-  <h2>Shelf-ready packaging, and why buyers ask for it</h2>
-  <p>Shelf-ready packaging is a transit case designed to become the shelf presentation. A perforated tear strip removes the top and front, and what remains is a printed tray the staff member pushes straight onto the fixture. The retailer's interest is labor: a case that goes out in one movement instead of unpacking twelve units individually.</p>
-  <p>The specification usually comes from the retailer rather than from you — case count, tray height, front panel print area and the position of the perforation are all typically fixed. Send us the spec sheet and we will build to it. <a href="/product/cardboard-shelf-ready-packaging/">Shelf-ready packaging</a> is the starting point, and <a href="/resources/retail-packaging-guide/">the retail packaging guide</a> covers how the requirements are usually written.</p>
+  <h2>Shelf-ready cases</h2>
+  <p>A shelf-ready case arrives at the store as a sealed transit carton. Staff tear along a perforated line, lift away the top and front, and slide the printed base straight onto the shelf. No unpacking unit by unit.</p>
+  <p>The same carton protects stock on the truck and in the stockroom, so it needs real stacking strength as well as a clean printed face. We size the board to the case weight and the pallet height, then print the front panel the shopper sees.</p>
+  <p>We build each case to the retailer's specification: units per case, outer size, tray height and tear-line position. Order <a href="/product/cardboard-shelf-ready-packaging/">shelf-ready cardboard packaging cases</a> in plain kraft or fully printed board.</p>
 </section>
 
 <section class="scb-section">
-  <h2>Display formats and where each one earns its place</h2>
-  ${specTable('Display formats compared', ['Format', 'Where it sits', 'Typical run', 'Board'], [
-    ['<a href="/product/cardboard-counter-display-units/"><strong>Counter display unit</strong></a>', 'Beside a till, impulse purchase', '250–5,000', 'E or B flute, printed'],
-    ['<a href="/product/cardboard-pop-display-boxes/"><strong>POP display box</strong></a>', 'Aisle end or promotional space', '250–2,500', 'B flute, litho-laminated'],
-    ['<a href="/product/cardboard-hanging-display-packaging/"><strong>Hanging pack</strong></a>', 'Peg hook or slat wall', '500+', 'Card with a reinforced euro slot'],
-    ['<a href="/product/cardboard-retail-display-trays/"><strong>Display tray</strong></a>', 'Shelf, stacked or standalone', '500+', 'B flute corrugated'],
-    ['<a href="/product/cardboard-display-window-boxes/"><strong>Window box</strong></a>', 'Shelf, product visible', '250+', 'Folding carton with PET film'],
+  <h2>Which display format to order</h2>
+  ${specTable('Retail and display formats', ['Format', 'What it is for', 'Usual order size', 'Board'], [
+    ['<strong>Counter display unit</strong>', 'Impulse lines beside the register', '250–5,000', 'E or B flute, printed'],
+    ['<strong>POP display box</strong>', 'Promotions at aisle ends', '250–2,500', 'B flute, laminated print'],
+    ['<strong>Hanging pack</strong>', 'Small items on peg hooks', '500+', 'Card with a reinforced hang slot'],
+    ['<strong>Display tray</strong>', 'Stacked shelf stock that faces forward', '500+', 'B flute corrugated'],
+    ['<strong>Window box</strong>', 'Products the shopper wants to see', '250+', 'Folding carton with a clear window'],
   ])}
-  <div class="scb-callout"><p><strong>The detail that fails most often:</strong> a counter unit that will not stay upright once it is half empty. If the unit relies on the product for rigidity, it collapses at exactly the moment it is working. Ask for a structural sample loaded to 30% and see what happens.</p></div>
+  <p>Most counter units are bought for a promotional cycle of a few weeks. For something that must last a full season, ask for a heavier flute and a protective finish. Browse our <a href="/product/cardboard-counter-display-units/">printed cardboard counter display units</a> for till-side lines.</p>
 </section>
 
 <section class="scb-section">
-  <h2>Printing for retail</h2>
-  <p>Corrugated board is not a smooth surface, and fluting shows through under solid color. There are two ways round it. Direct flexo printing on the corrugated liner is cheaper and suits bold, simple artwork. Litho lamination — printing a paper sheet offset and bonding it to the board — costs more and gives you photographic quality. For anything that will sit in a national retailer, litho lamination is usually the expectation.</p>
-  <p>Where the product itself carries the branding, a plain outer with <a href="/product/cardboard-sleeve-packaging/">printed sleeve packaging</a> or a <a href="/product/cardboard-sticker-packaging-boxes/">sticker-applied finish</a> keeps versioning cheap across a range.</p>
-  ${linkRow([
-    { path: '/product-category/cosmetic-and-gift-cardboard-boxes/', label: 'Cosmetic and gift boxes' },
-    { path: '/product-category/cardboard-boxes-for-specific-uses/', label: 'Boxes for specific uses' },
-    { path: '/resources/custom-box-printing-methods/', label: 'Printing methods compared' },
-    { path: '/resources/retail-packaging-guide/', label: 'Retail packaging guide' },
-  ])}
+  <h2>Ordering for a store rollout</h2>
+  <p>Send the retailer's spec sheet, the product size and the store count. A quote usually comes back within one business day. Our team draws the dieline and sets up your artwork free, then sends a structural sample to check on the real fixture before the full run.</p>
+  <p>Small brands ordering for a few local stores get the same service as national rollouts. Start with 100 units, check them on the shelf, and reorder the same structure with updated print when the line sells. Digital print suits those first short runs; from about 500 units, offset or flexo usually lowers the price per piece.</p>
+  <p>Units ship flat with free US delivery and an assembly sheet for store staff. Before you brief us, our <a href="/resources/retail-packaging-guide/">retail packaging planning guide</a> lists what to measure and test.</p>
 </section>`,
   faqHeading: 'Retail and display packaging questions',
   ctaHeading: 'Brief us on a retail rollout',
   ctaBody: 'Send the retailer specification, the fixture dimensions and the store count. We will build the structure and price the delivery.',
   faqs: [
-    { q: 'What does a retailer usually specify for shelf-ready packaging?', a: 'Case count, external case dimensions to fit the fixture, tray height after opening, the position and type of perforation, and the printable area on the front face. Most large retailers publish a spec sheet — send it over and we build to it.' },
-    { q: 'How long does a counter display unit need to last?', a: 'Most promotional counter units are specified for a four to eight week cycle. Beyond that the board scuffs and the unit stops selling. If you need it to last a season, ask for a heavier flute and a laminated surface.' },
-    { q: 'Can display units ship flat and be assembled in store?', a: 'Yes, and for anything shipped in volume it is the sensible default. Flat-packed units with a clear assembly sequence cut freight substantially. Complex units can be supplied part-assembled to reduce the steps a store colleague has to follow.' },
-    { q: 'Is litho lamination worth the extra cost?', a: 'If the artwork is photographic or your brand color has to be exact, yes. If the design is bold, flat color and simple type, direct flexo printing looks nearly as good for noticeably less.' },
-    { q: 'What is a euro slot and do I need one?', a: 'A euro slot is the keyhole-shaped die cut that lets a pack hang on a peg hook. You need it if the product will be merchandised on a peg wall. It needs reinforcement — an unreinforced slot tears within days of handling.' },
-    { q: 'Can one structure carry several product variants?', a: 'Yes. A single dieline with versioned print is the standard approach across a range. Keeping the structure fixed means one tooling cost and one approval cycle, with only the artwork changing per variant.' },
-    { q: 'Do you produce the retailer\'s barcode and compliance panel?', a: 'We print what you supply. Send the barcode at the correct magnification along with any compliance text, and it is placed on the dieline in the position the retailer requires.' },
-    { q: 'What quantities do retail rollouts usually run at?', a: 'Counter and POP units commonly run 250–5,000. Shelf-ready cases run much higher because they scale with product volume. Both are quoted per unit at the volume you actually need rather than to a fixed price break.' },
+    { q: 'What do I need to send for a shelf-ready quote?', a: 'The retailer specification if you have one, the product dimensions and the units per case. If there is no spec sheet yet, send the shelf depth and height and we will propose a case size.' },
+    { q: 'What is the minimum order for display packaging?', a: 'One hundred units. Counter and POP units commonly run from 250 to a few thousand; shelf-ready cases usually run higher because they follow product volume.' },
+    { q: 'Do display units arrive assembled?', a: 'No. They ship flat to save freight and come with a simple assembly sheet. Larger units can be supplied part-built so store staff have fewer steps.' },
+    { q: 'Which print finish should I choose for a counter unit?', a: 'A laminated printed sheet for photographic artwork or an exact brand color. Direct print on the corrugated liner for bold flat colors and simple type, at a lower cost.' },
+    { q: 'Can hanging packs carry a hang slot?', a: 'Yes. We die-cut a reinforced slot sized for standard peg hooks, so the pack hangs level and does not tear after repeated handling.' },
+    { q: 'Can several products share one display structure?', a: 'Yes. We keep one approved dieline and print a different design for each variant, so you pay for one structure and one approval.' },
+    { q: 'Do you print barcodes and compliance text?', a: 'We print exactly what you supply. Send the barcode at the size the retailer asks for, plus any required text, and we place it where the spec requires.' },
+    { q: 'How long does a retail order take?', a: 'Production takes 7–10 business days after artwork approval, then shipping. Allow extra time for the structural sample on a first order.' },
   ],
 };
 
