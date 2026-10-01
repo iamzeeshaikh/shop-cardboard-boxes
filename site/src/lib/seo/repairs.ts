@@ -23,7 +23,15 @@ for (const route of routeIndex) {
  * HTML rather than by editing the recovered snapshot, so the original capture stays
  * intact as the reference for what the live site used to do.
  */
-const ALCOHOL_WORDING: Record<string, [string, string][]> = {
+/**
+ * Per-page rewording of recovered copy: alcohol references (owner, 2026-09-28) and a
+ * price range that contradicted the product's own listed price (owner, 2026-10-01).
+ * Applied to the visible page and, through rewordText, to the FAQ schema built from it.
+ */
+const PAGE_WORDING: Record<string, [string, string][]> = {
+  '/product/double-wall-cardboard-boxes/': [
+    ['prices range between $0.85 to $2.50 per unit', 'prices range between $0.20 to $2.50 per unit'],
+  ],
   '/product/cardboard-boxes-for-bottles/': [
     ['packaging wine, cosmetics, sauces, or essential oils', 'packaging cosmetics, sauces, juices or essential oils'],
     ['Wine, Beer, Spirits, Beverages', 'Juices, Sauces, Oils, Beverages'],
@@ -41,6 +49,13 @@ const ALCOHOL_WORDING: Record<string, [string, string][]> = {
     ['Wine, juice, or wellness drinks', 'Juice or wellness drinks'],
   ],
 };
+
+/** Apply this page's rewording to any text taken from its recovered copy. */
+export function rewordText(path: string, text: string): string {
+  let result = text;
+  for (const [from, to] of PAGE_WORDING[path] ?? []) result = result.split(from).join(to);
+  return result;
+}
 
 export function repairContent(path: string, html: string): string {
   if (PROTECTED_PATHS.has(path)) return html;
@@ -157,7 +172,7 @@ export function repairContent(path: string, html: string): string {
   // product go, and the recovered product copy that named wine, beer or spirits is
   // reworded to the non-alcohol uses the same boxes are sold for.
   result = stripRetiredCards(result);
-  for (const [from, to] of ALCOHOL_WORDING[path] ?? []) result = result.split(from).join(to);
+  result = rewordText(path, result);
 
   return result;
 }

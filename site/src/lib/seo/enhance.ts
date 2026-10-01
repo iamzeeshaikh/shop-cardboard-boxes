@@ -12,7 +12,7 @@ import { LOCATIONS } from '../../data/seo/locations';
 import { usSpellingHtml, usSpellingText } from './us-spelling';
 import { extractProductFaqs } from './extract';
 import { upgradeImages, webpFor } from './images';
-import { repairContent } from './repairs';
+import { repairContent, rewordText } from './repairs';
 import { RETIRED_PRODUCTS } from './retired';
 import { quoteForm, cta, linkRow, productCards } from './blocks';
 import { configurator } from './configurator';
@@ -167,7 +167,8 @@ function enhanceProduct(snapshot: Snapshot): Snapshot {
     { name: product.title, path: snapshot.path },
   ];
 
-  const faqs = extractProductFaqs(snapshot.contentHtml);
+  // FAQ schema must say what the visible FAQ says, so it gets the same rewording.
+  const faqs = extractProductFaqs(snapshot.contentHtml).map((faq) => ({ ...faq, q: rewordText(snapshot.path, faq.q), a: rewordText(snapshot.path, faq.a) }));
   const extras = PRODUCT_EXTRAS[snapshot.path];
   const resourceLinks = extras?.resources ?? RESOURCE_LINKS_BY_CATEGORY[category?.slug ?? ''] ?? [];
 
