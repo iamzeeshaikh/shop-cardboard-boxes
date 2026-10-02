@@ -2220,66 +2220,6 @@
     ]
   },
   {
-    "id": 4001,
-    "merchantId": "gla_4001",
-    "title": "Cardboard Advent Calendar Boxes",
-    "path": "/product/cardboard-advent-calendar-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/advent-calendar-boxes-1.jpg",
-    "imageAlt": "Cardboard Advent Calendar Boxes",
-    "categories": [
-      "Cosmetic and Gift Cardboard Boxes"
-    ]
-  },
-  {
-    "id": 4002,
-    "merchantId": "gla_4002",
-    "title": "Cardboard Cereal Boxes",
-    "path": "/product/cardboard-cereal-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/cereal-boxes-1.jpg",
-    "imageAlt": "Cardboard Cereal Boxes",
-    "categories": [
-      "Food-Related Cardboard Boxes"
-    ]
-  },
-  {
-    "id": 4003,
-    "merchantId": "gla_4003",
-    "title": "Cardboard Blind Boxes",
-    "path": "/product/cardboard-blind-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/blind-boxes-1.jpg",
-    "imageAlt": "Cardboard Blind Boxes",
-    "categories": [
-      "Cardboard Boxes By Functionality"
-    ]
-  },
-  {
-    "id": 4004,
-    "merchantId": "gla_4004",
-    "title": "Cardboard Press-On Nail Boxes",
-    "path": "/product/cardboard-press-on-nail-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/press-on-nail-boxes-1.jpg",
-    "imageAlt": "Cardboard Press-On Nail Boxes",
-    "categories": [
-      "Cosmetic and Gift Cardboard Boxes"
-    ]
-  },
-  {
-    "id": 4005,
-    "merchantId": "gla_4005",
-    "title": "Cardboard Cowboy Hat Boxes",
-    "path": "/product/cardboard-cowboy-hat-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/cowboy-hat-boxes-1.jpg",
-    "imageAlt": "Cardboard Cowboy Hat Boxes",
-    "categories": [
-      "Cardboard Boxes For Specific Uses"
-    ]
-  },
-  {
     "id": 4006,
     "merchantId": "gla_4006",
     "title": "Cardboard Board Game Boxes",
@@ -2292,73 +2232,13 @@
     ]
   },
   {
-    "id": 4007,
-    "merchantId": "gla_4007",
-    "title": "Cardboard Spice Gift Boxes",
-    "path": "/product/cardboard-spice-gift-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/spice-gift-boxes-1.jpg",
-    "imageAlt": "Cardboard Spice Gift Boxes",
-    "categories": [
-      "Food-Related Cardboard Boxes"
-    ]
-  },
-  {
-    "id": 4008,
-    "merchantId": "gla_4008",
-    "title": "Cardboard Scarf Boxes",
-    "path": "/product/cardboard-scarf-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/scarf-boxes-1.jpg",
-    "imageAlt": "Cardboard Scarf Boxes",
-    "categories": [
-      "Cosmetic and Gift Cardboard Boxes"
-    ]
-  },
-  {
     "id": 4009,
     "merchantId": "gla_4009",
     "title": "Cardboard Action Figure Packaging",
     "path": "/product/cardboard-action-figure-packaging/",
     "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/action-figure-packaging-1.jpg",
+    "image": "/wp-content/uploads/2026/10/action-figure-packaging-2.jpg",
     "imageAlt": "Cardboard Action Figure Packaging",
-    "categories": [
-      "Cardboard Boxes By Functionality"
-    ]
-  },
-  {
-    "id": 4010,
-    "merchantId": "gla_4010",
-    "title": "Cardboard Match Boxes",
-    "path": "/product/cardboard-match-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/match-boxes-1.jpg",
-    "imageAlt": "Cardboard Match Boxes",
-    "categories": [
-      "Cardboard Boxes By Functionality"
-    ]
-  },
-  {
-    "id": 4011,
-    "merchantId": "gla_4011",
-    "title": "Cardboard Tissue Boxes",
-    "path": "/product/cardboard-tissue-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/tissue-boxes-1.jpg",
-    "imageAlt": "Cardboard Tissue Boxes",
-    "categories": [
-      "Cardboard Boxes For Specific Uses"
-    ]
-  },
-  {
-    "id": 4012,
-    "merchantId": "gla_4012",
-    "title": "Cardboard Belly Band Packaging",
-    "path": "/product/cardboard-belly-band-packaging/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/belly-band-packaging-1.jpg",
-    "imageAlt": "Cardboard Belly Band Packaging",
     "categories": [
       "Cardboard Boxes By Functionality"
     ]
@@ -2373,42 +2253,6 @@
     "imageAlt": "Cardboard Underwear Packaging",
     "categories": [
       "Cardboard Boxes For Specific Uses"
-    ]
-  },
-  {
-    "id": 4014,
-    "merchantId": "gla_4014",
-    "title": "Cardboard Eyelash Boxes",
-    "path": "/product/cardboard-eyelash-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/eyelash-boxes-1.jpg",
-    "imageAlt": "Cardboard Eyelash Boxes",
-    "categories": [
-      "Cosmetic and Gift Cardboard Boxes"
-    ]
-  },
-  {
-    "id": 4015,
-    "merchantId": "gla_4015",
-    "title": "Cardboard Sock Packaging",
-    "path": "/product/cardboard-sock-packaging/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/sock-packaging-1.jpg",
-    "imageAlt": "Cardboard Sock Packaging",
-    "categories": [
-      "Cardboard Boxes For Specific Uses"
-    ]
-  },
-  {
-    "id": 4016,
-    "merchantId": "gla_4016",
-    "title": "Cardboard Scrunchie Packaging",
-    "path": "/product/cardboard-scrunchie-packaging/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/scrunchie-packaging-1.jpg",
-    "imageAlt": "Cardboard Scrunchie Packaging",
-    "categories": [
-      "Cosmetic and Gift Cardboard Boxes"
     ]
   },
   {
@@ -2429,32 +2273,8 @@
     "title": "Cardboard Hot Dog Boxes",
     "path": "/product/cardboard-hot-dog-boxes/",
     "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/hot-dog-boxes-1.jpg",
+    "image": "/wp-content/uploads/2026/10/hot-dog-boxes-2.jpg",
     "imageAlt": "Cardboard Hot Dog Boxes",
-    "categories": [
-      "Food-Related Cardboard Boxes"
-    ]
-  },
-  {
-    "id": 4019,
-    "merchantId": "gla_4019",
-    "title": "Cardboard Shirt Boxes",
-    "path": "/product/cardboard-shirt-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/shirt-boxes-1.jpg",
-    "imageAlt": "Cardboard Shirt Boxes",
-    "categories": [
-      "Cardboard Boxes For Specific Uses"
-    ]
-  },
-  {
-    "id": 4020,
-    "merchantId": "gla_4020",
-    "title": "Cardboard Cake Boxes",
-    "path": "/product/cardboard-cake-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/cake-boxes-1.jpg",
-    "imageAlt": "Cardboard Cake Boxes",
     "categories": [
       "Food-Related Cardboard Boxes"
     ]
@@ -2465,7 +2285,7 @@
     "title": "Cardboard Ice Cream Boxes",
     "path": "/product/cardboard-ice-cream-boxes/",
     "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/ice-cream-boxes-1.jpg",
+    "image": "/wp-content/uploads/2026/10/ice-cream-boxes-2.jpg",
     "imageAlt": "Cardboard Ice Cream Boxes",
     "categories": [
       "Food-Related Cardboard Boxes"
@@ -2477,34 +2297,10 @@
     "title": "Cardboard Bath Bomb Boxes",
     "path": "/product/cardboard-bath-bomb-boxes/",
     "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/bath-bomb-boxes-1.jpg",
+    "image": "/wp-content/uploads/2026/10/bath-bomb-boxes-2.jpg",
     "imageAlt": "Cardboard Bath Bomb Boxes",
     "categories": [
       "Cosmetic and Gift Cardboard Boxes"
-    ]
-  },
-  {
-    "id": 4023,
-    "merchantId": "gla_4023",
-    "title": "Cardboard Mug Boxes",
-    "path": "/product/cardboard-mug-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/mug-boxes-1.jpg",
-    "imageAlt": "Cardboard Mug Boxes",
-    "categories": [
-      "Cosmetic and Gift Cardboard Boxes"
-    ]
-  },
-  {
-    "id": 4024,
-    "merchantId": "gla_4024",
-    "title": "Cardboard Peptide Boxes",
-    "path": "/product/cardboard-peptide-boxes/",
-    "price": "0.2",
-    "image": "/wp-content/uploads/2026/10/peptide-boxes-1.jpg",
-    "imageAlt": "Cardboard Peptide Boxes",
-    "categories": [
-      "Cardboard Boxes By Functionality"
     ]
   }
 ]
