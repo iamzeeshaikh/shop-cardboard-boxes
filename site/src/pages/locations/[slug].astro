@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { toSnapshot } from '../../lib/seo/chrome';
 import { locationBySlug, LOCATIONS } from '../../data/seo/locations';
-import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from '../../lib/seo/util';
+import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs, withExtraFaqs } from '../../lib/seo/util';
 import { quoteForm, cta, productCards } from '../../lib/seo/blocks';
 import { upgradeImages } from '../../lib/seo/images';
 import { resourceBySlug } from '../../data/seo/resources';
@@ -156,7 +156,7 @@ const contentHtml = `<div class="site-content">
   </div>
   ${body}
   ${productsBlock}
-  ${faqHtml(location.faqs, location.faqHeading)}
+  ${faqHtml(withExtraFaqs(path, location.faqs), location.faqHeading)}
   ${onward}
   ${cfgBlock}
   ${nearby}
@@ -174,7 +174,7 @@ const snapshot = toSnapshot({
   // location, and claiming one would be a fabrication.
   jsonLd: [
     breadcrumbJsonLd(crumbs),
-    faqJsonLd(location.faqs, path),
+    faqJsonLd(withExtraFaqs(path, location.faqs), path),
     JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'WebPage',

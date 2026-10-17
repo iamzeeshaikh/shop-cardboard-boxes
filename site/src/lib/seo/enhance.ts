@@ -18,7 +18,7 @@ import { NEW_PRODUCTS, newProductByPath } from '../../data/seo/new-products';
 import { quoteForm, cta, linkRow, productCards } from './blocks';
 import { configurator } from './configurator';
 import searchIndex from '../../../public/product-search.json';
-import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from './util';
+import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs, withExtraFaqs, extraFaqsFor } from './util';
 import type { Crumb } from './util';
 
 const HOME: Crumb = { name: 'Home', path: '/' };
@@ -119,7 +119,7 @@ function enhanceCategory(snapshot: Snapshot): Snapshot {
     if (additions.length) {
       html += `<div class="scb-append"><section class="scb-section"><h2>${content.path === '/products/' ? 'Newly added box styles' : 'New in this collection'}</h2><p class="scb-lede">Recently added styles, each made to order in your size from $0.20 a box with a 100-box minimum.</p>${productCards(cardsFor(additions.map((product) => product.path)), 4)}</section></div>`;
     }
-    html += `<div class="scb-append">${content.sections}${faqHtml(content.faqs, content.faqHeading, content.faqIntro)}${cta(
+    html += `<div class="scb-append">${content.sections}${faqHtml(withExtraFaqs(content.path, content.faqs), content.faqHeading, content.faqIntro)}${cta(
       content.ctaHeading,
       esc(content.ctaBody),
       [{ path: '/contact-us/', label: 'Request a quote' }, { path: '/design-your-box/', label: 'Design your box', kind: 'ghost' }],
@@ -134,7 +134,7 @@ function enhanceCategory(snapshot: Snapshot): Snapshot {
 
   const jsonLd = [...snapshot.jsonLd, breadcrumbJsonLd(crumbs)];
   if (page === 1) {
-    jsonLd.push(faqJsonLd(content.faqs, content.path));
+    jsonLd.push(faqJsonLd(withExtraFaqs(content.path, content.faqs), content.path));
     jsonLd.push(JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
@@ -230,7 +230,10 @@ function enhanceProduct(snapshot: Snapshot): Snapshot {
     // A section in the words people search with, where the recovered copy never uses them.
     const extra = PRODUCT_SECTIONS[snapshot.path];
     const searchSection = extra ? `<section class="scb-section scb-product-extra"><h2>${esc(extra.h2)}</h2>${extra.html}</section>` : '';
-    if (closeAt > 0) html = html.slice(0, closeAt) + searchSection + cfgBlock + html.slice(closeAt);
+    // Questions added after the recovered FAQ tab, so the page reaches ten.
+    const moreFaqs = extraFaqsFor(snapshot.path).filter((faq) => !faqs.some((f) => f.q.trim().toLowerCase() === faq.q.trim().toLowerCase()));
+    const moreFaqBlock = moreFaqs.length ? faqHtml(moreFaqs, `More questions about ${product.title.toLowerCase()}`) : '';
+    if (closeAt > 0) html = html.slice(0, closeAt) + moreFaqBlock + searchSection + cfgBlock + html.slice(closeAt);
   }
 
   const locationLinks = (locationsByProduct.get(snapshot.path) ?? []).slice(0, 6);
@@ -248,7 +251,8 @@ function enhanceProduct(snapshot: Snapshot): Snapshot {
   </section></div>`;
 
   const jsonLd = [...snapshot.jsonLd, breadcrumbJsonLd(crumbs)];
-  if (faqs.length) jsonLd.push(faqJsonLd(faqs, snapshot.path));
+  const allFaqs = withExtraFaqs(snapshot.path, faqs);
+  if (allFaqs.length) jsonLd.push(faqJsonLd(allFaqs, snapshot.path));
 
   const override = META_OVERRIDES[snapshot.path];
   // The first product photo is the largest contentful paint on these pages.
@@ -288,7 +292,7 @@ function enhanceGeneric(snapshot: Snapshot): Snapshot {
   // A visible FAQ section and its FAQPage schema, built from the same list so the two
   // cannot disagree.
   const pageFaqs = PAGE_FAQS[snapshot.path];
-  const extraHtml = `${PAGE_APPENDS[snapshot.path] ?? ''}${pageFaqs ? faqHtml(pageFaqs.faqs, pageFaqs.heading) : ''}`;
+  const extraHtml = `${PAGE_APPENDS[snapshot.path] ?? ''}${pageFaqs ? faqHtml(withExtraFaqs(snapshot.path, pageFaqs.faqs), pageFaqs.heading) : ''}`;
   if (extraHtml) {
     // On a blog post, keep the additions inside the article, ahead of the post
     // navigation, related posts and comment form. Other pages take them at the end.
@@ -296,7 +300,7 @@ function enhanceGeneric(snapshot: Snapshot): Snapshot {
     const articleEnd = html.indexOf('</article><!-- #post-## -->');
     html = articleEnd >= 0 ? html.slice(0, articleEnd) + block + html.slice(articleEnd) : html + block;
   }
-  if (pageFaqs) jsonLd.push(faqJsonLd(pageFaqs.faqs, snapshot.path));
+  if (pageFaqs) jsonLd.push(faqJsonLd(withExtraFaqs(snapshot.path, pageFaqs.faqs), snapshot.path));
 
   return {
     ...snapshot,

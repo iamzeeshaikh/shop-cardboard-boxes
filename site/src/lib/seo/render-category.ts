@@ -4,7 +4,7 @@ import { toSnapshot } from './chrome';
 import type { Snapshot } from '../snapshots';
 import { quoteForm, cta, productCards } from './blocks';
 import { upgradeImages, webpFor } from './images';
-import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from './util';
+import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs, withExtraFaqs } from './util';
 
 interface SearchRecord { id: number; title: string; path: string; image: string; imageAlt: string }
 const byId = new Map((searchIndex as SearchRecord[]).map((record) => [record.id, record]));
@@ -57,7 +57,7 @@ export function renderNewCategory(content: CategoryContent): Snapshot {
     ${productCards(products)}
   </section>
   ${content.sections}
-  ${faqHtml(content.faqs, content.faqHeading, content.faqIntro)}
+  ${faqHtml(withExtraFaqs(content.path, content.faqs), content.faqHeading, content.faqIntro)}
   ${cta(
     content.ctaHeading,
     esc(content.ctaBody),
@@ -67,7 +67,7 @@ export function renderNewCategory(content: CategoryContent): Snapshot {
 
   const jsonLd = [
     breadcrumbJsonLd(content.crumbs),
-    faqJsonLd(content.faqs, content.path),
+    faqJsonLd(withExtraFaqs(content.path, content.faqs), content.path),
     JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',

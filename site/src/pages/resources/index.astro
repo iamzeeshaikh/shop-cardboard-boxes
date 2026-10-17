@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { toSnapshot } from '../../lib/seo/chrome';
 import { RESOURCES, RESOURCE_TOPICS } from '../../data/seo/resources';
-import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from '../../lib/seo/util';
+import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs, withExtraFaqs } from '../../lib/seo/util';
 import { cta, linkRow, specTable } from '../../lib/seo/blocks';
 import type { Resource } from '../../data/seo/resources';
 
@@ -112,7 +112,7 @@ const contentHtml = `<div class="site-content">
       { path: '/products/', label: 'All 186 box styles' },
     ])}
   </section>
-  ${faqHtml(HUB_FAQS, 'About these guides')}
+  ${faqHtml(withExtraFaqs('/resources/', HUB_FAQS), 'About these guides')}
   ${cta('Still not sure what to specify?', 'Send the product dimensions and roughly what you ship. We will recommend a box, a board grade and a quantity that makes sense — before you commit to anything.', [{ path: '/contact-us/', label: 'Ask a packaging specialist' }, { path: '/design-your-box/', label: 'Design your box', kind: 'ghost' }])}
 </div>`;
 
@@ -124,7 +124,7 @@ const snapshot = toSnapshot({
   bodyClass: 'scb-resource-hub',
   jsonLd: [
     breadcrumbJsonLd(crumbs),
-    faqJsonLd(HUB_FAQS, '/resources/'),
+    faqJsonLd(withExtraFaqs('/resources/', HUB_FAQS), '/resources/'),
     JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',

@@ -1,3 +1,4 @@
+import extraFaqData from '../../data/seo/extra-faqs.json';
 export const SITE = 'https://shopcardboardboxes.com';
 
 /** Absolute URL for an internal path. */
@@ -44,6 +45,19 @@ export const breadcrumbJsonLd = (crumbs: Crumb[]): string => JSON.stringify({
 });
 
 export interface Faq { q: string; a: string }
+
+/**
+ * Extra questions written so every indexable page carries at least ten FAQs
+ * (src/data/seo/extra-faqs.json, keyed by path). Every renderer passes its own
+ * list through withExtraFaqs() for both the visible block and the FAQPage
+ * node, so the two always match. Duplicates by question text are dropped.
+ */
+const EXTRA_FAQS = extraFaqData as Record<string, { faqs: Faq[] }>;
+export const extraFaqsFor = (path: string): Faq[] => EXTRA_FAQS[path]?.faqs ?? [];
+export const withExtraFaqs = (path: string, faqs: Faq[]): Faq[] => {
+  const seen = new Set(faqs.map((faq) => faq.q.trim().toLowerCase()));
+  return [...faqs, ...extraFaqsFor(path).filter((faq) => !seen.has(faq.q.trim().toLowerCase()))];
+};
 
 export const faqJsonLd = (faqs: Faq[], pageUrl: string): string => JSON.stringify({
   '@context': 'https://schema.org',

@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { toSnapshot } from '../../lib/seo/chrome';
 import { resourceBySlug } from '../../data/seo/resources';
-import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from '../../lib/seo/util';
+import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs, withExtraFaqs } from '../../lib/seo/util';
 import { cta } from '../../lib/seo/blocks';
 
 const slug = Astro.params.slug ?? '';
@@ -46,7 +46,7 @@ const contentHtml = `<div class="site-content">
       <div class="scb-aside"><h2>Need a hand?</h2><ul><li>Describe what you are packaging and we will recommend a specification.</li><li><a href="/contact-us/">Talk to a packaging specialist</a></li><li><a href="/design-your-box/">Design your box</a></li></ul></div>
     </aside>
   </div>
-  ${resource.faqs?.length ? faqHtml(resource.faqs, resource.faqHeading || 'Common questions') : ''}
+  ${resource.faqs?.length ? faqHtml(withExtraFaqs(path, resource.faqs), resource.faqHeading || 'Common questions') : ''}
   ${cta(`Apply this to your own packaging`, `${esc(resource.summary)} If you would rather have someone work it through with you, send the product details and a specialist will specify it and quote it.`, [{ path: '/contact-us/', label: 'Ask about my packaging' }, { path: '/resources/', label: 'Back to all guides', kind: 'ghost' }])}
 </div>`;
 
@@ -66,7 +66,7 @@ const jsonLd = [
     articleSection: resource.topic,
   }),
 ];
-if (resource.faqs?.length) jsonLd.push(faqJsonLd(resource.faqs, path));
+if (resource.faqs?.length) jsonLd.push(faqJsonLd(withExtraFaqs(path, resource.faqs), path));
 
 const snapshot = toSnapshot({
   path,

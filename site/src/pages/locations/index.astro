@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { toSnapshot } from '../../lib/seo/chrome';
 import { STATES, CITIES, REGIONS, LOCATIONS } from '../../data/seo/locations';
 import type { LocationPage } from '../../data/seo/locations';
-import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs } from '../../lib/seo/util';
+import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs, withExtraFaqs } from '../../lib/seo/util';
 import { cta, productCards, specTable } from '../../lib/seo/blocks';
 import { upgradeImages } from '../../lib/seo/images';
 import { resourceBySlug } from '../../data/seo/resources';
@@ -229,7 +229,7 @@ const contentHtml = `<div class="site-content">
     ${productCards(guideCards, 4)}
   </section>
 
-  ${faqHtml(faqs, 'Shipping across the US')}
+  ${faqHtml(withExtraFaqs('/locations/', faqs), 'Shipping across the US')}
   ${cta('Get a delivered price', 'Tell us the box, the quantity and where it is going. Delivery is included anywhere in the United States, and the quote says so.', [{ path: '/contact-us/', label: 'Request a quote' }, { path: '/products/', label: 'Browse every box', kind: 'ghost' }])}
 </div>`;
 
@@ -241,7 +241,7 @@ const snapshot = toSnapshot({
   bodyClass: 'scb-locations-hub scb-location',
   jsonLd: [
     breadcrumbJsonLd(crumbs),
-    faqJsonLd(faqs, '/locations/'),
+    faqJsonLd(withExtraFaqs('/locations/', faqs), '/locations/'),
     JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
