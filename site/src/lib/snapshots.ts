@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { refreshOffers } from './offer';
 import { stripRetiredFromJsonLd } from './seo/retired';
+import { fixOrganization } from './seo/organization';
 
 export interface Snapshot {
   path: string;
@@ -41,6 +42,8 @@ export function getSnapshot(pathname: string): Snapshot | undefined {
   snapshot.jsonLd = refreshOffers(snapshot.jsonLd ?? [], pathname);
   // Products taken off the site leave no entry in a captured listing's schema.
   snapshot.jsonLd = stripRetiredFromJsonLd(snapshot.jsonLd);
+  // The captured homepage schema named the wrong brand; every route gets the real one.
+  snapshot.jsonLd = fixOrganization(snapshot.jsonLd);
   cache.set(file, snapshot);
   return snapshot;
 }

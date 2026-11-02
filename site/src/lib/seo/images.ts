@@ -64,7 +64,13 @@ export function upgradeImages(html: string, options: ImageOptions = {}): string 
   let firstContentImage = true;
   return html.replace(/<img\b[^>]*>/gi, (tag) => {
     // The transform runs on composed HTML, so it has to be idempotent.
-    if (/\sdata-scb-img=/i.test(tag)) return tag;
+    if (/\sdata-scb-img=/i.test(tag)) {
+      // An earlier pass could not know the hero and marked it lazy; promote it now.
+      if (options.lcpSrc && attr(tag, 'src') === options.lcpSrc && !/\sloading="eager"/i.test(tag)) {
+        return setAttr(setAttr(tag, 'loading', 'eager'), 'fetchpriority', 'high');
+      }
+      return tag;
+    }
     const src = attr(tag, 'src');
     if (!src || !src.startsWith('/wp-content/')) return tag;
     const file = fileOf(src);

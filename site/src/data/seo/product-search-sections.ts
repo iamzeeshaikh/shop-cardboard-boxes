@@ -6,6 +6,26 @@
  * says, and quotes the product's own price. Rendered straight after the description tabs, before the box designer.
  */
 export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
+  // November 2026 backlink anchor "custom boxes with windows"; GSC queries "boxes with
+  // windows", "packaging boxes with window", "boxes with see through window".
+  '/product/cardboard-boxes-with-window/': {
+    h2: 'Custom boxes with windows, planned around your product',
+    html: `<p>A window only works when the product lines up behind it. Before anything is cut, we place the opening on the panel the shopper sees first and size it to the part of the product worth showing, such as a label, the top of a cupcake or the face of a candle.</p>
+<p>Three choices shape every custom window box.</p>
+<ul>
+  <li><strong>Placement.</strong> A front window suits boxes that stand on a shelf. A lid window suits bakery and gift boxes that are seen from above. A side window suits long, narrow products.</li>
+  <li><strong>Size and shape.</strong> Square, round, oval and custom die-cut shapes are all possible. We keep a solid border of board around the opening so the panel stays stiff.</li>
+  <li><strong>Clear film or open cut-out.</strong> A see-through PET film keeps dust and fingers off the product. An open cut-out leaves the box all paper, which makes it easier to recycle.</li>
+</ul>
+<table class="scb-table"><caption>Typical window placement by product</caption><thead><tr><th scope="col">Product</th><th scope="col">Window</th><th scope="col">Film or open</th></tr></thead><tbody>
+<tr><th scope="row">Cookies, cupcakes and pastries</th><td>On the lid</td><td>Clear film, to keep food covered</td></tr>
+<tr><th scope="row">Soap bars and candles</th><td>Front panel</td><td>Open cut-out or film</td></tr>
+<tr><th scope="row">Toys and action figures</th><td>Large front window</td><td>Clear film</td></tr>
+<tr><th scope="row">Cosmetics and skincare</th><td>Front or side panel</td><td>Clear film</td></tr>
+<tr><th scope="row">Apparel and accessories</th><td>Lid or front panel</td><td>Either works</td></tr>
+</tbody></table>
+<p>Custom boxes with windows start at $0.20 a box, with a 100-box minimum and free shipping anywhere in the US. Production takes 7–10 business days after you approve the proof. If the box will sit on a store shelf, <a href="/resources/retail-packaging-guide/">our guide to retail packaging design</a> is a useful next read.</p>`,
+  },
   '/product/cardboard-poster-shipping-tubes/': {
     h2: 'Wholesale mailing tubes and cardboard shipping tubes',
     html: `<p>Mailing tubes are the simplest way to ship anything that rolls: posters, prints, maps, plans and drawings. A round wall spreads the pressure of a parcel sorter evenly, so the contents arrive without creases.</p>

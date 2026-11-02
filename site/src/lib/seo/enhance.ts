@@ -20,6 +20,7 @@ import { configurator } from './configurator';
 import searchIndex from '../../../public/product-search.json';
 import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs, withExtraFaqs, extraFaqsFor } from './util';
 import type { Crumb } from './util';
+import { ORGANIZATION, hasOrganization } from './organization';
 
 const HOME: Crumb = { name: 'Home', path: '/' };
 const SHOP: Crumb = { name: 'All cardboard boxes', path: '/products/' };
@@ -253,10 +254,14 @@ function enhanceProduct(snapshot: Snapshot): Snapshot {
   const jsonLd = [...snapshot.jsonLd, breadcrumbJsonLd(crumbs)];
   const allFaqs = withExtraFaqs(snapshot.path, faqs);
   if (allFaqs.length) jsonLd.push(faqJsonLd(allFaqs, snapshot.path));
+  if (!hasOrganization(jsonLd)) jsonLd.push(JSON.stringify(ORGANIZATION));
 
   const override = META_OVERRIDES[snapshot.path];
   // The first product photo is the largest contentful paint on these pages.
-  const heroMatch = /<img\b[^>]*\ssrc="(\/wp-content\/uploads\/[^"]+)"/.exec(snapshot.contentHtml);
+  // It is the gallery's wp-post-image; the first <img> in the markup is the payment badge.
+  const galleryTag = /<img\b[^>]*\bclass="[^"]*\bwp-post-image\b[^"]*"[^>]*>/.exec(snapshot.contentHtml)?.[0];
+  const heroMatch = (galleryTag ? /\ssrc="(\/wp-content\/uploads\/[^"]+)"/.exec(galleryTag) : null)
+    ?? /<img\b[^>]*\ssrc="(\/wp-content\/uploads\/[^"]+)"/.exec(snapshot.contentHtml);
 
   // Preload whichever file the <picture> will actually resolve to.
   const hero = heroMatch?.[1];
@@ -265,7 +270,7 @@ function enhanceProduct(snapshot: Snapshot): Snapshot {
     title: override?.title ?? snapshot.title,
     description: override?.description ?? snapshot.description,
     contentHtml: upgradeImages(html, { lcpSrc: hero }),
-    lcpImage: hero ? (webpFor(hero) ?? hero) : undefined,
+    lcpImage: galleryTag ? undefined : (hero ? (webpFor(hero) ?? hero) : undefined),
     jsonLd,
   };
 }

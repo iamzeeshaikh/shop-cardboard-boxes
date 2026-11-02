@@ -1378,5 +1378,17 @@
     "a": "Review recent orders, group products that fit compact sizes and choose a few small box sizes that cover them. Then test them with real orders before placing a larger order."
    }
   ]
+ },
+ "/product/cardboard-boxes-with-window/": {
+  "faqs": [
+   {
+    "q": "Where should the window go on a custom box?",
+    "a": "Put it on the panel the customer sees first. That is the front panel for boxes that stand on a shelf, the lid for bakery and gift boxes, and a side panel for long items. Tell us how the box will be displayed and we will place the window on the proof before anything is printed."
+   },
+   {
+    "q": "How large can a box window be before the box loses strength?",
+    "a": "Keep a solid border of board around the opening and keep the window clear of folds and score lines, because a cut across a fold weakens the panel. Bigger and heavier boxes need a wider border. If you want a very large window, a thicker board or a clear film across the opening helps the panel hold its shape."
+   }
+  ]
  }
 }

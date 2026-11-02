@@ -117,6 +117,13 @@ const BUY_ROWS: [string, string, string, string][] = [
   ['Heavy or bulky goods', 'Corrugated boxes', 'Double or triple wall', 'Parts, tools and bulk shipments'],
 ];
 
+/** Where people buy boxes, for "where to buy cardboard boxes" and "buy cardboard boxes". */
+const WHERE_ROWS: [string, string, string][] = [
+  ['Office or moving store', 'A few boxes needed today', 'Stock sizes only, no printing, the highest price per box'],
+  ['Online marketplace bulk pack', 'Plain shipping cartons in common sizes', 'Fixed sizes, and the board grade is often not stated'],
+  ['Direct from a box maker like us', '100 boxes or more, a custom size or your logo', 'Made to your size from $0.20 a box, free US shipping, 7–10 business days'],
+];
+
 function buyingGuideHtml(): string {
   return `<section class="scb-section scb-home-buy">
       <h2>Which box to order for the job</h2>
@@ -143,6 +150,12 @@ function buyingGuideHtml(): string {
         <li>Get a quote with board options and a lead time, usually within one business day.</li>
         <li>Approve the proof. Boxes ship free inside the US in 7–10 business days.</li>
       </ol>
+    </section>
+    <section class="scb-section scb-tinted scb-home-where">
+      <h2>Where to buy cardboard boxes for your business</h2>
+      <p>Most people look in three places when they need boxes. Office and moving stores sell a handful of stock sizes by the bundle. Online marketplaces sell bulk packs from many sellers, and the board grade is often left out of the listing. A box maker cuts each order to your own size, which starts to pay once you need 100 boxes or more or want your logo printed on them.</p>
+      ${specTable('Where to buy cardboard boxes, compared', ['Where you buy', 'Best for', 'What to expect'], WHERE_ROWS.map((row) => row.map(esc)))}
+      <p>When you buy cardboard boxes from us, you order straight from the people who make them. You pick the size in inches, the board and the print, and nothing is charged until you approve the quote. Not sure of your measurements yet? Our <a href="/resources/cardboard-box-sizes-guide/">guide to measuring cardboard box sizes</a> shows how to take inside dimensions so the box fits the first time.</p>
     </section>`;
 }
 
@@ -217,10 +230,15 @@ export function renderHome(): Snapshot {
     : enhanced.contentHtml + shelfHtml();
   // The recovered H1 named no search term. It now says what the page sells, without
   // repeating a sales phrase (the owner found "for sale" spammy). Title and meta unchanged.
-  const html = withShelves.replace(
+  let html = withShelves.replace(
     '>Strong, Sustainable Cardboard Boxes for Every Need</h1>',
     '>Custom Cardboard Boxes, Made to Your Size</h1>',
   );
+  // The recovered feature strip repeats "Custom Design, Sizes & Style" on its second
+  // tile. The second one now names the 100-box minimum, which every page already states.
+  const dupHeading = /(<h3 class="elementor-icon-box-title">\s*<span\s*>\s*)Custom Design, Sizes &amp; Style(\s*<\/span>)/g;
+  let seen = 0;
+  html = html.replace(dupHeading, (whole, open, close) => (++seen === 2 ? `${open}Low Minimum, From 100 Boxes${close}` : whole));
 
   // The hero image is the largest contentful paint on the homepage.
   const hero = /<img\b[^>]*\ssrc="(\/wp-content\/uploads\/[^"]+)"/.exec(html);

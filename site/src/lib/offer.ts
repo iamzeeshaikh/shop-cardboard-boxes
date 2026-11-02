@@ -26,6 +26,31 @@ const isProduct = (node: unknown): node is Record<string, unknown> => {
   return Array.isArray(t) ? t.includes('Product') : t === 'Product';
 };
 
+/**
+ * Free standard US delivery (4-6 business days production, 3-4 in transit) and the
+ * 10-day return window, both exactly as /shipping-policy/ and /refund_returns/ state
+ * them. Search Console flagged every merchant listing for missing both fields.
+ */
+const SHIPPING_DETAILS = {
+  '@type': 'OfferShippingDetails',
+  shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: 'USD' },
+  shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
+  deliveryTime: {
+    '@type': 'ShippingDeliveryTime',
+    handlingTime: { '@type': 'QuantitativeValue', minValue: 4, maxValue: 6, unitCode: 'DAY' },
+    transitTime: { '@type': 'QuantitativeValue', minValue: 3, maxValue: 4, unitCode: 'DAY' },
+  },
+};
+const RETURN_POLICY = {
+  '@type': 'MerchantReturnPolicy',
+  applicableCountry: 'US',
+  returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+  merchantReturnDays: 10,
+  returnMethod: 'https://schema.org/ReturnByMail',
+  returnFees: 'https://schema.org/FreeReturn',
+  merchantReturnLink: 'https://shopcardboardboxes.com/refund_returns/',
+};
+
 function fixOffer(offer: unknown, until: string): void {
   if (!offer || typeof offer !== 'object') return;
   const o = offer as Record<string, unknown>;
@@ -35,6 +60,8 @@ function fixOffer(offer: unknown, until: string): void {
   o.priceValidUntil = until;
   // Missing on every captured offer, and recommended for a merchant listing.
   if (!o.itemCondition) o.itemCondition = 'https://schema.org/NewCondition';
+  if (!o.shippingDetails) o.shippingDetails = SHIPPING_DETAILS;
+  if (!o.hasMerchantReturnPolicy) o.hasMerchantReturnPolicy = RETURN_POLICY;
 }
 
 function walk(node: unknown, until: string, listing: boolean): void {
