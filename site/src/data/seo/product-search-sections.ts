@@ -17,13 +17,13 @@ export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
   <li><strong>Size and shape.</strong> Square, round, oval and custom die-cut shapes are all possible. We keep a solid border of board around the opening so the panel stays stiff.</li>
   <li><strong>Clear film or open cut-out.</strong> A see-through PET film keeps dust and fingers off the product. An open cut-out leaves the box all paper, which makes it easier to recycle.</li>
 </ul>
-<table class="scb-table"><caption>Typical window placement by product</caption><thead><tr><th scope="col">Product</th><th scope="col">Window</th><th scope="col">Film or open</th></tr></thead><tbody>
+<div class="scb-tablewrap"><table class="scb-table"><caption>Typical window placement by product</caption><thead><tr><th scope="col">Product</th><th scope="col">Window</th><th scope="col">Film or open</th></tr></thead><tbody>
 <tr><th scope="row">Cookies, cupcakes and pastries</th><td>On the lid</td><td>Clear film, to keep food covered</td></tr>
 <tr><th scope="row">Soap bars and candles</th><td>Front panel</td><td>Open cut-out or film</td></tr>
 <tr><th scope="row">Toys and action figures</th><td>Large front window</td><td>Clear film</td></tr>
 <tr><th scope="row">Cosmetics and skincare</th><td>Front or side panel</td><td>Clear film</td></tr>
 <tr><th scope="row">Apparel and accessories</th><td>Lid or front panel</td><td>Either works</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Custom boxes with windows start at $0.20 a box, with a 100-box minimum and free shipping anywhere in the US. Production takes 7–10 business days after you approve the proof. If the box will sit on a store shelf, <a href="/resources/retail-packaging-guide/">our guide to retail packaging design</a> is a useful next read.</p>`,
   },
   '/product/cardboard-poster-shipping-tubes/': {
