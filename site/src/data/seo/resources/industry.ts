@@ -330,7 +330,7 @@ ${specTable('Coatings and finishes against paper recycling', ['Finish', 'Effect 
 
 <h2>What we can supply</h2>
 <p>Our <a href="/product/cardboard-recycled-kraft-boxes/">uncoated recycled kraft cardboard boxes</a> use high recycled content with no coating. Compostable boxes use uncoated food-grade board and water-based coatings suitable for industrial composting.</p>
-<p>Most of the standard corrugated range is recyclable as supplied, because plain board with water-based ink is the default rather than an upgrade. Orders start at 100 boxes, from $0.20 a box, and our design team will flag any finish that would weaken a recycling claim before you approve the artwork.</p>`,
+<p>Most of the standard corrugated range is recyclable as supplied, because plain board with water-based ink is the default rather than an upgrade. Orders start at 100 boxes, starting from $0.20 per box, and our design team will flag any finish that would weaken a recycling claim before you approve the artwork.</p>`,
   faqs: [
     { q: 'Is laminated packaging recyclable?', a: 'Usually not straightforwardly. The plastic film has to separate from the fiber, and many facilities reject laminated board. If recyclability is a firm requirement, a water-based matte varnish gives a similar restrained look and stays in the paper stream.' },
     { q: 'Does recycled board perform as well as virgin?', a: 'For strength, yes — modern recycled liners reach the same ECT grades. What changes is surface brightness and print sharpness. A recycled inner with a virgin outer liner is a common compromise.' },

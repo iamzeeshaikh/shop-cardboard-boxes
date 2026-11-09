@@ -18,7 +18,7 @@ export const functionality: CategoryContent = {
   description: 'Fifty cardboard box styles grouped by the job they do — electronics, health, stationery, decor and printed retail packaging. Custom sizes, wholesale pricing.',
   crumbs: [HOME, SHOP, { name: 'Boxes by functionality', path: '/product-category/cardboard-boxes-by-functionality/' }],
   intro: `<p class="scb-lede">This is the widest collection on the site: fifty box styles grouped by <strong>what the box has to do</strong> rather than what it is made from. If you already know the product going inside — a router, a bottle of serum, a rolled poster, a stack of business cards — start here and work outwards.</p>
-<p>Every style below is made to order. Board grade, size, color and print are chosen per job, so the same base structure can arrive as an unprinted white mailer or as a fully branded retail box. Pricing starts at $0.30 per piece and falls with volume.</p>`,
+<p>Every style below is made to order. Board grade, size, color and print are chosen per job, so the same base structure can arrive as an unprinted white mailer or as a fully branded retail box. Pricing starts from $0.30 per piece and falls with volume.</p>`,
   quote: {
     heading: 'Not sure which style fits?',
     note: 'Describe the product and we will suggest two or three structures from this collection, with pricing for each.',

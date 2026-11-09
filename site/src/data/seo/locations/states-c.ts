@@ -480,7 +480,7 @@ export const massachusetts: LocationPage = {
 <p>Digital printing makes 100 units viable at a sensible price, with no plate cost to amortize. It also means the artwork can change for the second run without waste. The sequence we usually recommend:</p>
 <ol>
   <li>Pick a simple, stock-style structure and measure the product in its final form.</li>
-  <li>Order a first run of 100 to 300 boxes, printed digitally.</li>
+  <li>Order a first batch of 100 to 300 boxes (the minimum order, MOQ, is 100), printed digitally.</li>
   <li>Put the budget into the printed interior, which customers tend to photograph.</li>
   <li>Revise the artwork after real customers have handled it.</li>
   <li>Move to offset once volumes pass about 500 units per design.</li>

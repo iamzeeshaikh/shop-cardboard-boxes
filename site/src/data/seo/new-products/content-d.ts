@@ -4,7 +4,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
   'cardboard-shirt-boxes': {
     metaTitle: 'Cardboard Shirt Boxes | Custom Printed Apparel Boxes',
     metaDescription:
-      'Custom cardboard shirt boxes for tees, dress shirts and polos. Lid-and-base or mailer styles, logo printing, from $0.20 a box, 100 minimum, free US shipping.',
+      'Custom cardboard shirt boxes for tees, dress shirts and polos. Lid-and-base or mailer styles, logo printing, starting from $0.20 per box, MOQ 100, free US shipping.',
     excerpt:
       'Flat, crisp shirt boxes cut to your folded garment size, printed with your logo and shipped free across the US. Ideal for boutiques, uniform suppliers and apparel brands.',
     highlights: [
@@ -75,7 +75,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
 <li>Get a quote, usually within one business day, then approve the digital proof.</li>
 <li>Production runs 7 to 10 business days after approval, and shipping is free anywhere in the US.</li>
 </ol>
-<p>Pricing starts at $0.20 per box and depends on size, board, printing and quantity. The minimum order is 100 boxes, which suits a small boutique testing a new look as well as a larger label restocking for the holidays.</p>
+<p>Pricing starts from $0.20 per box and depends on size, board, printing and quantity. The minimum order is 100 boxes, which suits a small boutique testing a new look as well as a larger label restocking for the holidays.</p>
 <p>Need a sturdier outer carton for shipping several shirt boxes together? Look at our <a href="/product/cardboard-mailing-boxes/">custom printed cardboard mailing boxes</a> as the outer layer.</p>`,
     specs: [
       ['Box style', 'Two-piece lid and base, roll-end mailer, tuck-top carton, sleeve and tray'],
@@ -85,7 +85,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
       ['Finishes', 'Matte, gloss, soft-touch, spot UV, foil, embossing'],
       ['Inserts and add-ons', 'Card inserts for ties or accessories, thumb notch, clear window, tissue'],
       ['Minimum order', '100 boxes'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free anywhere in the US, delivered flat or assembled by style'],
     ],
@@ -105,7 +105,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
   'cardboard-cake-boxes': {
     metaTitle: 'Cardboard Cake Boxes | Custom Printed Bakery Cake Boxes',
     metaDescription:
-      'Custom cardboard cake boxes for whole cakes, tiered cakes and slices. Food-safe board, windows, cake boards, from $0.20 a box with free shipping in the US.',
+      'Custom cardboard cake boxes for whole cakes, tiered cakes and slices. Food-safe board, windows, cake boards, starting from $0.20 per box with free shipping in the US.',
     excerpt:
       'Food-safe cake boxes made to your cake diameter and height, with optional windows, cake boards and your bakery logo printed on top. Free US shipping from 100 boxes.',
     highlights: [
@@ -114,7 +114,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
       'Clear window lids available',
       'Tall boxes for tiered cakes',
       'Bakery logo printing',
-      'Free US shipping, 100 minimum',
+      'Free US shipping, MOQ 100',
     ],
     descriptionHtml: `<h2>Cake boxes for bakeries, cafes and home bakers</h2>
 <p>A cake box has one job above all others. It must carry frosting and decoration from the counter to the table without a smudge.</p>
@@ -180,7 +180,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
 <li>Receive your quote, usually within a business day, and approve the digital proof.</li>
 <li>Boxes are produced in 7 to 10 business days and delivered free anywhere in the US.</li>
 </ol>
-<p>Prices start at $0.20 per box. The final figure depends on size, board, printing and quantity, with a minimum order of 100 boxes. Many bakeries order several sizes at once to cover slices, standard rounds and celebration cakes.</p>`,
+<p>Prices start from $0.20 per box. The final figure depends on size, board, printing and quantity, with a minimum order of 100 boxes. Many bakeries order several sizes at once to cover slices, standard rounds and celebration cakes.</p>`,
     specs: [
       ['Box style', 'Lock-corner one-piece, two-piece lid and base, tall drop-front, slice wedge, handled carrier'],
       ['Board options', 'Food-grade SBS paperboard, kraft, E-flute corrugated base'],
@@ -190,7 +190,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
       ['Finishes', 'Matte, gloss, spot UV, foil, embossing on outer surfaces'],
       ['Windows and inserts', 'Clear film windows, matching cake boards, cupcake-style inserts'],
       ['Minimum order', '100 boxes'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free across the US, delivered flat'],
     ],
@@ -210,7 +210,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
   'cardboard-ice-cream-boxes': {
     metaTitle: 'Cardboard Ice Cream Boxes | Custom Printed Frozen Cartons',
     metaDescription:
-      'Custom cardboard ice cream boxes for pints, bars, cones and novelties. Freezer-grade coated board, logo printing, from $0.20 a box, free shipping in the US.',
+      'Custom cardboard ice cream boxes for pints, bars, cones and novelties. Freezer-grade coated board, logo printing, starting from $0.20 per box, free shipping in the US.',
     excerpt:
       'Freezer-ready ice cream boxes for bars, cones, sandwiches and multipacks, made from coated board that resists frost and printed with your creamery branding.',
     highlights: [
@@ -284,7 +284,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
 <li>Review your quote, usually sent within one business day, and approve a digital proof.</li>
 <li>Production takes 7 to 10 business days after approval, and we ship free anywhere in the US.</li>
 </ol>
-<p>Ice cream boxes start at $0.20 each. The final price depends on size, board, coating, printing and quantity. The minimum order is 100 boxes, so you can test a new flavor line before committing to a long run.</p>`,
+<p>Ice cream boxes start from $0.20 per box. The final price depends on size, board, coating, printing and quantity. The minimum order is 100 boxes, so you can test a new flavor line before committing to a long run.</p>`,
     specs: [
       ['Box style', 'Multipack tuck-end or glued-end carton, cone carrier, tub sleeve, scoop box, display tray'],
       ['Board options', 'Coated SBS paperboard, coated kraft, moisture-resistant corrugated'],
@@ -294,7 +294,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
       ['Finishes', 'Gloss, matte with barrier, spot UV, foil, embossing'],
       ['Inserts and windows', 'Cone inserts, dividers, anti-fog windows'],
       ['Minimum order', '100 boxes'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free anywhere in the US'],
     ],
@@ -314,7 +314,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
   'cardboard-bath-bomb-boxes': {
     metaTitle: 'Cardboard Bath Bomb Boxes | Custom Printed Bath Bomb Packs',
     metaDescription:
-      'Custom cardboard bath bomb boxes for singles, gift sets and multipacks. Round cut-out inserts, windows and logo printing from $0.20 a box. Free US shipping.',
+      'Custom cardboard bath bomb boxes for singles, gift sets and multipacks. Round cut-out inserts, windows and logo printing starting from $0.20 per box. Free US shipping.',
     excerpt:
       'Protective bath bomb boxes with snug inserts that stop fizzers from chipping, printed with your bath and body brand and made in single, gift-set or multipack formats.',
     highlights: [
@@ -388,7 +388,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
 <li>Send artwork with labeling panels, or use our free design support.</li>
 <li>Get a quote within about one business day, approve the digital proof, and receive boxes 7 to 10 business days later with free US shipping.</li>
 </ol>
-<p>Bath bomb boxes start at $0.20 per box. Price depends on size, board, printing and quantity, and the minimum order is 100 boxes. That makes it practical to order a run for each scent or a small batch of holiday gift sets.</p>`,
+<p>Bath bomb boxes start from $0.20 per box. Price depends on size, board, printing and quantity, and the minimum order is 100 boxes. That makes it practical to order a run for each scent or a small batch of holiday gift sets.</p>`,
     specs: [
       ['Box style', 'Single cube, half-sphere display, gift set lid and base or drawer, sleeve and tray, pillow box'],
       ['Board options', 'SBS paperboard, kraft, E-flute corrugated, rigid board'],
@@ -398,7 +398,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
       ['Finishes', 'Matte, gloss, soft-touch, spot UV, holographic or metallic foil, embossing'],
       ['Windows', 'Round or custom die-cut windows with clear film'],
       ['Minimum order', '100 boxes'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free to any US address'],
     ],
@@ -418,7 +418,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
   'cardboard-mug-boxes': {
     metaTitle: 'Cardboard Mug Boxes | Custom Printed Coffee Mug Boxes',
     metaDescription:
-      'Custom cardboard mug boxes for ceramic, travel and enamel mugs. Corrugated protection, handle-friendly inserts, from $0.20 a box. Free shipping in the US.',
+      'Custom cardboard mug boxes for ceramic, travel and enamel mugs. Corrugated protection, handle-friendly inserts, starting from $0.20 per box. Free shipping in the US.',
     excerpt:
       'Mug boxes built around the cup and its handle, with corrugated walls and fitted inserts that stop ceramics from cracking in transit. Printed with your design and shipped free across the US.',
     highlights: [
@@ -492,7 +492,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
 <li>Upload artwork or request free design support.</li>
 <li>Receive a quote within about a business day, approve the digital proof, and get your boxes 7 to 10 business days later with free shipping in the US.</li>
 </ol>
-<p>Mug boxes start at $0.20 per box, with the final price set by size, board, printing and quantity. The minimum order is 100 boxes, which suits a studio launching a new glaze as well as a company ordering branded gifts for staff.</p>`,
+<p>Mug boxes start from $0.20 per box, with the final price set by size, board, printing and quantity. The minimum order is 100 boxes, which suits a studio launching a new glaze as well as a company ordering branded gifts for staff.</p>`,
     specs: [
       ['Box style', 'Tuck-end carton, corrugated roll-end mailer, window box, two-mug box, gift set box'],
       ['Board options', 'E-flute or B-flute corrugated, double-wall, SBS paperboard, kraft'],
@@ -502,7 +502,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
       ['Finishes', 'Matte, gloss, soft-touch, spot UV, foil, embossing'],
       ['Windows', 'Die-cut front or side windows with clear film'],
       ['Minimum order', '100 boxes'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free across the US'],
     ],
@@ -522,7 +522,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
   'cardboard-peptide-boxes': {
     metaTitle: 'Cardboard Peptide Boxes | Custom Research Vial Boxes',
     metaDescription:
-      'Custom cardboard peptide boxes for research vials. Die-cut vial inserts, lot code panels, tamper-evident seals, from $0.20 a box. Free shipping in the US.',
+      'Custom cardboard peptide boxes for research vials. Die-cut vial inserts, lot code panels, tamper-evident seals, starting from $0.20 per box. Free shipping in the US.',
     excerpt:
       'Vial boxes for research peptide suppliers, with die-cut inserts that hold each vial upright, clear panels for labels and lot codes, and tamper-evident closures. Free US shipping from 100 boxes.',
     highlights: [
@@ -531,7 +531,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
       'Panels for labels and lot codes',
       'Tamper-evident closure options',
       'Clean, clinical print design',
-      'Free US shipping, 100 minimum',
+      'Free US shipping, MOQ 100',
     ],
     descriptionHtml: `<h2>Packaging for research peptide vials</h2>
 <p>Research peptide suppliers ship small glass vials that must stay upright, intact and clearly identified. A purpose-built box handles all three.</p>
@@ -595,7 +595,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
 <li>Send artwork or ask for free design support, then review your quote, which usually arrives within one business day.</li>
 <li>Approve the digital proof. Production takes 7 to 10 business days, and shipping is free anywhere in the US.</li>
 </ol>
-<p>Peptide boxes start at $0.20 per box. The final price depends on size, board, printing and quantity, and the minimum order is 100 boxes.</p>`,
+<p>Peptide boxes start from $0.20 per box. The final price depends on size, board, printing and quantity, and the minimum order is 100 boxes.</p>`,
     specs: [
       ['Box style', 'Single-vial tuck-end carton, multi-vial kit box, vial and accessory kit, drawer box, outer shipper'],
       ['Board options', 'White SBS paperboard, kraft, E-flute corrugated, rigid board'],
@@ -606,7 +606,7 @@ export const CONTENT_D: Record<string, NewProductContent> = {
       ['Printing', 'Digital under about 500, offset or flexo from about 500'],
       ['Finishes', 'Matte, gloss, soft-touch, spot UV, foil, embossing'],
       ['Minimum order', '100 boxes'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free to US addresses'],
     ],

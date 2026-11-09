@@ -4,7 +4,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
   'cardboard-underwear-packaging': {
     metaTitle: 'Cardboard Underwear Packaging | Custom Printed Boxes',
     metaDescription:
-      'Custom cardboard underwear packaging for briefs, boxers, bras and multipacks. Windows, hang tabs, size panels. From $0.20 a box, 100 minimum, free US shipping.',
+      'Custom cardboard underwear packaging for briefs, boxers, bras and multipacks. Windows, hang tabs, size panels. Starting from $0.20 per box, MOQ 100, free US shipping.',
     excerpt:
       'Printed cardboard boxes for briefs, boxers, bras and multipacks, built to your folded garment size with optional windows, hang tabs and size panels. Orders start at 100 boxes.',
     highlights: [
@@ -13,12 +13,12 @@ export const CONTENT_C: Record<string, NewProductContent> = {
       'Hang tab for peg displays',
       'Size and fit panel printing',
       'Kraft, white or rigid board',
-      'Free US shipping, 100 minimum',
+      'Free US shipping, MOQ 100',
     ],
     descriptionHtml: `<h2>Who orders cardboard underwear packaging</h2>
 <p>Intimates labels use a box to make soft goods look finished. A folded pair of briefs in a bag says little. The same pair in a crisp printed carton reads as a real product.</p>
 <p>Our buyers include startup basics brands, bra and lingerie labels, men's trunk companies, and subscription clubs that ship a fresh pack every month. Retailers that sell through department stores also need a box that stacks neatly on a shelf and survives being handled by shoppers.</p>
-<p>Each order is made to your measurements. Prices start at $0.20 per box and move with size, board, print coverage and quantity.</p>
+<p>Each order is made to your measurements. Prices start from $0.20 per box and move with size, board, print coverage and quantity.</p>
 
 <h2>Formats for briefs, boxers, bras and multipacks</h2>
 <p>Underwear varies a lot in folded shape. A single thong folds almost flat. A three-pack of boxer briefs needs real depth. A molded bra needs a cup-shaped cavity so the foam keeps its curve.</p>
@@ -100,7 +100,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
       { q: 'Is a window safe for light-colored fabric?', a: 'A window can be covered with clear film to keep dust and fingerprints off the fabric. We leave a solid border around it so the panel stays stiff.' },
       { q: 'Can the packaging hang on a peg hook?', a: 'Yes. Add a hang tab with a round or sombrero hole. We can double the tab thickness for heavier packs.' },
       { q: 'Which board suits an organic cotton line?', a: 'Kraft board is a popular choice for natural fiber lines because the brown surface matches the product story. Printed white board also works if you want bright color.' },
-      { q: 'What is the smallest order you accept?', a: 'The minimum is 100 boxes. Pricing starts at $0.20 per box and depends on size, board, printing and quantity.' },
+      { q: 'What is the smallest order you accept?', a: 'The minimum is 100 boxes. Pricing starts from $0.20 per box and depends on size, board, printing and quantity.' },
       { q: 'How soon will the underwear boxes arrive?', a: 'Production takes 7 to 10 business days after you approve the proof, and shipping to any US address is free.' },
     ],
     related: [
@@ -114,7 +114,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
   'cardboard-eyelash-boxes': {
     metaTitle: 'Cardboard Eyelash Boxes | Custom Printed Lash Packaging',
     metaDescription:
-      'Custom cardboard eyelash boxes with lash tray inserts, windows, magnetic lids and foil. Built for strip lashes and kits. From $0.20 each, 100 box minimum.',
+      'Custom cardboard eyelash boxes with lash tray inserts, windows, magnetic lids and foil. Built for strip lashes and kits. Starting from $0.20 per box, 100 box minimum.',
     excerpt:
       'Custom lash boxes made for strip lashes, multi-pair sets and lash kits, with clear tray inserts, windows, magnetic lids and foil details. Free US shipping on every order.',
     highlights: [
@@ -213,7 +213,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
       { q: 'Can a kit box hold glue and tweezers too?', a: 'Yes. A die-cut insert can have separate wells for the tray, adhesive, applicator and a small mirror.' },
       { q: 'Which finishes are popular for lash packaging?', a: 'Foil on soft-touch black, spot UV logos and embossed brand names are common choices. Holographic foil is also popular.' },
       { q: 'Is kraft board an option for vegan lash lines?', a: 'Yes. Kraft gives a natural look and prints well with one or two ink colors.' },
-      { q: 'What does an eyelash box cost?', a: 'Pricing starts at $0.20 per box. The final price depends on size, board, finishes and quantity, with a 100 box minimum.' },
+      { q: 'What does an eyelash box cost?', a: 'Pricing starts from $0.20 per box. The final price depends on size, board, finishes and quantity, with a 100 box minimum.' },
       { q: 'How long is production for lash boxes?', a: 'Production is 7 to 10 business days after proof approval, and US shipping is free.' },
     ],
     related: [
@@ -227,7 +227,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
   'cardboard-sock-packaging': {
     metaTitle: 'Cardboard Sock Packaging | Custom Sock Boxes and Sleeves',
     metaDescription:
-      'Custom cardboard sock packaging: belly bands, sleeves, gift boxes and multipack cartons with hang tabs. From $0.20 a unit, 100 minimum, free shipping in the US.',
+      'Custom cardboard sock packaging: belly bands, sleeves, gift boxes and multipack cartons with hang tabs. Starting from $0.20 per unit, MOQ 100, free shipping in the US.',
     excerpt:
       'Printed sock boxes, sleeves and belly bands for single pairs, gift sets and multipacks, sized to your folded socks with hang tabs, windows and inserts as needed.',
     highlights: [
@@ -241,7 +241,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
     descriptionHtml: `<h2>Who buys custom sock packaging</h2>
 <p>Socks are a gift item, an impulse buy and a staple all at once. The pack decides which of those a shopper sees.</p>
 <p>Novelty sock brands, athletic sock makers, compression lines, merino hiking labels and corporate gift buyers all order from us. Some want a quick paper band that costs very little. Others want a lidded gift box with tissue that holds a week of pairs.</p>
-<p>Prices start at $0.20 per unit. The final price depends on the format, the board, how much you print and how many you order.</p>
+<p>Prices start from $0.20 per unit. The final price depends on the format, the board, how much you print and how many you order.</p>
 
 <h2>Sock packaging formats compared</h2>
 <p>You do not always need a full box. The table shows where each format fits.</p>
@@ -328,7 +328,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
       { q: 'Can the window be shaped like a sock?', a: 'Yes. Windows can be custom die-cut in almost any outline, then covered with clear film.' },
       { q: 'Should I print a shoe size chart on the pack?', a: 'It helps. A small chart on the back or side reduces returns and answers the most common shopper question.' },
       { q: 'Is kraft board good for wool or bamboo socks?', a: 'Yes. Kraft gives a natural look that matches wool, bamboo and recycled yarn lines.' },
-      { q: 'What is the minimum quantity for sock packaging?', a: 'The minimum is 100 units, priced from $0.20 each depending on size, board, printing and quantity.' },
+      { q: 'What is the minimum quantity for sock packaging?', a: 'The minimum order (MOQ) is 100 units, starting from $0.20 per unit depending on size, board, printing and quantity.' },
       { q: 'How fast is delivery?', a: 'We produce your order in 7 to 10 business days after you approve the proof, then ship it free to any US address.' },
     ],
     related: [
@@ -342,7 +342,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
   'cardboard-scrunchie-packaging': {
     metaTitle: 'Cardboard Scrunchie Packaging | Custom Hair Tie Boxes',
     metaDescription:
-      'Custom scrunchie packaging: display cards, pillow boxes, window cartons and gift sets for hair ties and clips. From $0.20 each, 100 minimum, free US shipping.',
+      'Custom scrunchie packaging: display cards, pillow boxes, window cartons and gift sets for hair ties and clips. Starting from $0.20 per box, MOQ 100, free US shipping.',
     excerpt:
       'Printed cards, pillow boxes and window cartons for scrunchies, hair ties and clip sets, made to fit soft accessories that need to look full, fresh and gift-ready on the shelf.',
     highlights: [
@@ -444,7 +444,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
       { q: 'Are pillow boxes good for silk scrunchies?', a: 'Yes. A pillow box holds one or two pieces, looks giftable and closes without glue.' },
       { q: 'Can the window be a heart or circle?', a: 'Yes. We can die-cut the window in a round, oval, heart or custom outline and cover it with clear film.' },
       { q: 'Do you print a different color for each shade?', a: 'With digital print we can change the design color across shades in one order, which suits smaller runs.' },
-      { q: 'What does scrunchie packaging cost and what is the minimum?', a: 'Pricing starts at $0.20 per piece, depending on size, board, print and quantity, with a 100 piece minimum.' },
+      { q: 'What does scrunchie packaging cost and what is the minimum?', a: 'Pricing starts from $0.20 per piece, depending on size, board, print and quantity, with a 100 piece minimum.' },
       { q: 'When will my scrunchie packs ship?', a: 'Production takes 7 to 10 business days after proof approval. Shipping is free to US addresses.' },
     ],
     related: [
@@ -472,7 +472,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
     descriptionHtml: `<h2>Who needs custom doll boxes</h2>
 <p>A doll box is part of the toy. Children see it first on the shelf. Collectors often keep it for years. A good box shows the doll clearly and keeps it looking fresh.</p>
 <p>Independent toy makers, handmade doll artists, collectible figure studios, museum shops and gift brands order doll packaging from us. Some ship a few hundred handmade pieces. Others run a full retail line.</p>
-<p>Every box is built to your doll and accessories. Prices start at $0.20 per box and depend on size, board, window, inserts, printing and quantity.</p>
+<p>Every box is built to your doll and accessories. Prices start from $0.20 per box and depend on size, board, window, inserts, printing and quantity.</p>
 
 <h2>Doll box styles and sizes</h2>
 <p>Doll sizes vary a lot, from palm-sized minis to 18-inch play dolls. The table covers common setups.</p>
@@ -558,7 +558,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
       { q: 'Can I use paper ties instead of plastic?', a: 'Yes. Paper ties or ribbon can replace plastic twist ties for a more recyclable pack.' },
       { q: 'Is a rigid box available for collector editions?', a: 'Yes. Rigid lid and base or book-style boxes with foam or covered card inserts suit limited runs.' },
       { q: 'Can you print a scene inside the box behind the doll?', a: 'Yes. We can print the inner back panel as a backdrop so the doll appears in a setting.' },
-      { q: 'What is the price and minimum order for doll boxes?', a: 'Doll boxes start at $0.20 per box, depending on size, board, window and printing. The minimum order is 100 boxes.' },
+      { q: 'What is the price and minimum order for doll boxes?', a: 'Doll boxes start from $0.20 per box, depending on size, board, window and printing. The minimum order is 100 boxes.' },
       { q: 'How long does production take?', a: 'Production takes 7 to 10 business days after proof approval, and shipping to US addresses is free.' },
     ],
     related: [
@@ -586,7 +586,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
     descriptionHtml: `<h2>Who uses custom hot dog boxes</h2>
 <p>Hot dogs are messy. Chili, relish, onions and sauce slide off a bun in seconds. A good box keeps it all in one place and lets the customer eat with one hand.</p>
 <p>Food trucks, ballpark and arena concessions, carnival stands, school events, convenience stores and gourmet sausage shops order hot dog boxes from us. A printed box also turns every order into a small billboard as customers walk away.</p>
-<p>Prices start at $0.20 per box and change with size, board, print coverage and quantity.</p>
+<p>Prices start from $0.20 per box and change with size, board, print coverage and quantity.</p>
 
 <h2>Hot dog box styles</h2>
 <p>Pick the style by how the food is served and how far it travels.</p>
@@ -672,7 +672,7 @@ export const CONTENT_C: Record<string, NewProductContent> = {
       { q: 'Why add vent holes to a clamshell?', a: 'Vents let steam escape so the bun stays soft rather than soggy during takeout or delivery.' },
       { q: 'Is there a carrier for group or stadium orders?', a: 'Yes. A carrier tray holds several dogs plus sides, with optional cup holes and a handle.' },
       { q: 'Do the boxes arrive ready to use?', a: 'They ship flat to save space and fold by hand in a few seconds at the counter or in the truck.' },
-      { q: 'What do printed hot dog boxes cost?', a: 'Prices start at $0.20 per box, depending on size, board, printing and quantity, with a 100 box minimum.' },
+      { q: 'What do printed hot dog boxes cost?', a: 'Prices start from $0.20 per box, depending on size, board, printing and quantity, with a 100 box minimum.' },
       { q: 'How quickly can I get them before an event?', a: 'Production takes 7 to 10 business days after proof approval, and shipping anywhere in the US is free.' },
     ],
     related: [

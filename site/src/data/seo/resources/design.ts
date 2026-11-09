@@ -135,7 +135,7 @@ ${specTable('Print process by quantity', ['Quantity', 'Usually cheapest', 'Why']
 </ol>
 <p>Dieline preparation, artwork setup and a print-ready proof are included with every order — <a href="/design-your-box/">the box configurator</a> collects the specification and passes it to the design team.</p>`,
   faqs: [
-    { q: 'What is the cheapest way to print a small run of boxes?', a: 'Digital printing, below roughly 500 units. It has no plate cost, so a run of 100 is viable at a sensible price where offset or flexo would not be.' },
+    { q: 'What is the cheapest way to print a small run of boxes?', a: 'Digital printing, below roughly 500 units. It has no plate cost, so an order at the 100-box minimum (MOQ) is viable at a sensible price where offset or flexo would not be.' },
     { q: 'Can you match a Pantone exactly?', a: 'On offset and flexo, yes — a spot ink is mixed to the Pantone. On digital the color is simulated in CMYK, which gets close but is not an exact match. For a signature brand color, offset is the safer choice.' },
     { q: 'Why does my artwork look banded on corrugated board?', a: 'That is washboarding — the flutes showing through the liner under solid color. Move to a finer flute, or litho-laminate a printed sheet onto the board instead of printing the liner directly.' },
     { q: 'Do you charge for artwork setup?', a: 'No. Dieline preparation, artwork setup and a print-ready proof are included. You pay for the boxes.' },
@@ -314,7 +314,7 @@ ${specTable('Lid styles', ['Style', 'Reopens', 'Ships flat', 'Relative cost', 'F
   <li><strong>Must it ship and store flat?</strong> Lift-off, telescopic, hinged and tuck-top styles all fold flat. Drawer and magnetic boxes arrive built, so they take far more warehouse space.</li>
   <li><strong>Is one hand free or two?</strong> Food service and counter use favor a hinged lid. A lift-off lid needs both hands.</li>
   <li><strong>Must the lid stay shut in transit?</strong> A lift-off lid can slide off. It needs a seal, a band or an outer carton.</li>
-  <li><strong>What is the unit budget?</strong> Folded styles start from $0.20 a box. Rigid drawer and magnetic boxes cost considerably more per unit.</li>
+  <li><strong>What is the unit budget?</strong> Folded styles start from $0.20 per box. Rigid drawer and magnetic boxes cost considerably more per unit.</li>
 </ol>
 
 <h2>Getting the fit right on a two-piece box</h2>

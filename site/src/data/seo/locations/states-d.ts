@@ -154,7 +154,7 @@ ${specTable('Matching board to Indiana parts', ['Part type', 'Typical board', 'M
       h2: 'Popcorn, seed and the farm year',
       html: `<p>Indiana is one of the leading popcorn-growing states, and corn and soybeans cover much of the remaining farmland. That supports snack brands, seed companies and farm suppliers who all need packaging at very different scales.</p>
 <p>Popcorn brands sell through grocery, gift and school fundraising channels, where a printed carton has to look appealing and keep kernels dry. Seed and input suppliers ship heavier, plainer cases that ride in barns and pickup beds. Both buy seasonally, so ordering a year's quantity and scheduling deliveries around planting and harvest keeps boxes out of damp storage.</p>
-<p>The two groups want different things from the printer. A snack carton is often digital for the first year, while the brand tests flavors in runs of a few hundred. A seed case prints one or two flat inks by flexo and runs in the thousands once the product line settles.</p>
+<p>The two groups want different things from the printer. A snack carton is often digital for the first year, while the brand tests flavors in batches of a few hundred. A seed case prints one or two flat inks by flexo and runs in the thousands once the product line settles.</p>
 <p>For snack makers, <a href="/product/cardboard-popcorn-packaging-boxes/">printed popcorn packaging boxes</a> work for both grocery shelves and gift orders.</p>`,
     },
     {

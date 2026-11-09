@@ -4,7 +4,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
   'cardboard-advent-calendar-boxes': {
     metaTitle: 'Cardboard Advent Calendar Boxes | Custom Printed',
     metaDescription:
-      'Custom cardboard advent calendar boxes with 12, 24 or 25 numbered doors, drawers or trays. From $0.20 a box, 100 minimum, free US shipping, proof first.',
+      'Custom cardboard advent calendar boxes with 12, 24 or 25 numbered doors, drawers or trays. Starting from $0.20 per box, MOQ 100, free US shipping, proof first.',
     excerpt:
       'Countdown packaging built your way: numbered doors, pull-out drawers or a tray of small cells, printed edge to edge and made in your size from 100 units.',
     highlights: [
@@ -80,7 +80,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
 <li>Approve the digital proof showing doors, numbers and inserts.</li>
 <li>Receive your calendars 7–10 business days later, shipped free in the US.</li>
 </ol>
-<p>Pricing starts at $0.20 per box. The final figure depends on size, board, printing, insert complexity and quantity. The minimum order is 100 calendars, which makes a small test season easy before you scale up.</p>`,
+<p>Pricing starts from $0.20 per box. The final figure depends on size, board, printing, insert complexity and quantity. The minimum order is 100 calendars, which makes a small test season easy before you scale up.</p>`,
     specs: [
       ['Box style', 'Door panel, drawer tower, book-style, cube grid or double-door calendar'],
       ['Compartments', '12, 24 or 25 numbered cells, or a custom count'],
@@ -93,7 +93,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       ['Minimum order', '100 boxes'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free anywhere in the US'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
     ],
     faqs: [
       { q: 'Can each day hold a different sized gift?', a: 'Yes. We mix cell sizes inside one tray so small items sit snug and the larger final-day gift has its own space.' },
@@ -103,7 +103,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       { q: 'Can you print inside the doors?', a: 'Yes. The inside of each door and the floor of each cell can carry printed messages, patterns or hints.' },
       { q: 'Which board should I choose for candles or glass jars?', a: 'Heavier contents need rigid board or E-flute corrugated so the frame does not bow under weight during the month.' },
       { q: 'Can the calendar stand on a store counter?', a: 'We can add an easel back, a hang tab or a self-standing base so the calendar displays upright on a counter or shelf.' },
-      { q: 'What does a custom advent calendar cost?', a: 'Pricing starts at $0.20 per box and changes with size, board, print method, insert work and quantity. Send your details for an exact quote.' },
+      { q: 'What does a custom advent calendar cost?', a: 'Pricing starts from $0.20 per box and changes with size, board, print method, insert work and quantity. Send your details for an exact quote.' },
     ],
     related: [
       '/product/christmas-cardboard-gift-boxes/',
@@ -116,7 +116,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
   'cardboard-cereal-boxes': {
     metaTitle: 'Cardboard Cereal Boxes | Custom Printed Cereal Cartons',
     metaDescription:
-      'Custom printed cardboard cereal boxes for granola, muesli and breakfast brands. Any size, liner-ready, from $0.20 a box with a 100 minimum and free US shipping.',
+      'Custom printed cardboard cereal boxes for granola, muesli and breakfast brands. Any size, liner-ready, starting from $0.20 per box with a minimum order (MOQ) of 100 and free US shipping.',
     excerpt:
       'Shelf-ready cereal cartons for granola, oats, muesli and puffed snacks, printed on all six panels and sized to fit your inner bag and your fill weight.',
     highlights: [
@@ -189,7 +189,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
 <h2>Ordering your cereal cartons</h2>
 <p>Send your filled liner size, product name, flavor count and target quantity. We return a quote, usually within one business day.</p>
 <p>Our team gives free design support and builds the dieline. You approve a digital proof that shows every panel. Production takes 7–10 business days after approval.</p>
-<p>The minimum is 100 boxes. Pricing starts at $0.20 per box and depends on size, board, printing and quantity, so a short test run is affordable before a grocery launch.</p>`,
+<p>The minimum is 100 boxes. Pricing starts from $0.20 per box and depends on size, board, printing and quantity, so a short test run is affordable before a grocery launch.</p>`,
     specs: [
       ['Box style', 'Tall glued carton with top and bottom flaps'],
       ['Board options', 'White folding paperboard, kraft board, coated board'],
@@ -202,7 +202,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       ['Minimum order', '100 boxes'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free anywhere in the US, delivered flat'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
     ],
     faqs: [
       { q: 'Do the cartons come with an inner liner bag?', a: 'We make the printed carton. Most brands source the liner bag separately, and we size the carton around your filled bag.' },
@@ -212,7 +212,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       { q: 'Will the cartons arrive assembled?', a: 'They arrive flat with the side seam glued. You fold them open, insert the filled bag and close the flaps.' },
       { q: 'Can you add a window to show the cereal?', a: 'Yes. A die-cut window with clear film works well for clusters and premium mixes.' },
       { q: 'How many cartons do I need to order?', a: 'The minimum is 100 boxes, which suits test flavors, markets and first retail pitches.' },
-      { q: 'What affects the price of a cereal box?', a: 'Size, board grade, print method, finishes, windows and quantity all affect cost. Pricing starts at $0.20 per box.' },
+      { q: 'What affects the price of a cereal box?', a: 'Size, board grade, print method, finishes, windows and quantity all affect cost. Pricing starts from $0.20 per box.' },
     ],
     related: [
       '/product/cardboard-snack-boxes/',
@@ -225,7 +225,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
   'cardboard-blind-boxes': {
     metaTitle: 'Cardboard Blind Boxes | Custom Mystery Box Packaging',
     metaDescription:
-      'Custom cardboard blind boxes for collectible figures, pins and surprise toys. Identical outer print, sealed for the reveal. From $0.20 a box, 100 minimum.',
+      'Custom cardboard blind boxes for collectible figures, pins and surprise toys. Identical outer print, sealed for the reveal. Starting from $0.20 per box, MOQ 100.',
     excerpt:
       'Mystery packaging for collectible series: identical outer boxes that hide which figure, pin or charm is inside until the buyer tears the seal.',
     highlights: [
@@ -299,7 +299,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
 <h2>Ordering blind boxes for your series</h2>
 <p>Tell us the series size, the largest piece, your sales channel and the quantity. A quote follows, usually within one business day.</p>
 <p>Our team helps with the dieline and artwork at no charge, then sends a digital proof. Production finishes 7–10 business days after you approve it.</p>
-<p>The minimum is 100 boxes. Prices start at $0.20 per box and change with size, board, printing and quantity. That makes a limited first drop practical before you scale the next series.</p>`,
+<p>The minimum is 100 boxes. Prices start from $0.20 per box and change with size, board, printing and quantity. That makes a limited first drop practical before you scale the next series.</p>`,
     specs: [
       ['Box style', 'Reverse tuck end, tear-strip cube, lid and base, sleeve and tray'],
       ['Board options', 'Folding paperboard, kraft, rigid board'],
@@ -312,7 +312,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       ['Minimum order', '100 boxes'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free anywhere in the US'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
     ],
     faqs: [
       { q: 'Will every box in my series look the same?', a: 'Yes. One shared design is printed across the run so no box reveals which piece is inside.' },
@@ -335,7 +335,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
   'cardboard-press-on-nail-boxes': {
     metaTitle: 'Cardboard Press-On Nail Boxes | Custom Nail Packaging',
     metaDescription:
-      'Custom cardboard press-on nail boxes with trays for every nail size, glue tab and file slots. From $0.20 a box, 100 minimum, free US shipping and proof.',
+      'Custom cardboard press-on nail boxes with trays for every nail size, glue tab and file slots. Starting from $0.20 per box, MOQ 100, free US shipping and proof.',
     excerpt:
       'Slim, printed boxes for press-on nail sets, with a die-cut tray that holds each size in order plus room for glue, adhesive tabs and a mini file.',
     highlights: [
@@ -422,7 +422,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       ['Minimum order', '100 boxes'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free anywhere in the US'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
     ],
     faqs: [
       { q: 'Can the tray hold each nail in its own slot?', a: 'Yes. We die-cut a slot for every nail and can print the size number under each one.' },
@@ -432,7 +432,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       { q: 'Do you offer a window lid?', a: 'Yes. A clear window lets shoppers see the nail art without opening the box.' },
       { q: 'Will the box fit in a padded mailer?', a: 'The slim formats are designed for padded mailers and small shippers to keep postage low.' },
       { q: 'What is the lowest order quantity?', a: 'You can order from 100 boxes, which suits small drops and seasonal sets.' },
-      { q: 'How is the price worked out?', a: 'Pricing starts at $0.20 per box and depends on size, board, printing, finishes and quantity.' },
+      { q: 'How is the price worked out?', a: 'Pricing starts from $0.20 per box and depends on size, board, printing, finishes and quantity.' },
     ],
     related: [
       '/product/cardboard-cosmetic-packaging/',
@@ -445,7 +445,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
   'cardboard-cowboy-hat-boxes': {
     metaTitle: 'Cardboard Cowboy Hat Boxes | Custom Western Hat Boxes',
     metaDescription:
-      'Custom cardboard cowboy hat boxes that protect the crown and brim. Round or square, with handles and inserts. From $0.20 a box, 100 minimum, free US shipping.',
+      'Custom cardboard cowboy hat boxes that protect the crown and brim. Round or square, with handles and inserts. Starting from $0.20 per box, MOQ 100, free US shipping.',
     excerpt:
       'Sturdy hat boxes sized for western hats, with room for a wide brim, a crown support to keep the shape and an optional carry handle.',
     highlights: [
@@ -523,7 +523,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
 
 <h2>How to order cowboy hat boxes</h2>
 <p>Send your hat dimensions, the box style you like and the quantity you need. We reply with a quote, usually within one business day.</p>
-<p>Our design team helps with layout at no cost and sends a digital proof for approval. The minimum order is 100 boxes. Pricing starts at $0.20 per box, with the final cost set by size, board, printing and quantity.</p>`,
+<p>Our design team helps with layout at no cost and sends a digital proof for approval. The minimum order is 100 boxes. Pricing starts from $0.20 per box, with the final cost set by size, board, printing and quantity.</p>`,
     specs: [
       ['Box style', 'Round, square or octagon with lid; corrugated shipping carton'],
       ['Board options', 'Single-wall or double-wall corrugated, rigid board, kraft'],
@@ -536,7 +536,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       ['Minimum order', '100 boxes'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free anywhere in the US'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
     ],
     faqs: [
       { q: 'How do I measure my hat for a box?', a: 'Measure the brim at its widest point and the crown at its tallest, then add clearance on every side.' },
@@ -546,7 +546,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       { q: 'Which board is best for mailing hats?', a: 'Single-wall corrugated works for most orders. Double-wall adds protection for long routes and heavy stacking.' },
       { q: 'Can I use kraft board for a western look?', a: 'Yes. Kraft gives a rustic feel and pairs well with a simple one-color logo.' },
       { q: 'What is the smallest order?', a: 'The minimum order is 100 boxes.' },
-      { q: 'What do hat boxes cost?', a: 'Pricing starts at $0.20 per box and depends on size, board, printing, inserts and quantity.' },
+      { q: 'What do hat boxes cost?', a: 'Pricing starts from $0.20 per box and depends on size, board, printing, inserts and quantity.' },
     ],
     related: [
       '/product/round-cardboard-boxes/',
@@ -559,7 +559,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
   'cardboard-board-game-boxes': {
     metaTitle: 'Cardboard Board Game Boxes | Custom Game Packaging',
     metaDescription:
-      'Custom cardboard board game boxes with rigid lid and base, inner trays and wrapped artwork. From $0.20 a box, 100 minimum, free US shipping and free proof.',
+      'Custom cardboard board game boxes with rigid lid and base, inner trays and wrapped artwork. Starting from $0.20 per box, MOQ 100, free US shipping and free proof.',
     excerpt:
       'Rigid lid-and-base game boxes with wrapped artwork, built to hold your board, cards, tokens and rulebook in organized trays for indie and established publishers.',
     highlights: [
@@ -633,7 +633,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
 
 <h2>How to order your game boxes</h2>
 <p>Tell us the box format, the board size, your component list and the quantity. We return a quote, usually within one business day.</p>
-<p>Free design support helps you place art on the dieline. You approve a digital proof before production starts. The minimum order is 100 boxes, so a short run for playtesters is practical. Pricing starts at $0.20 per box and depends on size, board, printing, inserts and quantity.</p>`,
+<p>Free design support helps you place art on the dieline. You approve a digital proof before production starts. The minimum order is 100 boxes, so a short run for playtesters is practical. Pricing starts from $0.20 per box and depends on size, board, printing, inserts and quantity.</p>`,
     specs: [
       ['Box style', 'Rigid lid and base, drawer box, tuck box, magnetic book box'],
       ['Board options', 'Rigid board, folding paperboard, kraft, corrugated shippers'],
@@ -646,7 +646,7 @@ export const CONTENT_A: Record<string, NewProductContent> = {
       ['Minimum order', '100 boxes'],
       ['Turnaround', '7–10 business days after proof approval'],
       ['Shipping', 'Free anywhere in the US'],
-      ['Price', 'From $0.20 per box'],
+      ['Price', 'Starting from $0.20 per box'],
     ],
     faqs: [
       { q: 'Which build is standard for board games?', a: 'A rigid lid and base wrapped in printed paper is the classic choice, because it stays square and stacks well.' },

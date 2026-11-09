@@ -76,7 +76,7 @@ ${specTable('Common part types and what protects them', ['Part type', 'Box', 'In
     { q: 'What box sizes do moving and storage companies near the bases stock?', a: 'Small, medium and large, plus a lidded storage box. Small double wall boxes carry books and tools, and large light boxes take bedding and clothing on top of the stack.' },
     { q: 'When should a Jacksonville business stock up before storm season?', a: 'In spring, before June. Store the boxes flat, off the floor and away from outside walls. Flat board keeps its strength far better than assembled cartons.' },
     { q: 'How are auto parts kept from damaging each other in one box?', a: 'With slotted dividers or a cell partition. Each part sits in its own space, so finished faces never rub and heavy pieces cannot slide into light ones.' },
-    { q: 'Can you print a contents list on a storm kit box?', a: 'Yes. Most kit boxes carry the contents and a check-by date on the lid. Digital printing keeps short runs of 100 to a few hundred affordable.' },
+    { q: 'Can you print a contents list on a storm kit box?', a: 'Yes. Most kit boxes carry the contents and a check-by date on the lid. Digital printing keeps short runs, from the 100-box minimum order (MOQ) to a few hundred, affordable.' },
     { q: 'How fast can a Jacksonville order arrive?', a: 'Production takes 7 to 10 business days after artwork approval, then free shipping anywhere in the US. Quotes usually come back within one business day.' },
   ],
   products: [
@@ -181,7 +181,7 @@ ${specTable('What each freight mode asks of a box', ['Mode', 'Main stress', 'Wha
     { q: 'Why does intermodal freight damage boxes that trucks do not?', a: 'Rail cars bump and jolt as they couple and brake. Loose loads slide into each other, so fill voids, strap the pallet and keep the load tight.' },
     { q: 'How long should a poster tube be?', a: 'A little longer than the rolled print, so the edges stay clear of the end caps. Choose a thick wall for anything going through the parcel network.' },
     { q: 'Where should hand holes go on a heavy feed box?', a: 'High on the side panel and away from the corners. The corners carry the stack, so cutting there costs far more strength than cutting the middle of a panel.' },
-    { q: 'What does a small run of boot boxes cost?', a: 'Prices start at $0.20 a box, and the final figure depends on size, board, printing and quantity. The minimum is 100 boxes, with free shipping anywhere in the US.' },
+    { q: 'What does a small run of boot boxes cost?', a: 'Prices start from $0.20 per box, and the final figure depends on size, board, printing and quantity. The minimum is 100 boxes, with free shipping anywhere in the US.' },
   ],
   products: [
     { path: '/product/cardboard-shoulder-boxes/', note: 'Shoulder boxes for western wear shops packing belts, bandanas and hat accessories, with a lid that lifts cleanly for a gift-ready reveal.', industry: 'Apparel & footwear' },
@@ -286,7 +286,7 @@ ${specTable('A typical apparel box ladder', ['Size', 'What it carries', 'Share o
     { q: 'What makes a mailer resealable for returns?', a: 'A second adhesive strip on the closing flap, placed far enough from the first that the flap still closes cleanly. The customer peels the liner and closes the same box.' },
     { q: 'Is a returns-friendly mailer worth the extra cost?', a: 'In apparel, almost always. The strip adds a few cents, while a return that needs a new box adds a whole box plus the labor to pack it.' },
     { q: 'Why does apparel ship in shallow boxes rather than cubes?', a: 'Folded clothing is wide and flat. A shallow box sized to the fold stops the stack shifting and sits lower on dimensional weight, so it ships for less.' },
-    { q: 'How do I run a packaging test with several designs?', a: 'Keep one box structure and vary only the print. Digital printing needs no plates, so several short runs of 100 or more cost little more than one run.' },
+    { q: 'How do I run a packaging test with several designs?', a: 'Keep one box structure and vary only the print. Digital printing needs no plates, so several short runs, each at the 100-box minimum (MOQ) or more, cost little more than one run.' },
     { q: 'How should candles be packed for hot delivery vans?', a: 'Upright, with the lid held down and the jar held still by a partition or cradle. Softened wax shifts if the jar can tilt.' },
     { q: 'When should boxes for August move-in be ordered?', a: 'By early July. Production takes 7 to 10 business days after artwork approval, and regional freight gets busier as summer ends.' },
     { q: 'Can deliveries follow a monthly schedule?', a: 'Yes. Agree an annual quantity for the volume price and take delivery monthly, which keeps pick-area space free. Tell us the pattern at quote stage.' },

@@ -24,7 +24,7 @@ export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
 <tr><th scope="row">Cosmetics and skincare</th><td>Front or side panel</td><td>Clear film</td></tr>
 <tr><th scope="row">Apparel and accessories</th><td>Lid or front panel</td><td>Either works</td></tr>
 </tbody></table></div>
-<p>Custom boxes with windows start at $0.20 a box, with a 100-box minimum and free shipping anywhere in the US. Production takes 7–10 business days after you approve the proof. If the box will sit on a store shelf, <a href="/resources/retail-packaging-guide/">our guide to retail packaging design</a> is a useful next read.</p>`,
+<p>Custom boxes with windows start from $0.20 per box, with a minimum order (MOQ) of 100 boxes and free shipping anywhere in the US. Production takes 7–10 business days after you approve the proof. If the box will sit on a store shelf, <a href="/resources/retail-packaging-guide/">our guide to retail packaging design</a> is a useful next read.</p>`,
   },
   '/product/cardboard-poster-shipping-tubes/': {
     h2: 'Wholesale mailing tubes and cardboard shipping tubes',
@@ -35,7 +35,7 @@ export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
   <li><strong>Length.</strong> The rolled width plus a little room at each end cap.</li>
   <li><strong>Finish.</strong> Plain kraft for transit, or printed for retail and gifting.</li>
 </ul>
-<p>Buying cardboard tube packaging in bulk lowers the price per tube. Orders start at 100 tubes, from $0.30 each, with free shipping anywhere in the US. For a very large or heavy roll, <a href="/resources/how-to-choose-a-shipping-box/">our guide to choosing shipping packaging</a> explains when to step up the wall strength.</p>`,
+<p>Buying cardboard tube packaging in bulk lowers the price per tube. Orders start at 100 tubes, starting from $0.30 per box, with free shipping anywhere in the US. For a very large or heavy roll, <a href="/resources/how-to-choose-a-shipping-box/">our guide to choosing shipping packaging</a> explains when to step up the wall strength.</p>`,
   },
   '/product/cardboard-popcorn-packaging-boxes/': {
     h2: 'Popcorn boxes wholesale for cinemas, fairs and events',
@@ -45,7 +45,7 @@ export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
   <li><strong>Choose open-top or lidded.</strong> Open tops are fastest at the counter. Lids keep popcorn clean when boxes are carried or stacked.</li>
   <li><strong>Add your print.</strong> Brand colors and a logo make each box easy to recognize across a snack range.</li>
 </ol>
-<p>Popcorn packaging is made to order from 100 boxes, from $0.30 a box. Every order includes free design help and free US shipping, with production in 7–10 business days.</p>`,
+<p>Popcorn packaging is made to order from 100 boxes, starting from $0.30 per box. Every order includes free design help and free US shipping, with production in 7–10 business days.</p>`,
   },
   '/product/cardboard-recycled-kraft-boxes/': {
     h2: 'Recycled box board: what recycled cardboard boxes are made of',
@@ -65,7 +65,7 @@ export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
 <tr><th scope="row">The insert</th><td>Gives each piece its own cell so shells and toppings do not rub.</td></tr>
 <tr><th scope="row">The lid</th><td>Closes cleanly for counter sales, gifting and corporate orders.</td></tr>
 </tbody></table>
-<p>Chocolate boxes are made to order in any size, from 100 boxes at $0.30 a box. <a href="/resources/cardboard-box-inserts-guide/">Our guide to box inserts</a> explains how to size the cells for each piece.</p>`,
+<p>Chocolate boxes are made to order in any size, from 100 boxes at $0.30 per box. <a href="/resources/cardboard-box-inserts-guide/">Our guide to box inserts</a> explains how to size the cells for each piece.</p>`,
   },
   '/product/cardboard-noodle-boxes/': {
     h2: 'Noodle box sizes and portions',
@@ -76,7 +76,7 @@ export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
 <tr><th scope="row">Large</th><td>Big appetites, combos and delivery bundles</td></tr>
 <tr><th scope="row">Family</th><td>Sharing portions for group orders and events</td></tr>
 </tbody></table>
-<p>Every size is made to order, plain or printed, from 100 boxes at $0.30 a box. Takeout noodle boxes ship free anywhere in the US, and production takes 7–10 business days.</p>`,
+<p>Every size is made to order, plain or printed, from 100 boxes at $0.30 per box. Takeout noodle boxes ship free anywhere in the US, and production takes 7–10 business days.</p>`,
   },
   '/product/cardboard-product-packaging/': {
     h2: 'Printed cardboard packaging and product cartons',
@@ -87,7 +87,7 @@ export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
   <li><strong>Pick the print method:</strong> digital for short runs, offset or flexo from about 500 boxes.</li>
   <li><strong>Approve a proof</strong> before anything is printed.</li>
 </ol>
-<p>Custom product boxes start at $0.30 a box with a 100-box minimum. <a href="/resources/custom-box-printing-methods/">Our guide to box printing methods</a> compares the print options side by side.</p>`,
+<p>Custom product boxes start from $0.30 per box with a minimum order (MOQ) of 100 boxes. <a href="/resources/custom-box-printing-methods/">Our guide to box printing methods</a> compares the print options side by side.</p>`,
   },
   '/product/cardboard-pillow-packaging-boxes/': {
     h2: 'Cardboard pillow boxes wholesale',
@@ -97,7 +97,7 @@ export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
   <li><strong>Board:</strong> kraft for a natural look, or white board for bright print.</li>
   <li><strong>Print:</strong> plain, or printed with your logo and brand colors.</li>
 </ul>
-<p>Pillow packaging boxes are sold wholesale from 100 boxes, from $0.30 a box. Because they ship flat, a large order takes little storage space until you need it. Free design help and free US shipping come with every order.</p>`,
+<p>Pillow packaging boxes are sold wholesale from 100 boxes, starting from $0.30 per box. Because they ship flat, a large order takes little storage space until you need it. Free design help and free US shipping come with every order.</p>`,
   },
   '/product/cardboard-corporate-gift-packaging/': {
     h2: 'Corporate gifting packaging with inserts',

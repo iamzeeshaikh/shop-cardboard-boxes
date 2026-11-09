@@ -71,7 +71,7 @@ ${specTable('Specifying boxes for Alaska-bound freight', ['Stage', 'What the box
     },
     {
       h2: 'Ordering for a Seattle schedule',
-      html: `<p>Orders start at 100 boxes, prices start at $0.20 a box, and shipping is free anywhere in the US. Production takes 7–10 business days, and quotes usually come back within one business day.</p>
+      html: `<p>Orders start at 100 boxes, prices start from $0.20 per box, and shipping is free anywhere in the US. Production takes 7–10 business days, and quotes usually come back within one business day.</p>
 <p>For Seattle buyers the useful habit is ordering against storage time rather than lead time. Split a large order into two or three deliveries across the rainy season so no pallet sits for months. For the statewide picture, including tree fruit and export trays, see the <a href="/locations/washington/">Washington state packaging overview</a>.</p>`,
     },
   ],
@@ -174,7 +174,7 @@ ${specTable('Snack and natural food cartons: what each needs', ['Product', 'Main
       h2: 'Shipping from Denver to the wider region',
       html: `<p>Denver is the largest city for several hundred miles in every direction, so many local brands sell into Wyoming, Montana, New Mexico and Utah from here. Long ground legs across empty country mean few transfers but long hours of vibration.</p>
 <p>For those long hauls, a box packed tight and taped across both seams matters more than the board grade, because few transfers means the risk is steady vibration rather than drops.</p>
-<p>Orders start at 100 boxes and ship free anywhere in the US. Prices start at $0.20 a box, and quotes usually return within one business day. Outdoor gear and natural foods, which are strong across the rest of the state, are covered on the <a href="/locations/colorado/">Colorado state packaging page</a>.</p>`,
+<p>Orders start at 100 boxes and ship free anywhere in the US. Prices start from $0.20 per box, and quotes usually return within one business day. Outdoor gear and natural foods, which are strong across the rest of the state, are covered on the <a href="/locations/colorado/">Colorado state packaging page</a>.</p>`,
     },
   ],
   faqHeading: 'Denver packaging questions',
@@ -269,7 +269,7 @@ ${specTable('Moving box sizes that actually get used', ['Size', 'Internal', 'Hol
     },
     {
       h2: 'Short runs for campus shops and new brands',
-      html: `<p>Minimum order is 100 boxes. That is genuinely the floor rather than a headline, and it suits a first production run, a campus bookstore promotion, a seasonal one-off or a market stall. Prices start at $0.20 a box, and delivery is free anywhere in the US.</p>
+      html: `<p>Minimum order is 100 boxes. That is genuinely the floor rather than a headline, and it suits a first production run, a campus bookstore promotion, a seasonal one-off or a market stall. Prices start from $0.20 per box, and delivery is free anywhere in the US.</p>
 <p>Free design support is included, which helps a first-time brand that has a logo but no dieline yet.</p>
 <p>Digital print is usually the cheaper route below about 500 units, while offset and flexo take over from about there. How the methods compare on cost and detail is set out in the <a href="/resources/custom-box-printing-methods/">custom box printing methods guide</a>.</p>`,
     },
@@ -390,7 +390,7 @@ ${specTable('Music merchandise: how it fails and what fixes it', ['Item', 'Typic
     {
       h2: 'Hitting a release, tour or event date',
       html: `<p>Album releases, tour launches, conventions at the Music City Center and wedding weekends all run on fixed dates. Production is 7–10 business days from artwork approval, plus transit, and delivery is free anywhere in the US.</p>
-<p>Send dimensions early so the dieline can be cut while artwork is still moving, which is where most schedules lose time. Orders start at 100 boxes and prices start at $0.20 a box. For airfreight sizing and apparel merchandise across the state, see the <a href="/locations/tennessee/">Tennessee state packaging page</a>.</p>`,
+<p>Send dimensions early so the dieline can be cut while artwork is still moving, which is where most schedules lose time. Orders start at 100 boxes and prices start from $0.20 per box. For airfreight sizing and apparel merchandise across the state, see the <a href="/locations/tennessee/">Tennessee state packaging page</a>.</p>`,
     },
   ],
   faqHeading: 'Nashville packaging questions',
@@ -495,7 +495,7 @@ ${specTable('Turning an internal size into a billable size', ['Board', 'Add per 
       h2: 'Fulfillment along the perimeter',
       html: `<p>Much of the Southeast's e-commerce is packed in fulfillment buildings around the Atlanta perimeter, along I-85 toward Gwinnett and I-75 toward the south side. Brands that use these warehouses often send in their own branded boxes.</p>
 <p>Fulfillment centers charge for storage by space and for packing by time. A brand that sends in five box sizes when two would do pays for both.</p>
-<p>Keep the box count per product low, label cartons clearly for receiving, and match box sizes to the packing station, not just the product. Orders start at 100 boxes, prices start at $0.20 a box, and quotes usually return within one business day. For more on packing for online orders, read the <a href="/resources/ecommerce-packaging-guide/">e-commerce packaging guide for online brands</a>.</p>`,
+<p>Keep the box count per product low, label cartons clearly for receiving, and match box sizes to the packing station, not just the product. Orders start at 100 boxes, prices start from $0.20 per box, and quotes usually return within one business day. For more on packing for online orders, read the <a href="/resources/ecommerce-packaging-guide/">e-commerce packaging guide for online brands</a>.</p>`,
     },
   ],
   faqHeading: 'Atlanta packaging questions',

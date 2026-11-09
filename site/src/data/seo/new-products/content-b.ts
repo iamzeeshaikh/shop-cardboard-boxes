@@ -4,7 +4,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
   'cardboard-spice-gift-boxes': {
     metaTitle: 'Cardboard Spice Gift Boxes - Custom Printed Sets',
     metaDescription:
-      'Custom cardboard spice gift boxes with jar inserts, windows and full-color print. From $0.20 per box, 100 minimum, free US shipping, 7-10 day production.',
+      'Custom cardboard spice gift boxes with jar inserts, windows and full-color print. Starting from $0.20 per box, MOQ 100, free US shipping, 7-10 day production.',
     excerpt:
       'Printed spice gift boxes built around your jars, tins or pouches, with die-cut inserts that keep every flavor upright from the packing table to the gift recipient.',
     highlights: [
@@ -74,7 +74,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
 
 <h2>How to Order</h2>
 <p>Ordering takes a few steps and most of the work sits with us.</p>
-<p>Send the jar size, the number per set and a rough idea of the look you want. We reply with a quote, usually within one business day. Prices start at $0.20 per box, and the final figure depends on size, board, printing and quantity.</p>
+<p>Send the jar size, the number per set and a rough idea of the look you want. We reply with a quote, usually within one business day. Prices start from $0.20 per box, and the final figure depends on size, board, printing and quantity.</p>
 <p>Our team offers free design support and sends a digital proof showing the layout, cut lines and insert. Once you approve it, production takes 7 to 10 business days. The minimum order is 100 boxes, and shipping is free anywhere in the US. Boxes arrive flat to save storage space, ready to fold and fill.</p>
 <p>Planning a holiday collection? Order early so your sets are packed before the busy season begins.</p>`,
     specs: [
@@ -106,7 +106,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
   'cardboard-scarf-boxes': {
     metaTitle: 'Cardboard Scarf Boxes - Custom Printed Gift Packaging',
     metaDescription:
-      'Custom printed cardboard scarf boxes for silk, wool and cashmere. Flat, lid and base or magnetic styles, from $0.20 per box, 100 minimum, free US shipping.',
+      'Custom printed cardboard scarf boxes for silk, wool and cashmere. Flat, lid and base or magnetic styles, starting from $0.20 per box, MOQ 100, free US shipping.',
     excerpt:
       'Shallow printed scarf boxes sized to your folded silk, wool or cashmere pieces, with tissue-friendly interiors and lids that lift away cleanly for a proper gift reveal.',
     highlights: [
@@ -177,7 +177,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
 </ol>
 
 <h2>Placing Your Order</h2>
-<p>Tell us the folded size of your scarf, the style you prefer and how many boxes you need. We usually send a quote within one business day. Pricing starts at $0.20 per box and moves with size, board, printing and quantity.</p>
+<p>Tell us the folded size of your scarf, the style you prefer and how many boxes you need. We usually send a quote within one business day. Pricing starts from $0.20 per box and moves with size, board, printing and quantity.</p>
 <p>Free design support is included. We prepare a digital proof that shows the dieline, the artwork placement and any window or foil. After you approve it, production runs 7 to 10 business days.</p>
 <p>The minimum order is 100 boxes. Delivery is free to any US address. Paperboard and mailer styles arrive flat; rigid boxes arrive assembled and ready for tissue and fabric.</p>`,
     specs: [
@@ -208,7 +208,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
   'cardboard-action-figure-packaging': {
     metaTitle: 'Cardboard Action Figure Packaging - Custom Window Boxes',
     metaDescription:
-      'Custom action figure packaging with clear windows, card trays, hang tabs and collector-grade print. From $0.20 per box, 100 minimum, free US shipping.',
+      'Custom action figure packaging with clear windows, card trays, hang tabs and collector-grade print. Starting from $0.20 per box, MOQ 100, free US shipping.',
     excerpt:
       'Window-front cardboard packaging for action figures and collectible toys, with a formed card tray that holds the pose, its accessories and the corners crisp for collectors.',
     highlights: [
@@ -280,7 +280,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
 </ol>
 
 <h2>Starting an Order</h2>
-<p>Send us the figure height, width and depth, a photo of the pose and a list of accessories. A quote normally arrives within one business day. Prices start at $0.20 per box and depend on size, board, printing and quantity.</p>
+<p>Send us the figure height, width and depth, a photo of the pose and a list of accessories. A quote normally arrives within one business day. Prices start from $0.20 per box and depend on size, board, printing and quantity.</p>
 <p>Design help is free. Our team lays out the dieline with the window and tray, then sends a digital proof for approval. Production takes 7 to 10 business days from that sign-off.</p>
 <p>The minimum run is 100 boxes, and delivery anywhere in the US costs nothing extra. Boxes ship flat with the window film already applied, so they are ready to fold, load and seal.</p>
 <p>Launching a series? Ask for a shared template so every figure in the line has the same box height and matching spine art, which looks striking when collectors line them up.</p>`,
@@ -313,7 +313,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
   'cardboard-match-boxes': {
     metaTitle: 'Cardboard Match Boxes - Custom Printed Slide Matchboxes',
     metaDescription:
-      'Custom printed cardboard match boxes with slide trays and sleeves for hotels, cafes, candles and events. From $0.20 per box, 100 minimum, free US shipping.',
+      'Custom printed cardboard match boxes with slide trays and sleeves for hotels, cafes, candles and events. Starting from $0.20 per box, MOQ 100, free US shipping.',
     excerpt:
       'Classic slide-and-shell matchboxes printed with your logo, sized for standard or long matches, with the striker panel planned in from the start of the design.',
     highlights: [
@@ -414,7 +414,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
   'cardboard-tissue-boxes': {
     metaTitle: 'Cardboard Tissue Boxes - Custom Printed Dispenser Cartons',
     metaDescription:
-      'Custom printed cardboard tissue boxes in cube and flat formats with dispenser openings and film slots. From $0.20 per box, 100 minimum, free US shipping.',
+      'Custom printed cardboard tissue boxes in cube and flat formats with dispenser openings and film slots. Starting from $0.20 per box, MOQ 100, free US shipping.',
     excerpt:
       'Printed tissue dispenser cartons in cube and flat formats, with a perforated or die-cut opening that lets each sheet pull through cleanly while your logo stays in view.',
     highlights: [
@@ -422,7 +422,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
       'Perforated tear-out opening',
       'Optional film slot for clean pulls',
       'Branding on all six panels',
-      '100 minimum, free shipping in the US',
+      'MOQ 100, free shipping in the US',
       'Free design and proof',
     ],
     descriptionHtml: `<h2>Why Brands Print Their Own Tissue Boxes</h2>
@@ -481,7 +481,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
 <p>Because people keep a tissue box until it is empty, a clear logo and a contact line on the side can stay in a home for a month or more. Seasonal versions with winter or spring artwork give regular clients a reason to notice the brand again.</p>
 
 <h2>Requesting a Quote</h2>
-<p>Send us the format, the folded stack size, the opening style and your logo or artwork. We usually reply with a quote within one business day. Prices start at $0.20 per box and depend on size, board, printing and quantity.</p>
+<p>Send us the format, the folded stack size, the opening style and your logo or artwork. We usually reply with a quote within one business day. Prices start from $0.20 per box and depend on size, board, printing and quantity.</p>
 <p>Our designers help for free and send a digital proof showing all six panels and the exact opening position. After approval, production takes 7 to 10 business days.</p>
 <p>The minimum order is 100 boxes. Shipping is free anywhere in the US. Cartons arrive flat with the opening already cut and any film applied, ready for you or your converter to fill.</p>`,
     specs: [
@@ -513,7 +513,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
   'cardboard-belly-band-packaging': {
     metaTitle: 'Cardboard Belly Band Packaging - Custom Printed Wraps',
     metaDescription:
-      'Custom printed belly band packaging that wraps boxes, soaps, candles, apparel and stationery. From $0.20 per band, 100 minimum, free US shipping.',
+      'Custom printed belly band packaging that wraps boxes, soaps, candles, apparel and stationery. Starting from $0.20 per band, MOQ 100, free US shipping.',
     excerpt:
       'Printed paperboard belly bands that wrap around a box, bar, folded garment or stack of cards, adding branding and product details for far less than a fully printed box.',
     highlights: [
@@ -521,7 +521,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
       'Glued, tuck or slot closure',
       'Great for labeling plain stock boxes',
       'Kraft, white or colored stock',
-      '100 minimum, free US shipping',
+      'MOQ 100, free US shipping',
       'Design support included',
     ],
     descriptionHtml: `<h2>What a Belly Band Does</h2>
@@ -581,7 +581,7 @@ export const CONTENT_B: Record<string, NewProductContent> = {
 </ol>
 
 <h2>How to Order Bands</h2>
-<p>Send the item size, the closure you prefer and your artwork. We usually send a quote within one business day. Prices start at $0.20 per band, with the final price set by size, board, printing and quantity.</p>
+<p>Send the item size, the closure you prefer and your artwork. We usually send a quote within one business day. Prices start from $0.20 per band, with the final price set by size, board, printing and quantity.</p>
 <p>Design support is free, and we provide a digital proof showing the flat layout, folds and closure. Production takes 7 to 10 business days after you approve the proof.</p>
 <p>The minimum order is 100 bands. Shipping is free anywhere in the US. Glued bands arrive as flat loops, and open bands arrive as flat strips, ready to wrap.</p>`,
     specs: [

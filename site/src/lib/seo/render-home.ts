@@ -121,19 +121,19 @@ const BUY_ROWS: [string, string, string, string][] = [
 const WHERE_ROWS: [string, string, string][] = [
   ['Office or moving store', 'A few boxes needed today', 'Stock sizes only, no printing, the highest price per box'],
   ['Online marketplace bulk pack', 'Plain shipping cartons in common sizes', 'Fixed sizes, and the board grade is often not stated'],
-  ['Direct from a box maker like us', '100 boxes or more, a custom size or your logo', 'Made to your size from $0.20 a box, free US shipping, 7–10 business days'],
+  ['Direct from a box maker like us', '100 boxes or more, a custom size or your logo', 'Made to your size starting from $0.20 per box, free US shipping, 7–10 business days'],
 ];
 
 function buyingGuideHtml(): string {
   return `<section class="scb-section scb-home-buy">
       <h2>Which box to order for the job</h2>
-      <p class="scb-lede">Every box is made to order in the size you need. Prices start at $0.20 a box. The minimum order is 100 boxes, and shipping inside the US is free.</p>
+      <p class="scb-lede">Every box is made to order in the size you need. Prices start from $0.20 per box. The minimum order is 100 boxes, and shipping inside the US is free.</p>
       ${specTable('Box, board and typical use for each job', ['What you need', 'Box to order', 'Board', 'Typical use'], BUY_ROWS.map((row) => row.map(esc)))}
       <p>Small boxes are what most customers order, because they ship cheaply and sell in large quantities. For heavier loads, <a href="/product/corrugated-cardboard-boxes/">corrugated boxes in double or triple wall</a> carry the weight without a bigger footprint.</p>
     </section>
     <section class="scb-section scb-tinted">
       <h2>How much are cardboard boxes?</h2>
-      <p>Plain boxes start at $0.20 each, and the price per box falls as the order grows. Four things set the final price:</p>
+      <p>Plain boxes start from $0.20 per box, and the price per box falls as the order grows. Four things set the final price:</p>
       <ul>
         <li><strong>Size.</strong> A bigger box uses more board.</li>
         <li><strong>Board grade.</strong> Double and triple wall cost more than single wall.</li>
@@ -238,7 +238,7 @@ export function renderHome(): Snapshot {
   // tile. The second one now names the 100-box minimum, which every page already states.
   const dupHeading = /(<h3 class="elementor-icon-box-title">\s*<span\s*>\s*)Custom Design, Sizes &amp; Style(\s*<\/span>)/g;
   let seen = 0;
-  html = html.replace(dupHeading, (whole, open, close) => (++seen === 2 ? `${open}Low Minimum, From 100 Boxes${close}` : whole));
+  html = html.replace(dupHeading, (whole, open, close) => (++seen === 2 ? `${open}MOQ 100 Boxes${close}` : whole));
 
   // The hero image is the largest contentful paint on the homepage.
   const hero = /<img\b[^>]*\ssrc="(\/wp-content\/uploads\/[^"]+)"/.exec(html);

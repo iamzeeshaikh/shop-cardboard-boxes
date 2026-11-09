@@ -10,6 +10,7 @@ import { PAGE_APPENDS } from '../../data/seo/page-appends';
 import { PRODUCT_SECTIONS } from '../../data/seo/product-search-sections';
 import { LOCATIONS } from '../../data/seo/locations';
 import { usSpellingHtml, usSpellingText } from './us-spelling';
+import { moqHtml, moqJsonLd, moqText } from './moq-wording';
 import { extractProductFaqs } from './extract';
 import { upgradeImages, webpFor } from './images';
 import { repairContent, rewordText } from './repairs';
@@ -118,7 +119,7 @@ function enhanceCategory(snapshot: Snapshot): Snapshot {
       : introBlock + html;
     const additions = NEW_PRODUCTS.filter((product) => content.path === '/products/' || `/product-category/${product.category.slug}/` === content.path);
     if (additions.length) {
-      html += `<div class="scb-append"><section class="scb-section"><h2>${content.path === '/products/' ? 'Newly added box styles' : 'New in this collection'}</h2><p class="scb-lede">Recently added styles, each made to order in your size from $0.20 a box with a 100-box minimum.</p>${productCards(cardsFor(additions.map((product) => product.path)), 4)}</section></div>`;
+      html += `<div class="scb-append"><section class="scb-section"><h2>${content.path === '/products/' ? 'Newly added box styles' : 'New in this collection'}</h2><p class="scb-lede">Recently added styles, each made to order in your size starting from $0.20 per box with a minimum order (MOQ) of 100 boxes.</p>${productCards(cardsFor(additions.map((product) => product.path)), 4)}</section></div>`;
     }
     html += `<div class="scb-append">${content.sections}${faqHtml(withExtraFaqs(content.path, content.faqs), content.faqHeading, content.faqIntro)}${cta(
       content.ctaHeading,
@@ -333,12 +334,14 @@ export function enhance(snapshot: Snapshot): Snapshot {
   else result = enhanceGeneric(snapshot);
   // The recovered WordPress copy is British-spelled on a US site. Visible text, title and
   // description are converted; the protected policy pages and JSON-LD are left as they are.
+  // MOQ / Starting-from wording (owner 2026-11-08) is applied the same way, plus FAQPage text.
   if (!PROTECTED_PATHS.has(snapshot.path)) {
     result = {
       ...result,
-      title: usSpellingText(result.title),
-      description: usSpellingText(result.description),
-      contentHtml: usSpellingHtml(result.contentHtml),
+      title: moqText(usSpellingText(result.title)),
+      description: moqText(usSpellingText(result.description)),
+      contentHtml: moqHtml(usSpellingHtml(result.contentHtml)),
+      jsonLd: moqJsonLd(result.jsonLd),
     };
   }
   cache.set(snapshot.path, result);

@@ -76,7 +76,7 @@ ${specTable('The three constructions compared', ['', 'Single wall', 'Double wall
 <h2>Running two grades side by side</h2>
 <p>Many shippers do not choose one grade. They run single wall for parcel orders and double wall for wholesale cartons that travel on pallets.</p>
 <p>The trick is to keep the internal sizes identical. The same inserts, the same packing instructions and the same product fit then work in both. Only the outer grade changes with the channel.</p>
-<p>Both grades can be ordered as <a href="/product/custom-size-cardboard-boxes/">custom size cardboard boxes</a> from a 100-box minimum, and pricing starts from $0.20 a box. Production runs 7–10 business days after approval, with free shipping inside the US.</p>
+<p>Both grades can be ordered as <a href="/product/custom-size-cardboard-boxes/">custom size cardboard boxes</a> from a minimum order (MOQ) of 100 boxes, and pricing starts from $0.20 per box. Production runs 7–10 business days after approval, with free shipping inside the US.</p>
 
 <h2>The upgrade that usually is not the answer</h2>
 <p>When boxes arrive damaged, the instinct is to move up a wall count. Before doing that, check three things, because each of them is cheaper to fix:</p>
@@ -177,7 +177,7 @@ ${specTable('Where the money actually goes on a typical parcel', ['Cost element'
 
 <h2>From specification to delivered boxes</h2>
 <p>Once the five answers are written down, the order is quick. Send the internal size, the board grade and the quantity. A quote usually comes back within one business day.</p>
-<p>The minimum run is 100 boxes, and pricing starts from $0.20 a box. Design support is free if you want a printed panel or a logo. Production takes 7–10 business days after approval, and shipping inside the US is free.</p>
+<p>The minimum run is 100 boxes, and pricing starts from $0.20 per box. Design support is free if you want a printed panel or a logo. Production takes 7–10 business days after approval, and shipping inside the US is free.</p>
 <p>Keep the written answers with the order. When you reorder or add a new product, they let you check a new size against the old ones in minutes.</p>
 <p>To set the size and see a preview, <a href="/design-your-box/">design your box online</a>.</p>`,
   faqs: [

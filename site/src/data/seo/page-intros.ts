@@ -67,7 +67,7 @@ export const PAGE_INTROS: Record<string, PageIntro> = {
     <li>Measure your product and note the quantity.</li>
     <li>Send us the details for a quote, usually within one business day.</li>
   </ol>
-  <p>Every box is made to order from 100 units, from $0.20 a box, with free design help and free shipping anywhere in the US.</p>
+  <p>Every box is made to order from 100 units, starting from $0.20 per box, with free design help and free shipping anywhere in the US.</p>
 </section>`,
   },
   '/from-round-to-decorative-your-complete-guide-to-cardboard-box-options/': {

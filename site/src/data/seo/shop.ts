@@ -45,7 +45,7 @@ export const shopRoot: CategoryContent = {
     <li><strong>From 100 units.</strong> A genuine minimum rather than a headline. Digital printing makes short runs viable at a sensible unit price.</li>
     <li><strong>Free dieline and artwork setup,</strong> including a print-ready proof before production starts.</li>
     <li><strong>7–10 business days</strong> from artwork approval, with delivery included anywhere in the United States.</li>
-    <li><strong>Pricing from $0.30 per piece,</strong> falling with volume. Board grade, printing and quantity drive the rest.</li>
+    <li><strong>Pricing starting from $0.30 per piece,</strong> falling with volume. Board grade, printing and quantity drive the rest.</li>
   </ul>
   ${linkRow([
     { path: '/design-your-box/', label: 'Design your box' },
