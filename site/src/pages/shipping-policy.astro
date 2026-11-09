@@ -17,7 +17,7 @@ const path = '/shipping-policy/';
 const crumbs = [{ name: 'Home', path: '/' }, { name: 'Shipping Policy', path }];
 
 const FAQS = [
-  { q: 'How much does shipping cost?', a: 'Nothing. Standard delivery anywhere in the United States is included in the price you are quoted. There is no separate shipping line and no minimum order value to qualify — the minimum order (MOQ) of 100 boxes is the only threshold.' },
+  { q: 'How much does shipping cost?', a: 'Nothing. Standard delivery anywhere in the United States is included in the price you are quoted. There is no separate shipping line and no minimum order value to qualify — the 100-box minimum order is the only threshold.' },
   { q: 'How long will my order take?', a: '7–10 business days from artwork approval to delivery. That figure covers both production and transit; it is not production time with shipping added on top.' },
   { q: 'Why does the clock start at artwork approval rather than at checkout?', a: 'Because every box is made to order against a dieline built for your dimensions. Nothing can be cut until the artwork and the specification are signed off, so an order placed today with artwork approved next week ships from next week.' },
   { q: 'What counts as a business day?', a: 'Monday to Friday, excluding United States public holidays. Production runs Monday to Friday; carriers deliver Monday to Saturday, so the last leg can land on a Saturday.' },
@@ -40,7 +40,7 @@ const contentHtml = `<div class="site-content">
         <ul class="scb-intro-facts">
           <li><strong>Free</strong>standard US delivery</li>
           <li><strong>7–10</strong>business days, door to door</li>
-          <li><strong>100</strong>boxes minimum order (MOQ)</li>
+          <li><strong>100</strong>boxes minimum order</li>
         </ul>
       </div>
       <div></div>
@@ -56,7 +56,7 @@ const contentHtml = `<div class="site-content">
       ['<strong>Transit</strong>', '3–4 business days, delivered Monday to Saturday.'],
       ['<strong>Order cut-off</strong>', '2:00 PM Eastern Time. Approvals received after that are treated as the next business day.'],
       ['<strong>Destinations</strong>', 'All fifty United States. Outside the US, freight is quoted separately before you commit.'],
-      ['<strong>Minimum order</strong>', '100 boxes (MOQ). There is no minimum order <em>value</em> — free delivery applies to every order regardless of what it comes to.'],
+      ['<strong>Minimum order</strong>', '100 boxes. There is no minimum order <em>value</em> — free delivery applies to every order regardless of what it comes to.'],
       ['<strong>Currency</strong>', 'All prices, quotes and shipping are in United States dollars (USD).'],
     ])}
   </section>
