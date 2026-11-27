@@ -4,6 +4,7 @@ import { toSnapshot } from '../../lib/seo/chrome';
 import { resourceBySlug } from '../../data/seo/resources';
 import { breadcrumbHtml, breadcrumbJsonLd, faqHtml, faqJsonLd, esc, abs, withExtraFaqs } from '../../lib/seo/util';
 import { cta } from '../../lib/seo/blocks';
+import searchIndex from '../../../public/product-search.json';
 
 const slug = Astro.params.slug ?? '';
 const resource = resourceBySlug.get(slug);
@@ -20,6 +21,12 @@ const asideLinks = (heading: string, links: { path: string; label: string }[]) =
   ? `<div class="scb-aside"><h2>${esc(heading)}</h2><ul>${links.map((link) => `<li><a href="${esc(link.path)}">${esc(link.label)}</a></li>`).join('')}</ul></div>`
   : '';
 
+// Featured image: the main catalog photo of the product the post names.
+const heroImage = resource.heroProduct
+  ? (searchIndex as { path: string; title: string; image: string }[]).find((record) => record.path === resource.heroProduct)
+  : undefined;
+const heroAlt = heroImage ? resource.heroAlt || `${heroImage.title} product photo` : '';
+
 const updated = new Date(resource.updated).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 
 const contentHtml = `<div class="site-content">
@@ -35,7 +42,7 @@ const contentHtml = `<div class="site-content">
           <li><strong>${esc(updated)}</strong>last reviewed</li>
         </ul>
       </div>
-      <div></div>
+      <div>${heroImage ? `<img class="scb-intro-photo" src="${esc(heroImage.image)}" alt="${esc(heroAlt)}" width="1080" height="1080" loading="eager" decoding="async" fetchpriority="high" />` : ''}</div>
     </div>
   </div>
   <div class="scb-article">
@@ -59,7 +66,9 @@ const jsonLd = [
     headline: resource.h1,
     description: resource.description,
     url: abs(path),
+    ...(resource.published ? { datePublished: resource.published } : {}),
     dateModified: resource.updated,
+    ...(heroImage ? { image: abs(heroImage.image) } : {}),
     author: { '@type': 'Organization', name: 'Shop Cardboard Boxes', url: abs('/') },
     publisher: { '@type': 'Organization', name: 'Shop Cardboard Boxes', url: abs('/') },
     mainEntityOfPage: abs(path),
@@ -74,6 +83,14 @@ const snapshot = toSnapshot({
   description: resource.description,
   contentHtml,
   jsonLd,
+  metaTags: heroImage ? [
+    '<meta property="og:type" content="article" />',
+    `<meta property="og:title" content="${esc(resource.title)}" />`,
+    `<meta property="og:description" content="${esc(resource.description)}" />`,
+    `<meta property="og:url" content="${abs(path)}" />`,
+    `<meta property="og:image" content="${abs(heroImage.image)}" />`,
+    '<meta name="twitter:card" content="summary_large_image" />',
+  ].join('\n') : undefined,
   bodyClass: 'scb-resource',
 });
 ---

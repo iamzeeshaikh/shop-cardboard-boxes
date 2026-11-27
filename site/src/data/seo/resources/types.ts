@@ -13,6 +13,12 @@ export interface Resource {
   /** Hub grouping. */
   topic: 'Specification' | 'Materials' | 'Shipping' | 'Design and print' | 'Sustainability' | 'By industry';
   updated: string;
+  /** First publication date (YYYY-MM-DD). Set on dated posts; feeds Article datePublished. */
+  published?: string;
+  /** Path of a catalog product (e.g. '/product/cardboard-mailing-boxes/') whose main photo is the featured image. */
+  heroProduct?: string;
+  /** Alt text for the featured image. */
+  heroAlt?: string;
   readingMinutes: number;
   /** Full article HTML. Deliberately different from article to article. */
   body: string;
