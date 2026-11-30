@@ -2494,5 +2494,149 @@
     "categories": [
       "Cardboard Boxes By Functionality"
     ]
+  },
+  {
+    "id": 4025,
+    "merchantId": "gla_4025",
+    "title": "Cardboard Tuck End Boxes",
+    "path": "/product/cardboard-tuck-end-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/tuck-end-boxes-p1.jpg",
+    "imageAlt": "Cardboard Tuck End Boxes",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4026,
+    "merchantId": "gla_4026",
+    "title": "Straight Tuck End Cardboard Boxes",
+    "path": "/product/straight-tuck-end-cardboard-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/straight-tuck-end-boxes-p1.jpg",
+    "imageAlt": "Straight Tuck End Cardboard Boxes",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4027,
+    "merchantId": "gla_4027",
+    "title": "Reverse Tuck End Cardboard Boxes",
+    "path": "/product/reverse-tuck-end-cardboard-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/reverse-tuck-end-boxes-p1.jpg",
+    "imageAlt": "Reverse Tuck End Cardboard Boxes",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4028,
+    "merchantId": "gla_4028",
+    "title": "Auto Lock Bottom Cardboard Boxes",
+    "path": "/product/auto-lock-bottom-cardboard-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/auto-lock-bottom-boxes-p1.jpg",
+    "imageAlt": "Auto Lock Bottom Cardboard Boxes",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4029,
+    "merchantId": "gla_4029",
+    "title": "Snap Lock Bottom Cardboard Boxes",
+    "path": "/product/snap-lock-bottom-cardboard-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/snap-lock-bottom-boxes-p1.jpg",
+    "imageAlt": "Snap Lock Bottom Cardboard Boxes",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4030,
+    "merchantId": "gla_4030",
+    "title": "Roll End Tuck Top Cardboard Boxes",
+    "path": "/product/roll-end-tuck-top-cardboard-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/roll-end-tuck-top-boxes-p1.jpg",
+    "imageAlt": "Roll End Tuck Top Cardboard Boxes",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4031,
+    "merchantId": "gla_4031",
+    "title": "Two Piece Cardboard Boxes",
+    "path": "/product/two-piece-cardboard-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/two-piece-boxes-p1.jpg",
+    "imageAlt": "Two Piece Cardboard Boxes",
+    "categories": [
+      "Cosmetic and Gift Cardboard Boxes"
+    ]
+  },
+  {
+    "id": 4032,
+    "merchantId": "gla_4032",
+    "title": "Mini Cardboard Boxes With Lids",
+    "path": "/product/mini-cardboard-boxes-with-lids/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/mini-boxes-with-lids-p1.jpg",
+    "imageAlt": "Mini Cardboard Boxes With Lids",
+    "categories": [
+      "Cardboard Boxes by Size and Shape"
+    ]
+  },
+  {
+    "id": 4033,
+    "merchantId": "gla_4033",
+    "title": "Cardboard Window Cartons",
+    "path": "/product/cardboard-window-cartons/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/window-cartons-p1.jpg",
+    "imageAlt": "Cardboard Window Cartons",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4034,
+    "merchantId": "gla_4034",
+    "title": "Tuck Top Cardboard Mailer Boxes",
+    "path": "/product/tuck-top-cardboard-mailer-boxes/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/tuck-top-mailer-boxes-p1.jpg",
+    "imageAlt": "Tuck Top Cardboard Mailer Boxes",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4035,
+    "merchantId": "gla_4035",
+    "title": "Cardboard Mailer Boxes With Inserts",
+    "path": "/product/cardboard-mailer-boxes-with-inserts/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/mailer-boxes-with-inserts-p1.jpg",
+    "imageAlt": "Cardboard Mailer Boxes With Inserts",
+    "categories": [
+      "Cardboard Boxes By Functionality"
+    ]
+  },
+  {
+    "id": 4036,
+    "merchantId": "gla_4036",
+    "title": "Cardboard Folding Carton Inserts",
+    "path": "/product/cardboard-folding-carton-inserts/",
+    "price": "0.2",
+    "image": "/wp-content/uploads/2026/11/folding-carton-inserts-p1.jpg",
+    "imageAlt": "Cardboard Folding Carton Inserts",
+    "categories": [
+      "Packaging For Specific Items"
+    ]
   }
 ]

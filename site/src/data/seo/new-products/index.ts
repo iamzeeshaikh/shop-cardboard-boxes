@@ -5,10 +5,12 @@ import { CONTENT_A } from './content-a';
 import { CONTENT_B } from './content-b';
 import { CONTENT_C } from './content-c';
 import { CONTENT_D } from './content-d';
+import { CONTENT_E } from './content-e';
+import { CONTENT_F } from './content-f';
 
 export type NewProduct = NewProductBase & NewProductContent & { path: string };
 
-const CONTENT: Record<string, NewProductContent> = { ...CONTENT_A, ...CONTENT_B, ...CONTENT_C, ...CONTENT_D };
+const CONTENT: Record<string, NewProductContent> = { ...CONTENT_A, ...CONTENT_B, ...CONTENT_C, ...CONTENT_D, ...CONTENT_E, ...CONTENT_F };
 
 /** Products that are live: they have a photograph and written content. */
 export const NEW_PRODUCTS: NewProduct[] = NEW_PRODUCT_BASE
