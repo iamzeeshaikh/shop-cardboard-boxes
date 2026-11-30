@@ -135,7 +135,7 @@ export function renderNewProduct(product: NewProduct): Snapshot {
   html = replaceInner(
     html,
     'data-widget_type="woocommerce-product-short-description.default"',
-    `<div class="elementor-widget-container"><div class="woocommerce-product-details__short-description"><p>${esc(product.excerpt)}</p><ul>${product.highlights.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></div></div>`,
+    `<div class="elementor-widget-container"><div class="woocommerce-product-details__short-description"><p>${esc(product.excerpt)}</p><ul class="scb-highlights">${product.highlights.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></div></div>`,
   );
   html = replaceInner(html, 'id="tab-description"', `<h2>Description</h2>${product.descriptionHtml}`);
   html = replaceInner(html, 'id="tab-specifications_tab"', specTableHtml(product));

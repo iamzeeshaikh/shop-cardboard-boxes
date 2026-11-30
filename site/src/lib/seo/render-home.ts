@@ -215,6 +215,58 @@ function shelfHtml(): string {
   </div>`;
 }
 
+/**
+ * Small printed cartons lead the page (owner, 30 Nov 2026): three months of enquiries
+ * were mostly oversize shipping cartons, and the orders the team wins are small
+ * folding cartons. The block sits between the feature strip and the recovered
+ * category grid, so it is the first set of products a visitor meets.
+ */
+const CARTON_PATHS = [
+  '/product/cardboard-tuck-end-boxes/',
+  '/product/auto-lock-bottom-cardboard-boxes/',
+  '/product/two-piece-cardboard-boxes/',
+  '/product/cardboard-window-cartons/',
+  '/product/tuck-top-cardboard-mailer-boxes/',
+  '/product/snap-lock-bottom-cardboard-boxes/',
+  '/product/roll-end-tuck-top-cardboard-boxes/',
+  '/product/mini-cardboard-boxes-with-lids/',
+];
+const CARTONS_BEFORE = '<div class="elementor-element elementor-element-55df741 ';
+
+const MATERIALS: [string, string][] = [
+  ['Cardboard', 'Smooth, solid paperboard about as thick as a cereal box. It folds into tuck end cartons and takes sharp print.'],
+  ['Kraft', 'The same kind of board left brown and uncoated. It gives a natural look, and ink colors print darker on it.'],
+  ['Corrugated', 'A wavy layer glued between flat liners. It is the thick board used for mailers and shipping boxes.'],
+];
+
+function cartonsHtml(): string {
+  const products = CARTON_PATHS
+    .map((path) => bySlug.get(path))
+    .filter((record): record is SearchRecord => Boolean(record))
+    .map((record) => {
+      const thumbUrl = thumb(record.image);
+      return {
+        path: record.path,
+        title: record.title,
+        image: webpFor(thumbUrl) ? thumbUrl : record.image,
+        alt: record.imageAlt || `${record.title} shown as a product photograph`,
+      };
+    });
+  return `<div class="scb-home-shelves scb-home-cartons">
+    <section class="scb-section">
+      <h2>Small printed cartons</h2>
+      <p class="scb-lede">Folding cartons for the product itself: the box a serum, a candle, a supplement bottle or a bar of soap sits in on the shelf.</p>
+      <p>Each one is cut to the size of your product and printed with your artwork, with a minimum order of 100 boxes. Send the inside length, width and height with the quantity, and we reply with a custom quote. If you are not sure which board suits your product, start with our <a href="/resources/cardboard-vs-kraft-vs-corrugated/">cardboard, kraft and corrugated comparison</a>.</p>
+      ${productCards(products, 4)}
+    </section>
+    <section class="scb-section scb-tinted scb-home-materials">
+      <h2>Cardboard, kraft or corrugated?</h2>
+      <dl class="scb-materials">${MATERIALS.map(([name, line]) => `<div><dt>${esc(name)}</dt><dd>${esc(line)}</dd></div>`).join('')}</dl>
+      <p>Not sure which one your product needs? The guide shows <a href="/resources/cardboard-vs-kraft-vs-corrugated/">how to tell the three boards apart</a> in four steps.</p>
+    </section>
+  </div>`;
+}
+
 let cached: Snapshot | undefined;
 
 export function renderHome(): Snapshot {
@@ -234,6 +286,14 @@ export function renderHome(): Snapshot {
     '>Strong, Sustainable Cardboard Boxes for Every Need</h1>',
     '>Custom Cardboard Boxes, Made to Your Size</h1>',
   );
+  // The line under the H1 named no kind of box. It now says the range runs from
+  // printed retail cartons to shipping boxes; its two claims are kept as they were.
+  html = html.replace(
+    'High-quality, sustainable boxes designed to meet your packaging needs.',
+    'High-quality, sustainable boxes, from printed tuck end cartons to shipping boxes, made to your size.',
+  );
+  const cartonsAt = html.indexOf(CARTONS_BEFORE);
+  html = cartonsAt >= 0 ? html.slice(0, cartonsAt) + cartonsHtml() + html.slice(cartonsAt) : cartonsHtml() + html;
   // The recovered feature strip repeats "Custom Design, Sizes & Style" on its second
   // tile. The second one now names the 100-box minimum, which every page already states.
   const dupHeading = /(<h3 class="elementor-icon-box-title">\s*<span\s*>\s*)Custom Design, Sizes &amp; Style(\s*<\/span>)/g;

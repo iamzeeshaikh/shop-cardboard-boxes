@@ -1,4 +1,6 @@
 ---
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import recoveredHeader from '../data/header.html?raw';
 import { esc } from '../lib/seo/util';
 import searchIndex from '../../public/product-search.json';
@@ -16,7 +18,10 @@ const WEBP: Record<string, string> = webpMap;
 function megaCard(path: string): string {
   const record = byPath.get(path);
   if (!record) return '';
-  const thumb = record.image.replace(/(\.[a-z]+)$/i, '-150x150$1');
+  // Products added in November 2026 were exported at 300px and up, with no 150px
+  // rendition, so the menu falls back to the 300px one instead of a broken image.
+  const small = record.image.replace(/(\.[a-z]+)$/i, '-150x150$1');
+  const thumb = existsSync(resolve(process.cwd(), `public${small}`)) ? small : record.image.replace(/(\.[a-z]+)$/i, '-300x300$1');
   const webp = WEBP[thumb];
   const img = `<img src="${esc(thumb)}" alt="" width="150" height="150" loading="lazy" decoding="async" />`;
   const picture = webp ? `<picture><source type="image/webp" srcset="${esc(webp)}" />${img}</picture>` : img;
@@ -87,8 +92,35 @@ const FOOD_MEGA = megaPanel(
   '/product-category/food-related-cardboard-boxes/',
 );
 
+// Small printed cartons: the styles the site is steered toward (30 Nov 2026). They
+// sit directly after the full catalog so a brand owner meets them before the
+// shipping and heavy-duty ranges.
+const CARTONS_MEGA = megaPanel(
+  [
+    '/product/cardboard-tuck-end-boxes/',
+    '/product/auto-lock-bottom-cardboard-boxes/',
+    '/product/two-piece-cardboard-boxes/',
+    '/product/cardboard-window-cartons/',
+    '/product/tuck-top-cardboard-mailer-boxes/',
+    '/product/snap-lock-bottom-cardboard-boxes/',
+    '/product/roll-end-tuck-top-cardboard-boxes/',
+    '/product/mini-cardboard-boxes-with-lids/',
+  ],
+  [
+    { label: 'Straight tuck end', href: '/product/straight-tuck-end-cardboard-boxes/' },
+    { label: 'Reverse tuck end', href: '/product/reverse-tuck-end-cardboard-boxes/' },
+    { label: 'Mailers with inserts', href: '/product/cardboard-mailer-boxes-with-inserts/' },
+    { label: 'Folding carton inserts', href: '/product/cardboard-folding-carton-inserts/' },
+    { label: 'Sleeve packaging', href: '/product/cardboard-sleeve-packaging/' },
+    { label: 'Folding cardboard boxes', href: '/product/folding-cardboard-boxes/' },
+  ],
+  'Cardboard, kraft or corrugated? Read the guide',
+  '/resources/cardboard-vs-kraft-vs-corrugated/',
+);
+
 const NAV: NavItem[] = [
   { label: 'All Boxes', href: '/products/', mega: ALL_BOXES_MEGA },
+  { label: 'Folding Cartons', href: '/product/cardboard-tuck-end-boxes/', mega: CARTONS_MEGA },
   {
     label: 'Shipping',
     href: '/product-category/cardboard-shipping-boxes/',
@@ -167,6 +199,11 @@ const header = menuStart >= 0 && menuEnd > menuStart
 const MOBILE: { label: string; href: string; group?: boolean }[] = [
   { label: 'Shop', group: true, href: '' },
   { label: 'All 186 box styles', href: '/products/' },
+  { label: 'Tuck end boxes', href: '/product/cardboard-tuck-end-boxes/' },
+  { label: 'Auto lock bottom boxes', href: '/product/auto-lock-bottom-cardboard-boxes/' },
+  { label: 'Two piece boxes', href: '/product/two-piece-cardboard-boxes/' },
+  { label: 'Window cartons', href: '/product/cardboard-window-cartons/' },
+  { label: 'Tuck top mailer boxes', href: '/product/tuck-top-cardboard-mailer-boxes/' },
   { label: 'Shipping & mailing', href: '/product-category/cardboard-shipping-boxes/' },
   { label: 'Wholesale & bulk', href: '/product-category/wholesale-cardboard-boxes/' },
   { label: 'By material strength', href: '/product-category/cardboard-boxes-by-material-strength/' },
