@@ -74,6 +74,24 @@
     || form.closest('.scb-search-modal, .search-toggle-form, .scb-checkout-app')
     || form.querySelector('input[type="password"]');
 
+  // Product pages carry the recovered "Instant Quote" form, which never asked for a size or a
+  // quantity, so most enquiries needed a follow-up before they could be priced. The fields are
+  // added here and required in the browser only; /api/forms accepts an enquiry without them.
+  document.querySelectorAll('form[name="Instant Quote"]').forEach((form) => {
+    const message = form.querySelector('.elementor-field-group-message');
+    if (!message || form.querySelector('[name="quantity"]')) return;
+    const group = (width, inner) => `<div class="elementor-field-group elementor-column elementor-col-${width} elementor-field-required scb-iq-field">${inner}</div>`;
+    const input = (name, label, mode) => `<input size="1" type="text" name="${name}" inputmode="${mode}" class="elementor-field elementor-size-sm elementor-field-textual" placeholder="${label}" aria-label="${label}" required>`;
+    message.insertAdjacentHTML('beforebegin', [
+      group(100, input('quantity', 'Quantity', 'numeric')),
+      group(25, input('length', 'Length', 'decimal')),
+      group(25, input('width', 'Width', 'decimal')),
+      group(25, input('height', 'Height', 'decimal')),
+      group(25, '<select name="size_unit" aria-label="Unit" class="elementor-field elementor-size-sm elementor-field-textual" required><option value="in">in</option><option value="cm">cm</option><option value="mm">mm</option></select>'),
+      '<p class="elementor-field-group elementor-column elementor-col-100 scb-iq-note" style="margin:0;font-size:13px;line-height:1.4;opacity:.8">Inside size as length, width and height. Minimum order (MOQ) 100 boxes.</p>',
+    ].join(''));
+  });
+
   document.querySelectorAll('form').forEach((form) => {
     if (skipEmailForm(form)) return;
     const productField = [...form.querySelectorAll('input')].find((input) => /product/i.test(input.placeholder || '') || /product/i.test(input.name || ''));

@@ -15,6 +15,10 @@ export interface QuoteFormOptions {
  * Short quote form used near the top of commercial pages. It is a plain <form>: the
  * site-wide handler in /scripts/site.js posts it to /api/forms and attaches the page
  * attribution, so no page-specific JavaScript is needed.
+ *
+ * Size and quantity are required in the BROWSER only (the handler calls reportValidity()).
+ * /api/forms does not check them and must not: an enquiry that arrives without them is
+ * still delivered, never dropped.
  */
 export function quoteForm(options: QuoteFormOptions = {}): string {
   const {
@@ -37,9 +41,18 @@ export function quoteForm(options: QuoteFormOptions = {}): string {
     <div><label for="scb-q-name">Name</label><input id="scb-q-name" name="name" type="text" autocomplete="name" required /></div>
     <div><label for="scb-q-email">Email</label><input id="scb-q-email" name="email" type="email" autocomplete="email" required /></div>
     <div><label for="scb-q-phone">Phone</label><input id="scb-q-phone" name="phone" type="tel" autocomplete="tel" /></div>
-    <div><label for="scb-q-qty">Quantity</label><input id="scb-q-qty" name="quantity" type="text" inputmode="numeric" placeholder="e.g. 2,500" /></div>
+    <div><label for="scb-q-qty">Quantity</label><input id="scb-q-qty" name="quantity" type="text" inputmode="numeric" placeholder="e.g. 2,500" required /></div>
     ${boxField}
-    <div class="scb-full"><label for="scb-q-dims">Size (L × W × H)</label><input id="scb-q-dims" name="dimensions" type="text" placeholder="e.g. 8 × 8 × 4 in — or ask us to recommend one" /></div>
+    <fieldset class="scb-full scb-quote-size">
+      <legend>Inside size (L × W × H)</legend>
+      <div class="scb-quote-size-row">
+        <input name="length" type="text" inputmode="decimal" aria-label="Length" placeholder="Length" required />
+        <input name="width" type="text" inputmode="decimal" aria-label="Width" placeholder="Width" required />
+        <input name="height" type="text" inputmode="decimal" aria-label="Height" placeholder="Height" required />
+        <select name="size_unit" aria-label="Unit" required><option value="in">in</option><option value="cm">cm</option><option value="mm">mm</option></select>
+      </div>
+    </fieldset>
+    <p class="scb-full scb-quote-limits">Minimum order (MOQ) 100 boxes. Not sure of the size? Enter your best estimate and tell us the product below.</p>
     <div class="scb-full"><label for="scb-q-msg">Anything else we should know?</label><textarea id="scb-q-msg" name="message" rows="3"></textarea></div>
     <p class="scb-hp"><label for="scb-q-hp">Leave this field empty</label><input id="scb-q-hp" name="website" type="text" tabindex="-1" autocomplete="off" /></p>
     <div class="scb-full"><button type="submit">${esc(buttonLabel)}</button></div>
