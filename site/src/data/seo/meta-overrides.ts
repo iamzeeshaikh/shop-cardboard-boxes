@@ -123,7 +123,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
     description: 'Buy cardboard boxes as singles rather than by the pallet. Individual shipping boxes in small, medium and large, with custom sizes on request.',
   },
   '/product/cardboard-box-inserts/': {
-    title: 'Cardboard Box Inserts for Packaging | Custom Die-Cut Inserts',
+    title: 'Cardboard Box Inserts & Dividers for Packaging | Custom Fit',
     description: 'Cardboard box inserts and dividers in corrugated, kraft or chipboard, die-cut to fit your product. From 100 units, free design help and free US shipping.',
   },
   '/product/decorative-cardboard-boxes/': {
