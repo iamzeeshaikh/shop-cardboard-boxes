@@ -164,7 +164,7 @@ export const META_OVERRIDES: Record<string, MetaOverride> = {
   },
   '/product/blank-cardboard-boxes/': {
     title: 'Blank Cardboard Boxes | Unprinted Plain Boxes in Bulk',
-    description: 'Plain unprinted cardboard boxes for resellers and fulfillment. Kraft or white board in every size, ready for your own labels. Bulk pricing.',
+    description: 'Plain, unprinted cardboard boxes in bulk: the cheapest way to buy boxes by the hundred. Kraft or white board in any size, ready for your own labels.',
   },
   '/product/cardboard-vegetable-packaging-boxes/': {
     title: 'Vegetable & Produce Boxes | Vented Cardboard Packaging',

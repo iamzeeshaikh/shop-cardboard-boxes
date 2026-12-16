@@ -133,7 +133,7 @@ function buyingGuideHtml(): string {
     </section>
     <section class="scb-section scb-tinted">
       <h2>How much are cardboard boxes?</h2>
-      <p>Plain boxes start from $0.20 per box, and the price per box falls as the order grows. Four things set the final price:</p>
+      <p><a href="/product/blank-cardboard-boxes/">Plain unprinted boxes in bulk</a> start from $0.20 per box, and the price per box falls as the order grows. Four things set the final price:</p>
       <ul>
         <li><strong>Size.</strong> A bigger box uses more board.</li>
         <li><strong>Board grade.</strong> Double and triple wall cost more than single wall.</li>

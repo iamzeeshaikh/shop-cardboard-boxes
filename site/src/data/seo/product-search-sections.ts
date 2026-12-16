@@ -6,6 +6,40 @@
  * says, and quotes the product's own price. Rendered straight after the description tabs, before the box designer.
  */
 export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
+  // December 2026 falling-clicks pass (GSC 2026-11-14 to 12-11). Blank boxes owns the plain,
+  // blank and bulk queries ("boxes", "plain boxes", "bulk boxes", "cheap boxes"); the homepage
+  // keeps "cardboard boxes". Inserts lost position on "box inserts", "cardboard insert" and
+  // "box inserts for packaging" after the folding carton insert page launched, so this section
+  // sets the two apart and links the carton page for the paperboard use only.
+  '/product/blank-cardboard-boxes/': {
+    h2: 'Plain boxes in bulk: picking the right blank box',
+    html: `<p>Blank boxes are plain cardboard boxes with nothing printed on them. With no artwork, proof or printing plate to set up, they are the cheapest way to buy boxes in bulk, and one plain box can serve every product you sell. Resellers, fulfillment centers, moving companies and makers who label by hand order them by the hundred.</p>
+<p>Three questions decide which plain box to order:</p>
+<ul>
+  <li><strong>What goes inside.</strong> Light items such as clothing, books and accessories travel well in single wall board. Heavy or fragile goods need double wall.</li>
+  <li><strong>How it closes.</strong> Regular slotted cartons tape shut and suit shipping, storage and moving. Tuck-top mailers close without tape and look neater when opened.</li>
+  <li><strong>Which surface you need.</strong> Brown kraft hides scuffs in transit. White board shows a printed label or a rubber stamp more cleanly.</li>
+</ul>
+<div class="scb-tablewrap"><table class="scb-table"><caption>Blank box types and what they suit</caption><thead><tr><th scope="col">Plain box</th><th scope="col">Board</th><th scope="col">Best for</th></tr></thead><tbody>
+<tr><th scope="row">Plain shipping carton</th><td>Single wall kraft corrugated</td><td>Ecommerce orders, storage and moving</td></tr>
+<tr><th scope="row">Plain mailer box</th><td>E flute, kraft or white</td><td>Subscription orders, gifts and small retail items</td></tr>
+<tr><th scope="row">Heavy-duty blank box</th><td>Double wall corrugated</td><td>Tools, parts, books and bulk stock</td></tr>
+<tr><th scope="row">White blank box</th><td>White top corrugated or paperboard</td><td>Labeled retail and gift packs</td></tr>
+</tbody></table></div>
+<p>Blank cardboard boxes start from $0.20 per piece, with a minimum order (MOQ) of 100 boxes and free shipping anywhere in the US. Production takes 7–10 business days. If you are unsure how big the box should be, <a href="/resources/how-to-choose-a-shipping-box/">our guide to choosing a shipping box</a> covers size and wall strength.</p>`,
+  },
+  '/product/cardboard-box-inserts/': {
+    h2: 'Box inserts for packaging: which insert type to choose',
+    html: `<p>A box insert is any piece of board fitted inside a box to hold the product still. The right type depends on what you are packing and how the box travels. Most orders fall into one of four types.</p>
+<div class="scb-tablewrap"><table class="scb-table"><caption>Cardboard insert types compared</caption><thead><tr><th scope="col">Insert type</th><th scope="col">Board</th><th scope="col">What it does</th><th scope="col">Typical use</th></tr></thead><tbody>
+<tr><th scope="row">Corrugated dividers</th><td>Slotted corrugated strips</td><td>Splits the box into separate cells</td><td>Bottles, jars and glassware in shipping cartons</td></tr>
+<tr><th scope="row">Die-cut cavity insert</th><td>Corrugated or chipboard cut to shape</td><td>Holds one product or a set in fixed positions</td><td>Electronics, gift sets and jewelry</td></tr>
+<tr><th scope="row">Chipboard pad or platform</th><td>Flat or folded chipboard</td><td>Raises or levels the product</td><td>Apparel, prints and shallow boxes</td></tr>
+<tr><th scope="row">Folding carton insert</th><td>Thin paperboard</td><td>Grips light items inside a retail carton</td><td>Serums, vials and cosmetics</td></tr>
+</tbody></table></div>
+<p>Corrugated box inserts suit shipping and mailer boxes, because the flutes soak up knocks on the way. Chipboard inserts are thinner and lower in cost, and they suit lighter products in presentation and jewelry boxes. For a small retail carton, our <a href="/product/cardboard-folding-carton-inserts/">paperboard inserts for folding cartons</a> are cut from thinner board made for that job.</p>
+<p>To size custom cardboard inserts, send the inside measurements of the box and the size of each product. We cut every cavity a fraction larger than the product, so it loads easily but cannot rattle. Inserts start from $0.20 per piece, the minimum order is 100 pieces, and shipping inside the US is free.</p>`,
+  },
   // November 2026 backlink anchor "custom boxes with windows"; GSC queries "boxes with
   // windows", "packaging boxes with window", "boxes with see through window".
   '/product/cardboard-boxes-with-window/': {
