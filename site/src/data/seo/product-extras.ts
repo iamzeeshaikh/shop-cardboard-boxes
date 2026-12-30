@@ -92,6 +92,8 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtra> = {
     related: [
       { path: '/product/double-wall-cardboard-boxes/', label: 'Double wall boxes' },
       { path: '/product/triple-wall-corrugated-cardboard-boxes/', label: 'Triple wall boxes' },
+      { path: '/product/medium-cardboard-boxes/', label: 'Medium shipping boxes' },
+      { path: '/product/cardboard-mailing-boxes/', label: 'Corrugated mailing boxes' },
       { path: SHIPPING, label: 'Shipping and mailing boxes' },
       { path: WHOLESALE, label: 'Bulk and wholesale pricing' },
       { path: '/key-features-of-using-corrugated-cardboard-in-modern-packaging-design/', label: 'Corrugated cardboard properties explained' },
@@ -103,6 +105,7 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtra> = {
       { path: WHOLESALE, label: 'Buy the same boxes in bulk' },
       { path: '/product/custom-cardboard-shipping-boxes/', label: 'Custom shipping boxes' },
       { path: '/product/cardboard-mailing-boxes/', label: 'Self-seal mailing boxes' },
+      { path: '/product/medium-cardboard-boxes/', label: 'Medium moving and shipping boxes' },
       { path: SHIPPING, label: 'All shipping boxes' },
     ],
   },
@@ -243,6 +246,7 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtra> = {
   },
   '/product/cardboard-document-mailers/': {
     related: [
+      { path: '/product/cardboard-mailing-boxes/', label: 'Cardboard Mailing Boxes' },
       { path: '/product/cardboard-poster-shipping-tubes/', label: 'Cardboard Poster Shipping Tubes' },
       { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
       { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },
@@ -299,6 +303,7 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtra> = {
   },
   '/product/brown-cardboard-boxes/': {
     related: [
+      { path: '/product/medium-cardboard-boxes/', label: 'Medium Cardboard Boxes' },
       { path: '/product/cardboard-recycled-kraft-boxes/', label: 'Cardboard Recycled Kraft Boxes' },
       { path: '/product/folding-cardboard-boxes/', label: 'Folding Cardboard Boxes' },
       { path: '/product/foldable-cardboard-boxes/', label: 'Foldable Cardboard Boxes' },

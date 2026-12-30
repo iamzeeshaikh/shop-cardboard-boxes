@@ -6,6 +6,76 @@
  * says, and quotes the product's own price. Rendered straight after the description tabs, before the box designer.
  */
 export const PRODUCT_SECTIONS: Record<string, { h2: string; html: string }> = {
+  // December 2026 recovery pass (GSC 2026-09-08 to 12-28). Medium, large, mailing and insulated
+  // boxes lost position on the moving, mailing and insulated-shipping terms their recovered copy
+  // barely uses ("medium moving boxes" 18.6 to 23.3, "mailing boxes" 5.8 to 29.2, "large moving
+  // boxes" at 28.7, "insulated shipping boxes" at 21). Medium and mailing boxes also had only
+  // eight internal links each, so the large and medium sections link to each other.
+  '/product/medium-cardboard-boxes/': {
+    h2: 'Medium moving boxes: what they hold and when to size up',
+    html: `<p>The medium box does most of the work in any move. It holds a useful load, and one person can still carry it when it is full. That is why moving companies, storage operators and offices planning a relocation buy more medium moving boxes than any other size.</p>
+<p>One rule keeps every box liftable: the heavier the contents, the smaller the box.</p>
+<div class="scb-tablewrap"><table class="scb-table"><caption>What to pack in each moving box size</caption><thead><tr><th scope="col">Box size</th><th scope="col">Pack it with</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><th scope="row">Small</th><td>Books, files, tools and canned food</td><td>Dense items get heavy fast</td></tr>
+<tr><th scope="row">Medium</th><td>Kitchenware, toys, shoes, small appliances and office supplies</td><td>The everyday size for most rooms</td></tr>
+<tr><th scope="row">Large</th><td>Bedding, pillows, coats and lampshades</td><td>Bulky but light</td></tr>
+</tbody></table></div>
+<p>Board strength matters as much as size:</p>
+<ul>
+  <li><strong>Single wall</strong> is enough for a one-way move of ordinary household goods.</li>
+  <li><strong>Double wall</strong> earns its cost for dishes and glassware, and for boxes that will sit stacked in storage for months.</li>
+</ul>
+<p>We cut medium boxes to your dimensions, so a classic moving carton of around 18 x 18 x 16 inches is as easy to order as a smaller shipping size. Most buyers choose plain kraft; a printed logo or room labels are optional. The minimum order (MOQ) is 100 boxes, shipping is free anywhere in the US and production takes 7–10 business days. For bedding and other bulky loads, pair them with our <a href="/product/large-cardboard-boxes/">large and extra large moving boxes</a>.</p>`,
+  },
+  '/product/large-cardboard-boxes/': {
+    h2: 'Large and extra large moving boxes: what to pack in them',
+    html: `<p>Big cardboard boxes are for things that take up room without weighing much. Fill one with books and nobody can lift it. Fill it with bedding and it carries easily. That holds whether you are moving the contents of a house, shipping bulky stock or putting seasonal goods into storage.</p>
+<div class="scb-tablewrap"><table class="scb-table"><caption>Large box types and what they suit</caption><thead><tr><th scope="col">Box</th><th scope="col">Typical contents</th><th scope="col">Board</th></tr></thead><tbody>
+<tr><th scope="row">Large moving box</th><td>Bedding, cushions, toys and kitchen plastics</td><td>Single wall</td></tr>
+<tr><th scope="row">Extra large moving box</th><td>Comforters, coats, lampshades and light bulky stock</td><td>Single or double wall</td></tr>
+<tr><th scope="row">Heavy-duty large box</th><td>Appliances, equipment and stacked warehouse storage</td><td>Double or triple wall</td></tr>
+</tbody></table></div>
+<p>Check three things before you order extra large shipping boxes:</p>
+<ol>
+  <li><strong>Packed weight.</strong> If one person cannot lift the full box comfortably, split the load across two boxes or move up to double wall.</li>
+  <li><strong>Stacking time.</strong> Boxes that spend months under other boxes need double wall, even when the contents are light.</li>
+  <li><strong>Carrier pricing.</strong> Parcel carriers charge for size as well as weight, so very large cartons often cost less to send on a pallet.</li>
+</ol>
+<p>Every large box is made to order, so you set the exact length, width and height. The minimum order (MOQ) is 100 boxes, with free shipping anywhere in the US and production in 7–10 business days. Dishes, books and other dense items belong in <a href="/product/medium-cardboard-boxes/">medium boxes for heavier household items</a>.</p>`,
+  },
+  '/product/cardboard-mailing-boxes/': {
+    h2: 'Mailing boxes or shipping boxes: which one to order',
+    html: `<p>People use the two names for the same thing, but the boxes are built differently. A mailing box is die-cut from a single sheet and closes with its own tabs or a self-seal strip. A shipping box is a slotted carton with four flaps that you tape shut.</p>
+<div class="scb-tablewrap"><table class="scb-table"><caption>Mailing boxes and shipping cartons compared</caption><thead><tr><th scope="col"></th><th scope="col">Mailing box</th><th scope="col">Shipping carton</th></tr></thead><tbody>
+<tr><th scope="row">How it closes</th><td>Tuck-in tabs or a self-seal strip, no tape</td><td>Flaps sealed with packing tape</td></tr>
+<tr><th scope="row">Packing speed</th><td>Folds and locks in one motion</td><td>Slower, with tape top and bottom</td></tr>
+<tr><th scope="row">Best for</th><td>Clothing, cosmetics, books, accessories and subscription orders</td><td>Heavy, bulky or multi-item orders</td></tr>
+<tr><th scope="row">Printing</th><td>Outside and inside, so the box opens like a lid on your brand</td><td>Usually a logo on the outside</td></tr>
+</tbody></table></div>
+<p>Choose a mailing box when:</p>
+<ul>
+  <li>you send the same few products again and again, and the box can be sized to them;</li>
+  <li>the parcel goes straight to a customer and the opening matters;</li>
+  <li>your packing bench is busy enough that tape and void fill slow it down.</li>
+</ul>
+<p>Stay with a taped carton for heavy goods, or when one order holds several products of different sizes. We make mailing boxes in custom sizes from 100 boxes, plain or printed, with free shipping in the US and production in 7–10 business days. If each order is one item in a plain carton, look at our <a href="/product/single-cardboard-boxes/">single shipping boxes for individual items</a>.</p>`,
+  },
+  '/product/cardboard-insulated-cold-boxes/': {
+    h2: 'Insulated shipping boxes: choosing the liner, coolant and size',
+    html: `<p>An insulated shipping box is three parts working together: a corrugated outer that survives the parcel network, an insulating liner inside it, and a coolant. Cardboard does not make cold. It slows the heat getting in, and the coolant absorbs what leaks through.</p>
+<div class="scb-tablewrap"><table class="scb-table"><caption>Liner options for insulated boxes</caption><thead><tr><th scope="col">Liner</th><th scope="col">Suits</th><th scope="col">Worth knowing</th></tr></thead><tbody>
+<tr><th scope="row">Reflective foil bubble</th><td>One to two day routes</td><td>Stores flat and drops into the box quickly</td></tr>
+<tr><th scope="row">Paper or plant fiber panels</th><td>One to two day routes, with more margin than foil</td><td>The easiest liner for a customer to recycle</td></tr>
+<tr><th scope="row">Molded foam</th><td>Longer routes and hot weather</td><td>The best insulator, but bulky to store</td></tr>
+</tbody></table></div>
+<p>Work through the order in this sequence:</p>
+<ol>
+  <li><strong>Count the hours, not the service name.</strong> Size the pack for your slowest lane, including a weekend on a dock.</li>
+  <li><strong>Match the coolant to the product.</strong> Gel packs keep chilled food cold. Only dry ice holds a hard freeze.</li>
+  <li><strong>Size the box around the product and the coolant.</strong> Empty air inside the liner warms the load faster.</li>
+</ol>
+<p>We build insulated boxes around your product, coolant and route, with a minimum order (MOQ) of 100 boxes and free shipping in the US. For the pack-out order and how much coolant to use, read our <a href="/resources/how-to-ship-frozen-food/">guide to shipping frozen food</a>.</p>`,
+  },
   // December 2026 falling-clicks pass (GSC 2026-11-14 to 12-11). Blank boxes owns the plain,
   // blank and bulk queries ("boxes", "plain boxes", "bulk boxes", "cheap boxes"); the homepage
   // keeps "cardboard boxes". Inserts lost position on "box inserts", "cardboard insert" and
